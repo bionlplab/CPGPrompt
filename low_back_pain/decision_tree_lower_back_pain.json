@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "name": "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia",
+      "yes_action": "Refer for immediate evaluation and treatment - emergency room, relevant specialist",
+      "no_node": "Severe worsening pain, especially at night or when lying down",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Severe worsening pain, especially at night or when lying down",
+      "yes_action": "Urgent referral within 24-48 hours",
+      "no_node": "Significant trauma",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Significant trauma",
+      "yes_action": "Urgent referral within 24-48 hours",
+      "no_node": "Weight loss, history of cancer, fever",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Weight loss, history of cancer, fever",
+      "yes_action": "Urgent referral within 24-48 hours",
+      "no_node": "Use of steroids or intravenous drugs",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Use of steroids or intravenous drugs",
+      "yes_action": "Urgent referral within 24-48 hours",
+      "no_node": "Patient with first episode over 50 years old",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Patient with first episode over 50 years old",
+      "yes_action": "Soon referral within weeks",
+      "no_node": "Widespread neurological signs",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Widespread neurological signs",
+      "yes_action": "Soon referral within weeks",
+      "no_node": "Pain onset within 12 weeks - first episode",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Pain onset within 12 weeks - first episode",
+      "yes_action": "Standard acute care management",
+      "no_node": "Pain onset within 12 weeks - not improving after 1-6 weeks",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Pain onset within 12 weeks - not improving after 1-6 weeks",
+      "yes_action": "Consider referral to specialist",
+      "no_node": "Pain onset more than 12 weeks - mild to moderate",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Pain onset more than 12 weeks - mild to moderate",
+      "yes_action": "Chronic pain management approach",
+      "no_node": "Pain onset more than 12 weeks - moderate to severe",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Pain onset more than 12 weeks - moderate to severe",
+      "yes_action": "Enhanced chronic pain management",
+      "no_node": "End of Decision Tree",
+      "criteria": null,
+      "min_criteria": null
+    }
+  ]
+}

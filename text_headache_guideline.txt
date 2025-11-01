@@ -1,0 +1,53 @@
+### redflags
+Emergency Red Flags: The presence of these features in association with headache requires immediate investigation and treatment, usually through referral to an emergency room and specialist involvement.
+Here are the emergency red flag features:
+1. Thunderclap headache: 
+Onset of severe headache that is sudden (seconds to one minute from onset to peak intensity). Patients presenting with severe headache of sudden onset (thunderclap headache) should be sent to an emergency department with urgent computerized tomography (CT) capability for immediate investigation to exclude subarachnoid hemorrhage. If subarachnoid hemorrhage is not present on head CT scanning, other investigations (e.g., lumbar puncture) may be necessary. Specialist involvement and further neuroimaging may also be necessary, as the differential diagnosis for thunderclap headache includes arterial dissection, dural sinus thrombosis, pituitary apoplexy, and reversible cerebral vasoconstriction syndrome.
+2. Headache with fever and neck stiffness (meningismus):
+Patients with suspected bacterial meningitis should be sent immediately to an emergency department with urgent CT and lumbar puncture capability for investigation and treatment. Antibiotic therapy should not be unduly delayed by these investigations.
+3. Papilledema in a patient with altered level of consciousness and/or focal signs:
+Patients with papilledema and altered level of consciousness and/or focal neurological signs may have a space occupying lesion and may be at risk for incipient transtentorial herniation. They should be sent immediately to an emergency department with neuroimaging capability and specialist resources for investigation and treatment.
+4. Acute angle-closure glaucoma:
+Patients with head pain and signs and symptoms of acute angle closure glaucoma (non-reactive and mid-dilated pupil, acutely inflamed eye, and visual disturbance with pain and nausea) should be sent immediately for assessment by an ophthalmologist or to an emergency department with the capability to measure intraocular pressure and initiate treatment.
+
+Urgent Red Flags: These indicate a less emergent situation, but usually require urgent (i.e., within hours to days) investigation and specialist involvement.
+Here are the urgent red flag features:
+1. Signs of systemic illness in the patient with new-onset headache: 
+Patients with new-onset headache or a major change in headache pattern and a systemic illness (cancer, HIV, etc.) that may indicate a serious cause for the headache may require urgent specialist consultation and/or investigation.  
+2. New headache in patients over 50 years of age with other symptoms suggestive of temporal arteritis: 
+Patients over 50 years of age with new-onset headache and other symptoms of temporal arteritis (jaw claudication, transient visual loss, etc.) should receive urgent investigation, C-reactive protein (CRP), erythrocyte sedimentation rate (ESR), and if indicated, temporal artery biopsy, and may require specialist consultation and early systemic corticosteroid treatment.  
+3. Papilledema in an alert patient without focal neurological signs: 
+Patients with papilledema, a normal level of consciousness, and no focal neurological signs may have benign intracranial hypertension (pseudotumour cerebri). They should have urgent specialist referral and will need urgent neuroimaging. An intracranial space-occupying lesion should be ruled out prior to lumbar puncture to measure cerebral spinal fluid (CSF) pressure. Further investigation may be required as the differential diagnosis would include cerebral venous sinus thrombosis. 
+4. Elderly patient with new headache and subacute cognitive change: 
+Elderly patients with a new headache and a recent subacute (days to weeks) decline in cognition may have a subacute or chronic subdural hematoma. A history of head injury is not always present. They require urgent specialist referral and/or neuroimaging.
+
+### secondary
+Secondary Headaches: Secondary headaches are headaches that are due to another definable medical disorder. Headache secondary to medication overuse is considered a secondary headache, but because it usually occurs in patients with migraine, it has been considered under primary headaches above. Secondary headache can be caused by disorders of the neck, and by head and neck trauma. A detailed discussion of the diagnosis and management of secondary headache disorders is beyond the scope of this guideline.
+Here are the possible indicators of secondary headache:
+1. Cervicogenic headache should be considered in patients with neck pain and occipital head pain, with or without pain radiation to other head regions (or face), when pain is precipitated or aggravated by neck movements or sustained neck postures and there are abnormalities on examination of the neck (abnormal movement, muscle tone, or muscle tenderness). If the headache occurs after neck trauma and persists for more than three months, the term “chronic headache attributed to whiplash injury” should be used. Caution: Patients with migraine often complain of neck discomfort during a headache and may have muscular tender points. These appear to be secondary to the migraine pain and do not necessarily indicate a neck disorder as cause of the headache. 
+2. Post traumatic headache should be diagnosed when a new headache disorder begins within seven days of a head injury. These may occur even after a mild head injury. If the headache persists for more than three months, it is termed a “persistent headache attributed to head trauma.” 
+3. Temporomandibular disorder should be considered in patients with headache and/or facial pain who have painful jaw clicking, jaw locking, and tenderness of muscles of mastication, tenderness of the temporomandibular joints, or limitation of mandibular movement.
+4. Atypical Headaches and Changes in Headache Pattern: 
+Patients with headaches that do not fit the typical pattern of migraine or tension-type headache, and patients with a major change in headache pattern should be considered for specialist consultation and/or neuroimaging, depending on the clinical judgment of the practitioner.  
+5. Unexplained Focal Signs in the Patient with Headache: 
+Patients with unexplained focal neurological signs and recurrent headache require specialist referral and/or neuroimaging to exclude a space-occupying central nervous system (CNS) lesion. In the non-urgent setting, brain magnetic resonance imaging (MRI) is the neuroimaging procedure of choice, but a non-contrast brain CT is usually adequate to exclude a space-occupying lesion as a cause of headache.  
+6. Unusual Headache Precipitants: 
+Patients with headache clearly precipitated by exertion, cough, or Valsalva should be considered for specialist referral and/or a brain MRI scan to exclude a Chiari 1 malformation or a posterior fossa lesion (but it must also be considered that patients with typical migraine may have exertion as one of their headache triggers). Patients in whom postural change has a major effect on headache intensity need specialist consultation and will require investigation. For headache that worsens on standing, brain MRI scanning with gadolinium enhancement may be needed to look for indirect evidence of a CSF leak (dural enhancement, etc.). For headache that worsens on lying down, a brain CT or MRI scan can be used to exclude a space-occupying lesion. As the differential diagnosis includes cerebral venous sinus thrombosis, additional investigation may be required.
+7. Unusual Aura Symptoms:
+For patients with unusual aura symptoms, consider referral to a neurologist for diagnosis and possible investigation.  
+8. Cluster Headache and Other Uncommon Primary Headache Syndromes: 
+In patients with new-onset cluster headache or another trigeminal autonomic cephalalgia, hemicrania continua, or new daily persistent headache, specialist referral should be considered for investigation and treatment.
+9. Late Onset Headache:
+ For patients with headache that begins after the age of 50 years and who have no other red flags, consider neuroimaging for space-occupying lesion and/or complete blood count (CBC), C-reactive protein (CRP), and ESR to investigate for giant cell (temporal) arteritis. 
+10. Persistent Headache Attributed to Head Trauma: 
+There is insufficient evidence to recommend for or against neuroimaging in patients with persistent headache attributed to head trauma who do not have new focal signs or other red flags to indicate the need for neuroimaging. If, on a case by case basis, it is felt that there may be a need for neuroimaging, consider specialist referral.)
+
+
+### primary
+Primary headaches are headache disorders that are not due to another underlying medical condition. They include migraine, tension-type headache, cluster headache, and some less common headache disorders.
+Here are the diagnostic criteria for primary headaches:
+A. Diagnose migraine without aura (migraine with aura if an aura is present) if they have at least two of the following: 1) nausea during the attack; 2) light sensitivity during the attack; or 3) some of the attacks interfere with their activities. (Migraine with headache on less than 15 days a month is usually referred to as “episodic migraine,” to distinguish it from chronic migraine.) Refer to Section 2: Management of Migraine Headache.  
+B. Diagnose episodic tension-type headache if their headaches do not meet migraine diagnostic criteria (above), are not associated with nausea, and have at least two of the following: 1) bilateral headache; 2) non-pulsating pain; 3) mild to moderate intensity; or 4) headache is not worsened by activity. Refer to Section 3: Management of Tension-Type Headache.  
+C. Diagnose cluster headache or another trigeminal autonomic cephalalgia if their headaches fit all the following: 1) frequent; 2) severe; 3) brief (duration of less than 3 hours); 4) unilateral; and 5) ipsilateral conjunctival injection and/or tearing and/or restlessness during the attacks (ipsilateral ptosis and/or miosis may be present on examination). Refer to Section 5: Management of Cluster Headache; neurologist referral is recommended.
+D. Diagnose hemicranias continua if their headache: 1) is strictly unilateral; 2) is always on the same side of the head (ptosis and/or miosis may be present on examination); and 3) responds dramatically to indomethacin. Refer to Section 6: Other Headache Disorders: neurologist referral is recommended.
+E. Diagnose new daily persistent headache if their headache is unremitting since its onset. It is important to consider secondary headaches in these patients. Neurologist referral is recommended.

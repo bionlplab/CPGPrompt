@@ -1,0 +1,242 @@
+[
+    {
+        "positive_features": [
+            "Elderly patient with new headache and subacute cognitive change",
+            "Check for Post Traumatic Headache"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent specialist referral and/or neuroimaging required",
+        "text": "**Generated Clinical Note:**\n\n*\"A 72-year-old male presents with a 3-week history of persistent, moderate-intensity bi-temporal headache accompanied by progressive forgetfulness and difficulty with short-term memory tasks. The patient was in good health until four weeks ago, when he experienced a minor fall while gardening, striking the right side of his head. He did not lose consciousness and initially reported no significant pain or symptoms post-fall. However, he now reports difficulty recalling recent conversations and has become increasingly disoriented with familiar tasks. His family has noticed occasional verbal repetition and slight changes in his personality. Examination reveals no focal neurological deficits but a Mini-Mental State Examination (MMSE) score of 24/30, indicating mild cognitive impairment. Given the acute development of symptoms following the head trauma and the patient's age, he was diagnosed with both Elderly patient with new headache and subacute cognitive change, as well as Post Traumatic Headache.\"*"
+    },
+    {
+        "positive_features": [
+            "Check for Cervicogenic Headache",
+            "Check for Temporomandibular Disorder"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider Cervicogenic Headache",
+        "text": "**Clinical Note:**\n\nA 38-year-old male presents with a 6-month history of unilateral right-sided headaches. The headache is described as a dull, deep, non-throbbing pain that originates in the neck and extends to the posterior of the head and temple region. He reports the pain worsening with movements of the neck and prolonged postures, such as sitting at a computer. Additionally, the patient experiences discomfort in the jaw, especially noticeable upon chewing and yawning, accompanied by audible clicking sounds in the temporomandibular joint. He denies any jaw trauma or dislocations. There is intermittent ear fullness without auditory changes.\n\nOn physical examination, there is limited range of motion in the neck with tenderness upon palpation of the upper cervical paraspinal muscles and evidence of muscle tightness in the neck and shoulder girdle. Examination of the temporomandibular joint reveals tenderness upon palpation, crepitus, and a deviation in the jaw movement during opening. There is no evidence of cranial nerve deficit or other neurovascular abnormalities.\n\nBased on the patient's clinical presentation, symptoms, and physical examination findings, he was diagnosed with both Cervicogenic Headache and Temporomandibular Disorder."
+    },
+    {
+        "positive_features": [
+            "Headache with fever and neck stiffness",
+            "Check for Temporomandibular Disorder"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Send immediately to emergency department for CT and lumbar puncture",
+        "text": "**Clinical Note:**\n\n*A 34-year-old male presents to the clinic with a 3-day history of worsening headache accompanied by a fever of 101.5\u00b0F and significant neck stiffness. The headache is described as constant, throbbing, and located bilaterally across the frontal and occipital regions. The patient reports experiencing photophobia but denies any nausea or vomiting. He has difficulty flexing his neck due to pain, prompting evaluation for meningeal irritation.*\n\n*In addition to the acute headache symptoms, the patient mentions chronic jaw discomfort noted primarily during mastication or when opening his mouth wide. He reports a history of nocturnal teeth grinding. Physical examination reveals tenderness to palpation of the temporomandibular joints bilaterally and audible clicking upon jaw movement without significant deviation.*\n\n*Based on the clinical presentation, including the acute headache with fever and neck stiffness, the patient is diagnosed with a suspected viral meningitis. Additionally, the examination for temporomandibular disorder is warranted due to the chronic jaw symptoms and history of bruxism, leading to a diagnosis of Temporomandibular Disorder.*"
+    },
+    {
+        "positive_features": [
+            "Papilledema with altered consciousness and/or focal signs",
+            "Check for Persistent Headache Attributed to Head Trauma"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Send immediately to emergency department with neuroimaging for investigation",
+        "text": "**Clinical Note:**  \n\nA 42-year-old male presents to the emergency department with complaints of a persistent headache and recent episodes of confusion and lethargy over the past two weeks. The patient reports that the headache began following a fall from a ladder approximately one month ago, during which he struck his head but did not lose consciousness. The headache has been constant and dull, with intermittent exacerbations of severe intensity, rated 8 out of 10 on a pain scale. He describes the pain as diffuse, predominantly affecting the occipital region. \n\nOn neurological examination, the patient displays a reduced level of alertness and is slow to follow commands. There is left-sided weakness, particularly in the upper limb, accompanied by slurred speech. Fundoscopic examination reveals bilateral optic disc swelling consistent with papilledema. \n\nGiven the clinical history and examination findings, the patient is diagnosed with both Papilledema with altered consciousness and left-sided focal weakness, and a persistent headache attributed to the previous head trauma, suggesting underlying intracranial pressure increase, potentially due to a subdural hematoma or other post-traumatic sequelae."
+    },
+    {
+        "positive_features": [
+            "Acute angle-closure glaucoma",
+            "Check for Temporomandibular Disorder"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Send immediately for ophthalmological assessment or emergency department",
+        "text": "**Clinical Note:**\n\nA 58-year-old male presents with complaints of severe right-sided eye pain, a pulsating headache, and blurred vision that developed acutely over the past 12 hours. The patient reports seeing halos around lights and having nausea without vomiting. He also experiences discomfort and a clicking sensation in his jaw, particularly noticeable during mastication or yawning. No previous ocular or jaw-related complaints were noted in his medical history.\n\nOn ophthalmologic examination, the right eye exhibits a mid-dilated pupil non-reactive to light, accompanied by conjunctival erythema and corneal edema. Intraocular pressure is notably elevated. A thorough oral and maxillofacial examination reveals tenderness upon palpation of the temporomandibular joints with restricted jaw opening and deviation to the right.\n\nThis combination of acute ocular symptoms concurrent with temporomandibular joint findings has led to a diagnosis of Acute Angle-Closure Glaucoma and Temporomandibular Disorder. The patient's presentations are distinct for each condition and do not indicate other headache syndromes."
+    },
+    {
+        "positive_features": [
+            "Check for Unusual Headache Precipitants",
+            "Check for Cluster Headache and Other Uncommon Syndromes"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider Specialist Referral and/or Brain MRI Scan",
+        "text": "**Generated Clinical Note:**  \n*\"A 35-year-old male presents with excruciating unilateral headaches lasting between 15 minutes to 3 hours, occurring predominantly at night and awakening him from sleep. These episodes have been recurring daily for the past week. The pain is located around the left eye, described as piercing and is accompanied by ipsilateral autonomic symptoms, including lacrimation and nasal congestion. During the attacks, the patient exhibits pacing behavior and restlessness. He reports that these headaches unpredictably occurred while traveling to a high-altitude area last month, a scenario unfamiliar to his prior experiences.\n\nNeurological examination post-attack reveals no significant deficits, though episodic Horner's syndrome is noted during the headache phase. Thorough history taking indicates a recent increase in alcohol consumption triggered the current cluster period. Despite prior occasional tension-type headaches, the described scenario and presenting symptoms align with a diagnosis of Cluster Headache. Additionally, the initiation of the headaches in an atypical high-altitude environment suggests an unusual precipitant, reinforcing the diagnosis of both Cluster Headache and Check for Unusual Headache Precipitants.\"*"
+    },
+    {
+        "positive_features": [
+            "Thunderclap headache",
+            "Check New Daily Persistent Headache"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Send to emergency department for immediate CT to exclude subarachnoid hemorrhage",
+        "text": "**Clinical Note:**\n\nA 37-year-old male presents to the neurology clinic reporting persistent daily headaches of sudden onset over the past month. The initial episode began suddenly while at rest, described as an excruciating, thunderclap headache, reaching peak intensity within one minute. This severe headache episode was accompanied by phonophobia and mild neck stiffness, prompting emergency evaluation that ruled out subarachnoid hemorrhage via unremarkable CT and lumbar puncture findings.\n\nSubsequent to this thunderclap event, the patient reports developing a non-fluctuating headache occurring daily, beginning immediately after the initial episode. He describes a consistent bilateral pressure-like headache that varies from moderate to severe intensity, without early morning worsening but noted to persist throughout waking hours, adversely affecting his concentration and productivity at work. There is no prior personal or family history of migraine or chronic headache disorders.\n\nOn examination today, the patient is afebrile with normal vital signs. Neurological exam including cranial nerves, motor function, sensory testing, and reflexes is within normal limits. Based on the acute-onset severe headache experience and the continuity into a persistent daily headache pattern, the patient is diagnosed with Thunderclap Headache coinciding with New Daily Persistent Headache (NDPH). Further investigations may be considered to exclude secondary causes due to the sudden onset and persistent nature of symptoms."
+    },
+    {
+        "positive_features": [
+            "Check for Cervicogenic Headache",
+            "Check for Unusual Aura Symptoms"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider Cervicogenic Headache",
+        "text": "**Clinical Note:**\n\nA 45-year-old male presents with a 3-month history of right-sided headaches primarily originating in the neck and radiating towards the occipital region and forehead. These headaches are associated with reduced neck mobility and tenderness over the upper cervical vertebrae. The patient notes that the headaches typically worsen with sustained neck postures and physical activities such as lifting or turning the head suddenly.\n\nIn addition to the cervicogenic headache symptoms, he describes experiencing unusual visual disturbances prior to the headache onset, characterized by swirling colors and geometric patterns in the peripheral vision that last for approximately 15-20 minutes. These visual symptoms do not resemble the classic zigzag lines or scotoma commonly associated with traditional migraine auras.\n\nThe patient denies any change in vision persisting beyond the aura or any associated sensory or motor deficits. He reports no history of similar episodes in the past and denies experiencing nausea, vomiting, or photophobia during the headache episodes.\n\nUpon examination, there is noticeable reduced range of motion in the cervical spine and palpable tenderness over the C2-C4 vertebrae. Neurological examination reveals no focal deficits, and the visual fields are full to confrontation during interval examination.\n\nBased on the clinical presentation, the patient is diagnosed with both cervicogenic headache, due to the neck pain and neuromuscular features, and unusual aura symptoms, given the atypical visual phenomena preceding the headache onset."
+    },
+    {
+        "positive_features": [
+            "Signs of systemic illness with new-onset headache",
+            "Check for Temporomandibular Disorder"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Require urgent specialist consultation and/or investigation",
+        "text": "**Generated Clinical Note:**  \n*\"A 45-year-old male presents to the clinic with complaints of a persistent headache accompanied by low-grade fever, fatigue, and generalized malaise that began three days ago. The patient notes that the headache is dull and bilateral, with a mild throbbing sensation, and it intensifies in the evening. Upon further questioning, he reports recent unintentional weight loss over the past month and occasional night sweats. The patient also describes increased discomfort around the jaw area, specifically when chewing or yawning, noting episodes of jaw clicking and occasional locking. On physical examination, palpation of the temporomandibular joint (TMJ) reveals tenderness and mild crepitus on the right side, with limited range of motion in opening the mouth. Laboratory findings indicate elevated inflammatory markers. Given the comprehensive clinical evaluation, the patient is diagnosed with both signs of systemic illness contributing to the new-onset headache, likely indicative of a systemic inflammatory condition, and Temporomandibular Disorder, as evidenced by TMJ dysfunction and symptoms.\"*"
+    },
+    {
+        "positive_features": [
+            "Thunderclap headache",
+            "Check for Persistent Headache Attributed to Head Trauma"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Send to emergency department for immediate CT to exclude subarachnoid hemorrhage",
+        "text": "**Clinical Note:**\n\nA 34-year-old male was evaluated in the emergency department after experiencing a sudden, severe headache described as the \"worst headache of his life,\" which reached maximum intensity within seconds. The onset coincided with a minor motor vehicle accident in which the patient experienced a brief loss of consciousness. Approximately 10 minutes following the incident, he noted excruciating, diffuse head pain accompanied by photophobia and mild neck stiffness. Over the subsequent week, he continued to endure a persistent, throbbing headache that fluctuated in intensity but did not fully resolve.\n\nOn clinical examination, the patient had difficulty concentrating and exhibited mild scalp tenderness. Neurological assessment revealed no focal deficits. A non-contrast CT scan of the head performed shortly after the incident showed no acute intracranial hemorrhage or skull fractures. However, given the abrupt onset of the headache and its persistence, the differential diagnosis included Thunderclap headache secondary to the trauma.\n\nThe detailed clinical history and examination findings led to dual diagnoses of Thunderclap headache likely precipitated by the traumatic event, and Persistent Headache Attributed to Head Trauma given the ongoing symptoms post-accident. The patient did not exhibit features of nausea, vomiting, or visual changes."
+    },
+    {
+        "positive_features": [
+            "Acute angle-closure glaucoma",
+            "New headache in patients over 50 with symptoms of temporal arteritis"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Send immediately for ophthalmological assessment or emergency department",
+        "text": "**Generated Clinical Note:**\n\nA 67-year-old male presents to the clinic with sudden onset of severe right-sided eye pain and blurred vision, accompanied by generalized headache and tenderness over the right temporal region. The patient reports experiencing halos around lights and significant nausea. Symptoms began acutely in the last 12 hours. He denies any previous episodes of similar eye pain or headaches. On physical examination, the right eye exhibits a fixed, mid-dilated pupil with pronounced conjunctival injection, and intraocular pressure is markedly elevated. There is palpable tenderness and thickening over the right temporal artery, which appears erythematous upon inspection. Laboratory results show an elevated erythrocyte sedimentation rate (ESR) and C-reactive protein (CRP). Based on the clinical presentation of acute ocular symptoms and temporal headache with inflammatory markers, the patient is diagnosed with both Acute Angle-Closure Glaucoma and New Headache in Patients Over 50 with Symptoms of Temporal Arteritis."
+    },
+    {
+        "positive_features": [
+            "New headache in patients over 50 with symptoms of temporal arteritis",
+            "Check for Atypical Headaches or Changes in Pattern"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent investigation and possible temporal artery biopsy required",
+        "text": "**Generated Clinical Note:**\n\n\"A 67-year-old male presents to the clinic with a new-onset headache that has persisted for the past few weeks. The headache is described as a throbbing pain located primarily in the bilateral temporal regions. The patient notes that the pain is exacerbated by chewing, and he has also experienced scalp tenderness. He reports recent episodes of double vision and generalized fatigue. Upon further questioning, he mentions that this headache pattern is different from any headaches he has experienced in the past, which were typically mild and infrequent tension-type headaches.\n\nPhysical examination reveals temporal artery tenderness and diminished pulsation bilaterally. The patient's ESR is markedly elevated, supporting a suspicion of temporal arteritis. Additionally, a comprehensive review of systems highlights that the patient has noticed a shift from his previously sporadic tension headaches to continuous, atypical headaches with new characteristics over the past month.\n\nGiven the presentation of new headache symptoms in a patient over 50 years of age, temporal artery tenderness, and changes in headache pattern, the patient was diagnosed with both new headache in patients over 50 with symptoms suggesting temporal arteritis, and atypical headache changes, warranting further evaluation.\""
+    },
+    {
+        "positive_features": [
+            "Acute angle-closure glaucoma",
+            "Check for Persistent Headache Attributed to Head Trauma"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Send immediately for ophthalmological assessment or emergency department",
+        "text": "**Generated Clinical Note:**  \n\"A 45-year-old male presents to the emergency department with complaints of intense ocular pain, bilateral headaches, and a recent history of blurred vision. The patient reports that the eye pain and blurred vision began acutely following an evening at the cinema. He notes the onset of the headache occurred after a fall two weeks prior while lifting heavy equipment at work, resulting in a minor head injury. \n\nThe headache is described as a constant, dull ache, localized to the frontal region, exacerbated by movement or bright lights. Upon further questioning, he reports intermittent episodes of nausea and describes visual halos around lights. Examination reveals a left eye with conjunctival redness, a mid-dilated non-reactive pupil, and elevated intraocular pressure. Neurological examination is significant for tenderness over the frontal scalp but no focal neurological deficits. Imaging revealed no structural abnormalities, though clinical assessment suggests persistent headache secondary to mild head trauma. \n\nThe patient is diagnosed with both Acute Angle-Closure Glaucoma, evidenced by ocular symptoms and elevated intraocular pressure, and Persistent Headache Attributed to Head Trauma, given the chronicity and temporal onset post-trauma.\""
+    },
+    {
+        "positive_features": [
+            "Check for Cervicogenic Headache",
+            "Check for Cluster Headache and Other Uncommon Syndromes"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider Cervicogenic Headache",
+        "text": "**Clinical Note:**\n\nA 35-year-old male presents to the neurology clinic with complaints of recurrent episodes of intense, unilateral headaches located predominantly over the right occipital region, extending to the right periorbital area. The headaches have been occurring almost daily for the past two months, with episodes lasting 1-2 hours, peaking in minutes, and occurring predominantly at night. Each episode is accompanied by ipsilateral lacrimation, nasal congestion, and ptosis. \n\nThe patient reports a history of neck stiffness and pain that often precedes the onset of the headache by several hours. He notes that the neck discomfort is aggravated by certain postures, particularly after long durations of computer use, and is often alleviated by cervical massage. On examination, there is marked tenderness over the right cervical paraspinal muscles and restricted neck rotation to the right, without any focal neurological deficits.\n\nGiven the clinical presentation, the patient was diagnosed with both Cervicogenic Headache, characterized by the unilateral head pain and associated neck symptoms, and Cluster Headache, evidenced by the episodic, unilateral periorbital pain and associated autonomic features."
+    },
+    {
+        "positive_features": [
+            "Signs of systemic illness with new-onset headache",
+            "Papilledema in alert patient without focal neurological signs"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Require urgent specialist consultation and/or investigation",
+        "text": "**Generated Clinical Note:**  \n\"A 28-year-old male presents to the emergency department with a 3-day history of progressively worsening headache and intermittent fever. He reports associated symptoms of chills, myalgias, and generalized fatigue. On examination, the patient is alert and oriented, although clearly in discomfort due to the headache. Vital signs reveal a low-grade fever of 38.3\u00b0C. Ophthalmologic examination shows bilateral papilledema on fundoscopic evaluation. Neurological examination is remarkable for an unremarkable motor and sensory assessment with intact cranial nerves and no demonstrations of focal neurological deficits. Laboratory investigations reveal an elevated white blood cell count and elevated inflammatory markers. Due to the presence of signs of systemic illness characterized by fever and inflammatory markers along with the new-onset headache and confirmed papilledema, the patient was diagnosed with both Signs of systemic illness with new-onset headache and Papilledema in an alert patient without focal neurological signs.\""
+    },
+    {
+        "positive_features": [
+            "Check for Cervicogenic Headache",
+            "Check for Unexplained Focal Signs"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider Cervicogenic Headache",
+        "text": "**Clinical Note:**\n\nA 45-year-old male presents with persistent head pain that originated in the neck and radiates anteriorly towards the frontal region. The patient reports that the headache intensifies during neck movements and prolonged periods of poor posture, such as when sitting at his desk for extended hours. He describes the pain as a dull, aching sensation that has persisted for several weeks, and has episodic sharp exacerbations. The patient denies any aura, photophobia, or phonophobia but does describe frequent stiffness in the neck.\n\nOn neurological examination, there are unexplained focal signs, including mild weakness in the right extremities and reduced grip strength in the right hand. These symptoms raise concerns given the lack of a previous injury or neurological diagnosis. No aphasia, sensory loss, or cranial nerve deficits are noted. A focused musculoskeletal exam reveals tenderness over the cervical paraspinal muscles and restricted range of motion in the cervical spine, supporting the diagnosis of cervicogenic headache.\n\nGiven the clinical presentation of neck-related headache and the unexpected focal neurological deficits, the patient was diagnosed with both cervicogenic headache and unexplained focal signs. Further investigation is warranted to elucidate the cause of his focal neurological symptoms."
+    },
+    {
+        "positive_features": [
+            "Acute angle-closure glaucoma",
+            "Check for Temporomandibular Disorder"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Send immediately for ophthalmological assessment or emergency department",
+        "text": "**Clinical Note:**\n\nA 55-year-old male presents to the outpatient clinic with a sudden onset of severe headache, predominantly localized around the right ocular region, accompanied by blurred vision and halos around lights, which began abruptly six hours ago. He also reports nausea and mild vomiting. The patient notes recurring episodes of jaw pain and difficulty when chewing over the past three months, with occasional clicking noise emanating from the right temporomandibular joint.\n\nUpon examination, the patient's right eye is notably inflamed with a shallow anterior chamber and a mid-dilated, non-reactive pupil. Intraocular pressure (IOP) is significantly elevated in the right eye. Visual field testing demonstrates peripheral vision loss. He denies any previous episodes of eye pain or visual disturbances.\n\nAdditionally, palpation of the temporomandibular joint reveals tenderness and crepitus on the right side, with limited range of motion during jaw opening. No deviations in the mandibular trajectory were observed. The patient acknowledges a history of nocturnal bruxism but has not sought prior evaluation for these symptoms.\n\nBased on the clinical evaluation, the patient is diagnosed with Acute Angle-Closure Glaucoma and is referred for further investigation of Temporomandibular Disorder."
+    },
+    {
+        "positive_features": [
+            "Check for Cluster Headache and Other Uncommon Syndromes",
+            "Check for Late Onset Headache"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider Specialist Referral for Investigation and Treatment",
+        "text": "**Generated Clinical Note:**\n\n\"A 67-year-old male presents to the neurology clinic with complaints of excruciating unilateral headache episodes that have been recurring predominantly at night for the past month. He describes the pain as a burning and piercing sensation localized to the right temple and behind the right eye, accompanied by ipsilateral lacrimation, rhinorrhea, and ptosis. The headache episodes last about 90 minutes and occur multiple times per night, causing significant sleep disturbance. \n\nAdditionally, the patient reports the first occurrence of these headaches four weeks ago, with no prior history of similar symptoms. He also experienced a distinct new type of headache two days ago, characterized by a constant dull ache with pressure-like quality in the occipital region. Upon further questioning, he denies any aura, photophobia, phonophobia, or nausea associated with this second headache type.\n\nOn physical exam, there is right-sided conjunctival injection and nasal congestion. Neurologic examination is otherwise unremarkable. Given the patient's age and symptom profile, diagnostic focus was placed on both cluster headaches and an uncommon syndrome. Neuroimaging revealed no intracranial abnormalities.\n\nConsidering the clinical presentation and patient's age at onset, he was diagnosed with both Cluster Headache and New Daily Persistent Headache, categorized under late-onset headache due to the recent and abrupt initiation in an older individual.\""
+    },
+    {
+        "positive_features": [
+            "Headache with fever and neck stiffness",
+            "Check for Cluster Headache and Other Uncommon Syndromes"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Send immediately to emergency department for CT and lumbar puncture",
+        "text": "**Clinical Note:**\n\nA 37-year-old male presents to the emergency department complaining of severe headache and high fever over the past 48 hours. He describes the headache as throbbing and located primarily over the left temporal and orbital areas, accompanied by photophobia and a sensation of fullness within the eye. The headache episodes occur frequently throughout the day, with each lasting approximately 45 minutes. His medical history reveals occasional sinus infections, but no previous instances of headaches of this severity.\n\nThe patient reports neck stiffness and difficulty moving his head, with associated chills and fatigue. He denies any recent travel, tick exposure, or immunosuppression. Neurological examination reveals nuchal rigidity but no focal neurological deficits. There is conjunctival injection and ptosis observed on the left side during the headache episodes.\n\nGiven the combination of fever, headache, and neck stiffness, bacterial meningitis is strongly considered. However, the focal and episodic nature of the left-sided headache, coupled with the autonomic features, prompts an evaluation for Cluster Headache. Consideration is given to other uncommon headache syndromes such as Paroxysmal Hemicrania due to the circadian rhythmicity of the episodes.\n\nA lumbar puncture was performed to evaluate for meningitis, and the patient exhibits specific criteria indicative of Cluster Headache. The concurrent diagnosis of bacterial meningitis and Cluster Headache was established based on the clinical presentation and investigative findings."
+    },
+    {
+        "positive_features": [
+            "Acute angle-closure glaucoma",
+            "New headache in patients over 50 with symptoms of temporal arteritis"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Send immediately for ophthalmological assessment or emergency department",
+        "text": "**Generated Clinical Note:**  \n*\"A 68-year-old male presents with sudden onset of severe right eye pain, visual disturbances, and a new temporal headache. The patient reports blurred vision and seeing halos around lights beginning last evening, accompanied by nausea and vomiting. He describes the headache as a sudden, throbbing pain located over his right temple, which has persisted for several weeks and particularly worsens with jaw movement. On physical examination, his right eye is red with a fixed mid-dilated pupil and corneal edema, and intraocular pressure measurements are markedly elevated. Examination of the temporal region reveals a tender and thickened temporal artery. Laboratory investigations reveal an elevated erythrocyte sedimentation rate (ESR). The patient has been diagnosed with both Acute Angle-Closure Glaucoma and a New Headache with symptoms indicative of Temporal Arteritis.\"*"
+    }
+]

@@ -1,0 +1,137 @@
+{
+  "symptoms": {
+    "nodes": [
+      {
+        "name": "Suspicious low back pain such as that associated with reproducible percussion tenderness",
+        "yes_action": "Actions for patients with unexplained symptoms of metastatic prostate cancer",
+        "no_node": "Severe bone pain"
+      },
+      {
+        "name": "Severe bone pain",
+        "yes_action": "Actions for patients with unexplained symptoms of metastatic prostate cancer",
+        "no_node": "Weight loss, especially in the elderly"
+      },
+      {
+        "name": "Weight loss, especially in the elderly",
+        "yes_action": "Actions for patients with unexplained symptoms of metastatic prostate cancer",
+        "no_node": "LUTS symptoms with no urinary tract infection"
+      },
+      {
+        "name": "LUTS symptoms with no urinary tract infection",
+        "yes_action": "Actions for patients with LUTS",
+        "no_node": "Incidental elevated age-based PSA findings"
+      },
+      {
+        "name": "Incidental elevated age-based PSA findings",
+        "yes_action": "Actions for patients with incidental elevated PSA results",
+        "no_node": "End of Decision Tree"
+      }
+    ]
+  },
+  "actions for patients with unexplained symptoms of metastatic prostate cancer": {
+    "nodes": [
+      {
+        "name": "Prostate is hard or irregular on DRE",
+        "yes_action": "Urgent referral to a urologist or a prostate cancer DAP within 1 week with additional communication (e.g., telephone call, fax)",
+        "no_node": "PSA level is ≥20 µg/L"
+      },
+      {
+        "name": "PSA level is ≥20 µg/L",
+        "yes_action": "Urgent referral to a urologist or a prostate cancer DAP within 1 week with additional communication (e.g., telephone call, fax)",
+        "no_node": "PSA level is between 10 and 20 µg/L"
+      },
+      {
+        "name": "PSA level is between 10 and 20 µg/L",
+        "yes_action": "Semiurgent referral to a urologist or a prostate cancer DAP within 2 weeks",
+        "no_node": "PSA level is <10 µg/L"
+      },
+      {
+        "name": "PSA level is <10 µg/L",
+        "yes_action": "Consider other metastatic cancers. If suspicion of prostate cancer persists, nonurgent referral to a urologist or a prostate cancer DAP within 4 weeks",
+        "no_node": "End of Decision Tree"
+      }
+    ]
+  },
+  "actions for patients with luts": {
+    "nodes": [
+      {
+        "name": "Prostate is hard or irregular on DRE",
+        "yes_action": "Order a PSA test and give a nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks",
+        "no_node": "Prostate is hard or irregular on DRE and age-based PSA level is elevated but <10 µg/L"
+      },
+      {
+        "name": "Prostate is hard or irregular on DRE and age-based PSA level is elevated but <10 µg/L",
+        "yes_action": "Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks",
+        "no_node": "Prostate is hard or irregular on DRE and PSA level is between 10 and 20 µg/L"
+      },
+      {
+        "name": "Prostate is hard or irregular on DRE and PSA level is between 10 and 20 µg/L",
+        "yes_action": "Urgent referral with possible additional communication for consultation with a urologist or prostate cancer DAP within 1 week",
+        "no_node": "PSA level ≥20 µg/L"
+      },
+      {
+        "name": "PSA level ≥20 µg/L",
+        "yes_action": "Urgent referral with possible additional communication for consultation with a urologist or prostate cancer DAP within 1 week",
+        "no_node": "DRE findings are normal and PSA level is between 10 and 20 µg/L"
+      },
+      {
+        "name": "DRE findings are normal and PSA level is between 10 and 20 µg/L",
+        "yes_action": "Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks",
+        "no_node": "DRE findings are normal and age-based PSA level is elevated but <10 µg/L"
+      },
+      {
+        "name": "DRE findings are normal and age-based PSA level is elevated but <10 µg/L",
+        "yes_action": "nomograms",
+        "no_node": "End of Decision Tree"
+      }
+    ]
+  },
+  "actions for patients with incidental elevated psa results": {
+    "nodes": [
+      {
+        "name": "Prostate is hard or irregular on DRE and age-based PSA level is elevated but <10 µg/L",
+        "yes_action": "Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks",
+        "no_node": "Prostate is hard or irregular on DRE and PSA level is between 10 and 20 µg/L"
+      },
+      {
+        "name": "Prostate is hard or irregular on DRE and PSA level is between 10 and 20 µg/L",
+        "yes_action": "Urgent referral with possible additional communication for consultation with a urologist or prostate cancer DAP within 1 week",
+        "no_node": "PSA level ≥20 µg/L"
+      },
+      {
+        "name": "PSA level ≥20 µg/L",
+        "yes_action": "Urgent referral with possible additional communication for consultation with a urologist or prostate cancer DAP within 1 week",
+        "no_node": "DRE findings are normal and PSA level is between 10 and 20 µg/L"
+      },
+      {
+        "name": "DRE findings are normal and PSA level is between 10 and 20 µg/L",
+        "yes_action": "Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks",
+        "no_node": "DRE findings are normal and age-based PSA level is elevated but <10 µg/L"
+      },
+      {
+        "name": "DRE findings are normal and age-based PSA level is elevated but <10 µg/L",
+        "yes_action": "nomograms",
+        "no_node": "End of Decision Tree"
+      }
+    ]
+  },
+  "nomograms": {
+    "nodes": [
+      {
+        "name": "Risk of high-grade prostate cancer is <5%",
+        "yes_action": "Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and FP or other PCP",
+        "no_node": "Risk of high-grade prostate cancer is between 5% and 20%"
+      },
+      {
+        "name": "Risk of high-grade prostate cancer is between 5% and 20%",
+        "yes_action": "Discussion about other management options, based on patient preference, could include referral to a urologist or a prostate DAP or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and FP or other PCP",
+        "no_node": "Risk of high-grade prostate cancer is >20%"
+      },
+      {
+        "name": "Risk of high-grade prostate cancer is >20%",
+        "yes_action": "Nonurgent referral and expectation of consultation with a urologist or prostate cancer DAP within 4 weeks",
+        "no_node": "End of Decision Tree"
+      }
+    ]
+  }
+}

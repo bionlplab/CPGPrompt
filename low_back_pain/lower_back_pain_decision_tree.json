@@ -1,0 +1,51 @@
+{
+  "nodes": [
+    {
+      "name": "Conduct a full assessment",
+      "yes_action": null,
+      "no_node": "Any Red Flags?",
+      "criteria": [
+        "history taking",
+        "physical and neurological exam",
+        "evaluation of Red Flags",
+        "evaluation of Yellow Flags"
+      ],
+      "min_criteria": 4
+    },
+    {
+      "name": "Any Red Flags?",
+      "yes_action": "Refer for immediate evaluation and treatment (e.g., emergency room, relevant specialist)",
+      "no_node": "Acute and Subacute (within 12 weeks of pain onset)",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Acute and Subacute (within 12 weeks of pain onset)",
+      "yes_action": "Educate patient that low back pain typically resolves within a few weeks; Prescribe self-care strategies; Encourage early return to work; Recommend physical activity and/or exercise; Consider analgesics in this order: Acetaminophen, NSAIDs, short course muscle relaxants, short-acting opioids (rarely, for severe pain)",
+      "no_node": "Chronic (more than 12 weeks since pain onset)",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Chronic (more than 12 weeks since pain onset)",
+      "yes_action": "Prescribe physical or therapeutic exercise; Consider analgesics: Acetaminophen, NSAIDs, low dose tricyclic antidepressants, short-term cyclobenzaprine for flare-ups; Referral options: Community-based active rehabilitation program, Community-based self-management/cognitive behavioural therapy program; Additional options: Progressive muscle relaxation, Acupuncture, Massage therapy, TENS as adjunct to active therapy",
+      "no_node": "Moderate to Severe Pain",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Moderate to Severe Pain",
+      "yes_action": "Consider opioids (for appropriate patients: refer to the Canadian National Opioid Guideline); Referral options: Multidisciplinary chronic pain program, Epidural steroids (for short-term relief of radicular pain), Prolotherapy in conjunction with exercise",
+      "no_node": "Reassess (1-6 weeks)",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Reassess (1-6 weeks)",
+      "yes_action": "If patient is not returning to normal function or symptoms are worsening, consider referral: Physical therapist, Chiropractor, Osteopathic physician, Physician specializing in musculoskeletal medicine, Spinal surgeon (for unresolved radicular symptoms), Multidisciplinary pain program (if not returning to work)",
+      "no_node": "End of Decision Tree",
+      "criteria": null,
+      "min_criteria": null
+    }
+  ]
+}

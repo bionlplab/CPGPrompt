@@ -1,0 +1,1176 @@
+positive_features,negative_features,action,text,category,diagnosis,traversal_steps
+"['Suspicious low back pain such as that associated with reproducible percussion tenderness', 'Prostate is hard or irregular on DRE']",,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"**Clinical Note:**
+
+A 68-year-old male presents with a 3-month history of low back pain, characterized by dull aching exacerbated by percussion over the lumbar region. The patient reports no history of injury or constitutional symptoms such as fever or weight loss. On examination, digital rectal examination reveals a prostate that is notably hard and irregular in texture, raising suspicion for a neoplastic process. Laboratory investigations and imaging studies have been initiated to evaluate the underlying cause of these findings.",single positive,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week""
+]"
+"['Suspicious low back pain such as that associated with reproducible percussion tenderness', 'PSA level greater than or equal to 20 micrograms per liter']",,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"**Clinical Note:**
+
+A 68-year-old male presents with complaints of persistent low back pain for the past two months, which he describes as localized and severe over the lower lumbar region. The pain is notably exacerbated by percussion tenderness on physical examination. He reports no history of trauma or recent physical overexertion. Laboratory results reveal an elevated prostate-specific antigen (PSA) level of 25 micrograms per liter, raising concerns for potential underlying prostatic pathology. Further evaluation is warranted to assess for prostate malignancy given the elevated PSA and suspicious musculoskeletal findings.",single positive,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"[
+  ""Does the patient have a hard or irregular prostate upon a digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or higher? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week""
+]"
+"['Suspicious low back pain such as that associated with reproducible percussion tenderness', 'PSA level between 10 and 20 micrograms per liter']",,Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks,"**Clinical Note:**
+
+""A 68-year-old male presents with complaints of persistent low back pain for two months, which he describes as a deep ache aggravated by activity and localized percussion over the lumbar region. The patient denies any history of injury or previous lumbar issues. On examination, percussion of the lower back produces reproducible tenderness, prompting concern for non-mechanical etiology. Serum Prostate-Specific Antigen (PSA) is elevated at 15 micrograms per liter, warranting further evaluation for potential prostate pathology. There are no associated urinary symptoms or systemic signs such as fever or weight loss. The patient has no significant past medical history relevant to malignancies.""",single positive,Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or higher? \u2192 No"",
+  ""Is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks""
+]"
+"['Suspicious low back pain such as that associated with reproducible percussion tenderness', 'PSA level less than 10 micrograms per liter']",,"Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks","**Clinical Vignette:**
+
+A 68-year-old male presents with intermittent low back pain, which he describes as aching and localized to the lumbar region. The pain exacerbates upon percussion, suggesting potential osseous involvement. He reports the onset of symptoms over the last two months, without associated neurological deficits, fever, or recent trauma. Laboratory workup reveals a prostate-specific antigen (PSA) level of 9 micrograms per liter, which is within normal limits for his age group. A digital rectal exam shows a smooth prostate with no discernible nodularity or irregularity. The patient is currently asymptomatic from a urological standpoint with no urinary complaints. Further investigation into the etiology of his back pain is warranted.",single positive,"Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks","[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or higher? \u2192 No"",
+  ""Is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level less than 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks""
+]"
+"['Severe bone pain', 'Prostate is hard or irregular on DRE']",,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"**Clinical Note:**
+
+A 68-year-old male presents with severe bone pain predominantly in his lower back and hips, significantly impairing his mobility. The onset of pain has been gradual over the past few months, and he reports it as progressively worsening with no relief from over-the-counter analgesics. He denies recent falls or injuries and has not experienced any fever or weight loss. 
+
+Upon examination, a digital rectal exam reveals a hard, irregular prostate, raising suspicion for malignancy. Laboratory work-up and imaging studies are pending to further assess for potential metastatic disease. Initial examination indicates no palpable lymphadenopathy, and neurological evaluation is unremarkable except for limited range of motion due to pain.",single positive,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"[
+  ""Does the patient have a hard or irregular prostate upon examination with a digital rectal exam (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week""
+]"
+"['Severe bone pain', 'PSA level greater than or equal to 20 micrograms per liter']",,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"**Clinical Note:**
+
+A 68-year-old male presents to the clinic with complaints of severe, diffuse bone pain, primarily affecting the lower back and hips. The patient rates the pain as 8/10 and reports it has progressively worsened over the past few months, severely impacting daily activities and mobility. He denies any history of trauma or recent vigorous exercise. Laboratory tests reveal an elevated prostate-specific antigen (PSA) level of 35 micrograms per liter. Physical examination is notable for hesitation on movement due to pain and discomfort during palpation of the affected areas. Further imaging and assessment are warranted to explore underlying etiology.",single positive,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"[
+  ""Is the patient's prostate hard or irregular during the digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week""
+]"
+"['Severe bone pain', 'PSA level between 10 and 20 micrograms per liter']",,Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks,"**Clinical Note:**
+
+A 72-year-old male presents with severe, debilitating bone pain primarily localized to the lower back and hips, with a duration of three months. The pain is worsening, significantly impacting his mobility and quality of life. He reports no history of trauma or recent falls. Laboratory evaluation reveals a prostate-specific antigen (PSA) level of 15 micrograms per liter. Physical examination is notable for tenderness upon palpation over the lumbar spine and hips. No neurological deficits are observed. Further imaging studies are pending to evaluate the extent and cause of his symptoms.",single positive,Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or higher? \u2192 No"",
+  ""Is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks""
+]"
+"['Severe bone pain', 'PSA level less than 10 micrograms per liter']",,"Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks","**Clinical Note:**
+
+A 72-year-old male presents to the clinic with significant worsening bone pain, particularly affecting his lower back and hips over the past two months. The patient describes the pain as severe and constant, significantly impairing his mobility and daily activities. He denies any recent trauma or history of falls. Physical examination confirms tenderness over the affected areas without any signs of acute injury or infection.
+
+Laboratory tests show a serum PSA level of 8.7 micrograms per liter, which is below the threshold typically associated with prostate complications. Given these findings, further assessment for possible metastatic prostate cancer or other causes for the severe bone pain is recommended. No other systemic symptoms are reported at this time.",single positive,"Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks","[
+  ""Does the patient have a prostate that feels hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level at least 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level less than 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks""
+]"
+"['Weight loss, especially in the elderly', 'Prostate is hard or irregular on DRE']",,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"**Clinical Note:**
+
+A 78-year-old male presents to the clinic with a significant weight loss of approximately 10 kilograms over the past three months, without any intentional dietary changes. He reports fatigue but denies any gastrointestinal symptoms such as nausea, vomiting, or changes in bowel habits. Notably, his appetite has decreased. He also mentions frequent urination, particularly nocturia, but no hematuria or dysuria. On examination, the digital rectal exam reveals a prostate that is notably hard and irregular. No adenopathy is palpated. Vital signs are stable, and physical examination does not indicate any acute distress. Laboratory results are pending to assess further etiology of his symptoms. Continues to be under evaluation for potential malignancy or other systemic causes of his condition.",single positive,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"[
+  ""Does the patient have a hard or irregular prostate upon a digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week""
+]"
+"['Weight loss, especially in the elderly', 'PSA level greater than or equal to 20 micrograms per liter']",,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"**Clinical Note:**  
+*A 78-year-old male has presented with significant unintentional weight loss of approximately 15 pounds over the past three months. He reports feeling more fatigued than usual and has had a decrease in appetite. A comprehensive history reveals no recent changes in diet or physical activity levels. On physical examination, the patient appears frail compared to previous assessments. Laboratory investigations have revealed a prostate-specific antigen (PSA) level of 23 micrograms per liter. The elevated PSA alongside the unexplained weight loss raises concern for possible prostate malignancy. Additional evaluation is warranted to investigate further.*",single positive,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"[
+  ""Does the patient exhibit a hard or irregular prostate upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or higher? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week""
+]"
+"['Weight loss, especially in the elderly', 'PSA level between 10 and 20 micrograms per liter']",,Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks,"**Clinical Note:**
+
+*An 82-year-old male was referred by his primary care physician for evaluation of unexplained weight loss over the past six months, totaling approximately 15 pounds. The patient denies any changes in diet or activity levels and reports normal appetite. He has no significant history of illness apart from mild hypertension, managed with medication. Physical examination reveals an alert and oriented elderly gentleman with a frail appearance but normal vital signs. Laboratory assessment shows a PSA level of 16 micrograms per liter, raising concern for possible prostate pathology. Digital rectal examination encounters moderate enlargement of the prostate without palpable nodules. Further evaluation is recommended to assess potential malignant processes.*",single positive,Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks,"[
+  ""Does the patient have a prostate that feels hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or higher? \u2192 No"",
+  ""Is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks""
+]"
+"['Weight loss, especially in the elderly', 'PSA level less than 10 micrograms per liter']",,"Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks","**Clinical Note:**
+
+A 79-year-old male presents to the clinic with a concern of unintended weight loss over the past 3 months, reporting a total loss of approximately 15 pounds. The patient has no significant dietary changes or increased physical activity to account for the weight loss. He denies any other systemic symptoms such as night sweats or fever. 
+
+On physical examination, the patient appears somewhat cachectic but in no acute distress. Vital signs are stable, with blood pressure at 130/85 mmHg and pulse within normal limits. Abdominal examination shows no palpable masses or organomegaly. The digital rectal examination is unremarkable with no nodularity or hardness noted on palpation.
+
+Laboratory tests reveal a Prostate-Specific Antigen (PSA) level of 8.5 micrograms per liter, which is below the threshold often associated with significant prostate pathology. Other blood tests, including a complete blood count and metabolic panel, are within normal limits. No lymphadenopathy is appreciated.
+
+The clinical presentation suggests a need for further evaluation to determine the cause of weight loss, considering the patient's age and low PSA levels.",single positive,"Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks","[
+  ""Is the patient's prostate hard or irregular upon performing a digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level lower than 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks""
+]"
+"['LUTS symptoms with no urinary tract infection', 'Prostate is hard or irregular on DRE']",,Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"**Clinical Note:**
+
+A 68-year-old male presents with a six-month history of lower urinary tract symptoms (LUTS), including urgency, hesitancy, and weak urinary stream. The patient denies dysuria, fever, or hematuria. Urinalysis is unremarkable, showing no signs of urinary tract infection. Digital rectal examination (DRE) reveals a hard, irregular prostate. The patient's PSA levels are pending for further evaluation. No other abnormalities are observed on physical examination.",single positive,Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Does the digital rectal exam indicate that the patient's prostate is hard or irregular? \u2192 Yes"",
+  ""Final Recommendation: Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"['LUTS symptoms with no urinary tract infection', 'Prostate is hard or irregular on DRE and the age-based PSA level is elevated but less than 10 micrograms per liter']",,Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"**Clinical Note:**
+
+A 68-year-old male presents with lower urinary tract symptoms (LUTS), including urgency, frequency, and nocturia. He reports no dysuria or hematuria and denies recent fever or chills. Urinalysis shows no evidence of urinary tract infection. Digital rectal examination (DRE) reveals a prostate that is hard and irregular. Serum prostate-specific antigen (PSA) testing returns an elevated value of 8.5 micrograms per liter, which is higher than the age-based reference range. Further evaluation is warranted given these findings and the absence of infection.",single positive,Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"['LUTS symptoms with no urinary tract infection', 'Prostate is hard or irregular on DRE and the PSA level is between 10 and 20 micrograms per liter']",,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**
+
+A 66-year-old male presents with lower urinary tract symptoms (LUTS) including increased urinary frequency, urgency, nocturia, and weak urinary stream. The patient reports these symptoms have persisted over the past six months but denies any dysuria or hematuria. Urinalysis confirms the absence of urinary tract infection. On physical examination, digital rectal exam (DRE) reveals the prostate to be hard and irregular. Serum prostate-specific antigen (PSA) level is evaluated and found to be elevated at 14 micrograms per liter. The findings raise concern for possible prostate malignancy, warranting further evaluation.",single positive,Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Does the patient have a hard or irregular prostate upon DRE examination? \u2192 Yes"",
+  ""Final Recommendation: Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"['LUTS symptoms with no urinary tract infection', 'PSA level is greater than or equal to 20 micrograms per liter']",,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**  
+A 68-year-old male presents with lower urinary tract symptoms (LUTS), including frequency, urgency, nocturia, and weak urinary stream. The patient denies dysuria or hematuria and has no history of urinary tract infections. Physical examination is unremarkable. Laboratory results show a prostate-specific antigen (PSA) level of 22 micrograms per liter. Urinalysis is normal, confirming the absence of urinary tract infection. Further evaluation for prostate malignancy is indicated based on elevated PSA levels and LUTS presentation.",single positive,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Could you confirm if the patient has a prostate that feels hard or irregular upon DRE, along with an age-based PSA level that is elevated but still below 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular on a DRE, and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week""
+]"
+"['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the PSA level is between 10 and 20 micrograms per liter']",,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"**Clinical Note:**
+
+A 62-year-old male presents with lower urinary tract symptoms (LUTS) including frequency, nocturia, and hesitant stream over the past six months. He denies dysuria or fever, and a urinalysis confirms no evidence of a urinary tract infection. Digital rectal examination reveals a prostate that is smooth and of normal size without nodules or tenderness. Laboratory evaluation shows a serum prostate-specific antigen (PSA) level of 12 micrograms per liter. Further diagnostic assessment is considered due to the PSA value being elevated beyond age-related norms.",single positive,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"[
+  ""Is the patient's prostate hard or irregular during the digital rectal examination (DRE)? \u2192 No"",
+  ""Does the patient have a hard or irregular prostate detected during a DRE, along with an elevated age-based PSA level that is under 10 micrograms per liter? \u2192 No"",
+  ""Is there evidence that the patient has a hard or irregular prostate observed during a DRE, along with a PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Does the patient have normal DRE findings with a PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks""
+]"
+"['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is less than 5 percent']",,"Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**
+
+A 62-year-old male presents with lower urinary tract symptoms (LUTS) including increased frequency, nocturia, and urgency. He denies dysuria, hematuria, or fever. Urinalysis is negative for infection. Digital rectal examination (DRE) reveals a normal prostate, with no palpable nodules or asymmetry. Serum prostate-specific antigen (PSA) level is measured at 7.8 micrograms per liter, elevated for his age, but less than 10 micrograms per liter. Based on clinical assessment and PSA levels, the risk of high-grade prostate cancer is calculated to be less than 5 percent. Further evaluation and monitoring are recommended given the findings and patient's age-related risk factors.",single positive,Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's prostate hard or irregular upon a DRE, and is the age-based PSA level elevated but less than 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is between 5 percent and 20 percent']",,"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**
+
+A 65-year-old male presents with lower urinary tract symptoms (LUTS) including increased urinary frequency, nocturia, and weak stream. There is no evidence of urinary tract infection as confirmed by negative urinalysis. Digital rectal examination (DRE) reveals a prostate of normal size and texture with no palpable nodules or abnormalities. Serum prostate-specific antigen (PSA) level is measured at 8.2 micrograms per liter, which is elevated for the patient's age. Based on the age-specific PSA and clinical parameters, the calculated risk of high-grade prostate cancer is assessed to be between 5 and 20 percent. Further diagnostic evaluation is warranted to ascertain the etiology of LUTS and assess the risk for high-grade malignancy.",single positive,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Does the patient have a prostate that feels hard or irregular during a DRE, and is their age-based PSA level elevated but still less than 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular upon DRE, and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's digital rectal examination (DRE) normal, with a PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks""
+]"
+"['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is greater than 20 percent']",,The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks,"**Clinical Note:**
+
+A 66-year-old male presents with lower urinary tract symptoms (LUTS), including increased frequency, urgency, and nocturia over the past several months. He reports no dysuria or hematuria. Basic urinalysis is performed and shows no evidence of urinary tract infection. Digital rectal examination (DRE) reveals a prostate with normal size and texture, without nodularity or irregularities. Laboratory tests indicate an elevated prostate-specific antigen (PSA) level of 8.5 µg/L, which is higher than the age-adjusted normal range. Further risk assessment, considering family history and PSA density, suggests a risk of over 20% for high-grade prostate cancer. The patient denies any weight loss or bone pain, and there is no family history of prostate cancer.",single positive,Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Is the patient's prostate hard or irregular during a digital rectal exam (DRE)? \u2192 No"",
+  ""Does the patient have a hard or irregular prostate upon DRE, and is the age-based PSA level elevated but less than 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"['Incidental elevated PSA results', 'Prostate is hard or irregular on DRE and the age-based PSA level is elevated but less than 10 micrograms per liter']",,Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"**Clinical Note:**
+
+A 63-year-old male was referred for urological evaluation following an incidental finding of elevated PSA levels during routine blood work. The patient's PSA level was recorded at 6.8 micrograms per liter, which exceeds the age-specific reference range but remains less than 10 micrograms per liter. The patient reports no urinary symptoms or changes in voiding habits. A digital rectal examination (DRE) reveals a prostate that is hard and irregular to palpation, indicative of potential pathological changes. Further diagnostic workup is recommended based on these findings. No additional systemic symptoms or significant medical history are reported.",single positive,Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Does the patient exhibit a hard or irregular prostate upon DRE, and do they have an elevated age-based PSA level that is less than 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"['Incidental elevated PSA results', 'Prostate is hard or irregular on DRE and the PSA level is between 10 and 20 micrograms per liter']",,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**
+
+A 68-year-old male presents for routine annual examination without any urological complaints. Incidental laboratory assessment reveals elevated PSA levels at 12 micrograms per liter. The patient is asymptomatic regarding urinary or erectile dysfunction. Digital rectal examination indicates the presence of a hard and irregular prostate surface. The patient denies any history of prostate issues or family history of prostate cancer. Further evaluation suggested given the abnormal findings in both PSA level and prostate palpation. No other significant abnormalities detected on physical examination. 
+
+---",single positive,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","[
+  ""Does the patient have a prostate that feels hard or irregular during a DRE and an age-based PSA level that is elevated, yet still less than 10 micrograms per liter? \u2192 No"",
+  ""Does the patient have a prostate that feels hard or irregular upon DRE, and a PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week""
+]"
+"['Incidental elevated PSA results', 'PSA level is greater than or equal to 20 micrograms per liter']",,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**
+
+A 68-year-old male was referred to the urology clinic following routine blood work that revealed an incidental finding of elevated PSA levels. The current PSA level is documented at 22 micrograms per liter, exceeding the age-specific reference range and warranting further evaluation. The patient reports no urinary symptoms, hematuria, or unexplained weight loss. A digital rectal examination reveals a prostate that is smooth and of normal size. Family history is negative for prostate cancer. Given the elevated PSA, the patient is advised to undergo further diagnostic imaging and possible biopsy to rule out malignancy. No other abnormal findings were noted on recent laboratory tests or physical examination.",single positive,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","[
+  ""Is the patient's prostate hard or irregular upon a digital rectal examination (DRE), and does their age-based PSA level show an elevation that is less than 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular during a digital rectal exam (DRE), and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week""
+]"
+"['Incidental elevated PSA results', 'DRE findings are normal and the PSA level is between 10 and 20 micrograms per liter']",,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"**Clinical Note:**
+
+A 65-year-old male with no significant urological history underwent routine health screening that revealed an incidental elevated PSA level of 15 micrograms per liter, noted to be between 10 and 20 micrograms per liter. The patient is asymptomatic, with no reported urinary symptoms, hematuria, or recent history of urinary tract infections. A digital rectal examination (DRE) was performed, and the findings were unremarkable, with no evidence of prostatic asymmetry, nodularity, or induration. The patient has no family history of prostate cancer and is in overall good health. Further evaluation is advised.",single positive,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"[
+  ""Is the patient experiencing a hard or irregular prostate upon digital rectal examination (DRE), along with an elevated age-based PSA level that is less than 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular upon DRE, and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Could you clarify if the patient's digital rectal examination findings are normal and if their PSA level is between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks""
+]"
+"['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is less than 5 percent']",,"Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**  
+""A 58-year-old male was found to have an incidental elevated prostate-specific antigen (PSA) level during routine screening, which was conducted without symptoms or prior suspicion of prostate pathology. The PSA level was noted to be elevated at 8.2 micrograms per liter, which is higher than age-based expectations but remains below the threshold of 10 micrograms per liter. Digital rectal examination (DRE) is unremarkable, indicating a normal prostate texture and size, without nodularity or irregularity. Based on current risk assessments, the likelihood of high-grade prostate cancer is assessed to be less than 5 percent. This suggests a low probability of aggressive malignancy at this time. Further evaluation and periodic monitoring are indicated to ensure ongoing assessment.""",single positive,"Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","[
+  ""Is the patient's risk of developing high-grade prostate cancer less than 5 percent? \u2192 Yes"",
+  ""Final Recommendation: Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider""
+]"
+"['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is between 5 percent and 20 percent']",,"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**  
+""A 66-year-old male was referred to the urology clinic following an incidental finding of elevated prostate-specific antigen (PSA) during routine screening. The patient's PSA level was noted to be 7.4 micrograms per liter, which is elevated for his age but less than 10 micrograms per liter. Digital rectal examination (DRE) performed today was normal, revealing no abnormalities such as nodules or induration of the prostate. Based on age-adjusted PSA levels and clinical guidelines, the patient's risk of high-grade prostate cancer is calculated to be between 5 percent and 20 percent. He reports no urinary symptoms or familiarly significant history of prostate cancer.""",single positive,"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","[
+  ""Is the patient's risk of having high-grade prostate cancer less than 5 percent? \u2192 No"",
+  ""Does the patient have a risk of developing high-grade prostate cancer that falls between 5 percent and 20 percent? \u2192 Yes"",
+  ""Final Recommendation: Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider""
+]"
+"['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is greater than 20 percent']",,The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks,"**Clinical Note:**
+
+A 62-year-old male with no significant urological history underwent routine blood tests as part of his annual health examination. The results revealed an incidental elevation in prostate-specific antigen (PSA) at 7.8 micrograms per liter, which is above the age-adjusted normal range but less than 10 micrograms per liter. On digital rectal examination (DRE), the prostate was found to be normal in size and consistency with no nodules or irregularities detected. Despite the normal DRE findings, further risk assessment indicates a greater than 20 percent likelihood of high-grade prostate cancer based on the elevated PSA level and the patient's age profile. The patient does not report any urinary symptoms or changes in general health.",single positive,The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks,"[
+  ""Is the patient's risk of developing high-grade prostate cancer less than 5 percent? \u2192 No"",
+  ""Does the patient have a risk of developing high-grade prostate cancer between 5 and 20 percent? \u2192 No"",
+  ""Does the patient have a risk of developing high-grade prostate cancer that is greater than 20 percent? \u2192 Yes"",
+  ""Final Recommendation: The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks""
+]"
+,['Suspicious low back pain such as that associated with reproducible percussion tenderness'],End of Decision Tree,"**Clinical Note:**
+
+A 67-year-old male presented to the clinic with complaints of persistent low back pain for the past two months. The pain is described as dull and aching, with occasional sharp exacerbations, and is notably worsened by activities such as standing or walking for extended periods. On physical examination, there is tenderness upon percussion of the lumbar spine, which specifically reproduces the patient's pain. The patient denies any recent trauma, and there are no accompanying neurological deficits or radiation of pain to the lower extremities. Importantly, he has not undergone a digital rectal examination (DRE) or prostate-specific antigen (PSA) testing to date. Past medical history includes hypertension, controlled with medication, but no history of malignancy. The plan today does not include performing a DRE or ordering a PSA test. Further assessment and diagnostic investigations are being considered to elucidate the cause of his symptoms.",no action,End of Decision Tree,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or more? \u2192 No"",
+  ""Is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level below 10 micrograms per liter? \u2192 No"",
+  ""End of Decision Tree reached.""
+]"
+,['Severe bone pain'],End of Decision Tree,"**Clinical Note:**
+
+A 75-year-old man visits the clinic complaining of severe bone pain localized to the lower back and hips, which has progressively worsened over the last two weeks. The patient describes the pain as continuous and debilitating, significantly impacting his daily activities. He has no history of trauma or recent physical exertion. The patient denies any urinary symptoms, hematuria, or difficulty voiding. Notably, there has been no digital rectal exam (DRE) or prostate-specific antigen (PSA) testing performed prior to this evaluation. Further assessment is warranted to determine the underlying cause of his symptoms.",no action,End of Decision Tree,"[
+  ""Is the patient's prostate felt as hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or higher? \u2192 No"",
+  ""Is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level less than 10 micrograms per liter? \u2192 No"",
+  ""End of Decision Tree reached.""
+]"
+,"['Weight loss, especially in the elderly']",End of Decision Tree,"**Clinical Note:**
+
+A 76-year-old woman arrives at the clinic reporting a significant unexplained weight loss of 6 kg over the last two months. She maintains a consistent diet and her typical level of daily activity, with no recent changes noted. She denies experiencing any gastrointestinal symptoms such as nausea or vomiting. Upon further questioning, the patient does not recall any recent illnesses or stressors that could account for the weight loss.
+
+Importantly, the patient has not undergone any digital rectal examination or PSA testing at this point, adhering to her health history where such screenings have not been previously indicated or performed. 
+
+Given her age, further clinical evaluation focusing on the underlying cause of weight loss is warranted.",no action,End of Decision Tree,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level equal to or greater than 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level less than 10 micrograms per liter? \u2192 No"",
+  ""End of Decision Tree reached.""
+]"
+,['LUTS symptoms with no urinary tract infection'],End of Decision Tree,"**Clinical Note:**
+
+A 67-year-old male presents with lower urinary tract symptoms (LUTS) characterized by increased urinary frequency, nocturia, and a weak urinary stream over the past 6 months. He denies any dysuria or hematuria, and urinalysis reveals no evidence of urinary tract infection. The patient’s medical history is notable for hypertension, well-managed with medications, and no previous history of urological issues. He reports discomfort related to urinary symptoms, particularly affecting sleep due to nocturnal urination. Upon physical examination, no abnormalities were detected in the abdomen or renal area.
+
+It is explicitly noted that neither a digital rectal exam (DRE) nor prostate-specific antigen (PSA) testing has been performed at this visit. The patient expresses concern regarding these symptoms, prompting further investigation into non-infectious causes of LUTS.",no action,End of Decision Tree,"[
+  ""Does the patient have a hard or irregular prostate upon a digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's prostate hard or irregular upon digital rectal examination, and is their age-based PSA level elevated but still less than 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular upon a digital rectal exam (DRE), and is the PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Does the patient have a PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's digital rectal examination (DRE) normal, and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient experiencing an elevated age-based PSA level, which remains below 10 micrograms per liter, while their DRE findings are normal? \u2192 No"",
+  ""End of Decision Tree reached.""
+]"
+,['Incidental elevated PSA results'],End of Decision Tree,"**Clinical Note:**
+
+A 54-year-old male arrives for a routine annual health examination. He reports feeling well, with no significant health concerns or changes in urinary function. His electronic medical records indicate that he has never undergone a digital rectal examination or prostate-specific antigen (PSA) testing. During the visit, laboratory results from previous unrelated blood testing revealed an incidental finding of elevated PSA levels. The patient confirms no history of prostate screening or symptoms suggestive of prostate abnormalities, such as urinary difficulties or pelvic discomfort. Further evaluation has not yet been conducted, and the patient is advised to discuss these results with a urologist for appropriate assessment.",no action,End of Decision Tree,"[
+  ""Does the patient exhibit a hard or irregular prostate during a digital rectal exam and have an age-based PSA level that is elevated but still under 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular during a DRE, and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Does the patient have normal DRE findings and a PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's digital rectal examination (DRE) normal while the age-based PSA level is elevated but still less than 10 micrograms per liter? \u2192 No"",
+  ""End of Decision Tree reached.""
+]"
+"[['Severe bone pain', 'Prostate is hard or irregular on DRE']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"**Clinical Note:**
+
+A 68-year-old male presented to the clinic with complaints of excruciating bone pain primarily affecting his hips and ribs, which has progressively worsened over the past month. He denies any recent history of lower back pain, notably no pain associated with reproducible percussion tenderness of the spine. During the physical examination, a digital rectal examination revealed a hard and irregular prostate, suggesting the possibility of a neoplastic process. The severity of the bone pain and the abnormal prostate examination raise concerns for metastatic prostate involvement, warranting further investigation.",negative positive,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"[
+  ""Does the patient have a hard or irregular prostate upon digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week""
+]"
+"[['Severe bone pain', 'PSA level greater than or equal to 20 micrograms per liter']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"**Clinical Note:**
+
+A 68-year-old male presents to the clinic with complaints of intense and persistent bone pain, predominantly in the pelvic region and hips, persisting for approximately three months. He denies any history of low back pain associated with reproducible percussion tenderness.
+
+The patient reports that the bone pain is severe and has become debilitating, impacting his daily activities and sleep quality. Laboratory tests revealed a prostate-specific antigen (PSA) level of 35 micrograms per liter, considerably elevated above the normal range.
+
+On examination, he appeared in moderate distress due to pain, and acknowledged fatigue and weight loss over recent months. Musculoskeletal examination was consistent with localized tenderness over his pelvic bones, although lumbar spine assessment showed no tenderness on percussion.
+
+Given the high PSA level and severe bone pain, the findings raise suspicion for advanced prostate pathology potentially involving osseous metastases. Further diagnostic evaluation, including imaging studies and referral to oncology, is warranted to assess the extent of disease.",negative positive,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"[
+  ""Is the patient's prostate hard or irregular upon a digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week""
+]"
+"[['Severe bone pain', 'PSA level between 10 and 20 micrograms per liter']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks,"**Clinical Note:**
+
+*Patient Information: A 72-year-old male presents to the outpatient clinic with complaints primarily of persistent bone pain and urinary symptoms. The patient seeks evaluation due to worsening discomfort over the past month.*
+
+**Subjective:**  
+The patient reports experiencing severe bone pain, predominantly in the pelvis and hip region, which has gradually intensified. He denies any associated low back pain or spine tenderness, specifically stating that he does not have pain that can be reproduced with percussion. Additionally, he describes experiencing difficulty with urination, noting a decreased force of stream and increased frequency, especially at night.
+
+**Objective:**  
+- **Physical Examination:** Upon examination, there are no signs of reproducible pain on percussion along the lumbar spine, ruling out suspicious low back pain.  
+- **Digital Rectal Examination (DRE):** The prostate feels enlarged and irregular.  
+- **Laboratory Findings:** PSA level is notably elevated at 15 micrograms per liter, which falls within the concerning range for prostate malignancy.
+
+**Assessment:**  
+Based on the severe bone pain and elevated PSA levels, the clinical suspicion for prostate cancer is high, as evidenced by the irregular prostate texture on DRE and absence of suspicious low back pain. Further diagnostic investigations are warranted to elucidate the extent of disease involvement.",negative positive,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"[
+  ""Does the patient have a hard or irregular prostate upon a digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week""
+]"
+"[['Severe bone pain', 'PSA level less than 10 micrograms per liter']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],"Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks","**Clinical Note:**
+
+A 68-year-old male presents to the clinic with complaints of persistent and severe pain in his hips and legs that has progressively worsened over the past two months. He describes the pain as deep, aching, and unrelieved by over-the-counter analgesics. He denies any significant weight loss, urinary symptoms, or lower back pain, specifically denying any tenderness or discomfort when his lower back is palpated or percussed.
+
+Upon examination, the patient's vital signs are stable. The musculoskeletal exam reveals no tenderness upon percussion of the spine, and his back is non-tender to superficial and deep palpation. However, marked tenderness is noted over the pelvic and proximal femoral regions. 
+
+Laboratory results indicate a serum prostate-specific antigen (PSA) level of 8 micrograms per liter, which is within the normal range but requires monitoring given the patient's symptomatology. Imaging studies such as a bone scan are recommended for further evaluation of the reported severe bone pain, given the potential for metastatic disease despite a PSA level below the typical threshold for concern.",negative positive,"Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks","[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or higher? \u2192 No"",
+  ""Is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level less than 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks""
+]"
+"[['Weight loss, especially in the elderly', 'Prostate is hard or irregular on DRE']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"**Clinical Note:**
+
+A 72-year-old male presented to the clinic with complaints of unexplained weight loss amounting to approximately 12 pounds over the past two months. The patient denies experiencing any lower back pain and specifically notes the absence of pain associated with reproducible percussion tenderness along the spine.
+
+On physical examination, the patient appears mildly cachectic. A digital rectal examination (DRE) reveals a prostate that is hard and irregular, raising clinical suspicion for possible malignancy. Given the patient's age and the aforementioned findings, further evaluation is warranted to rule out prostate cancer.",negative positive,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week""
+]"
+"[['Weight loss, especially in the elderly', 'PSA level greater than or equal to 20 micrograms per liter']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"**Generated Clinical Note:**  
+*""An 82-year-old male presented for evaluation due to concerns of significant weight loss over the past six months, having lost approximately 15 pounds without changes in diet or exercise. The patient denies experiencing any lower back pain, particularly any that is associated with reproducible percussion tenderness. Clinical findings included a prostate-specific antigen (PSA) level of 24 micrograms per liter, significantly elevated beyond normal thresholds. This raised PSA level, coupled with considerable weight loss, especially troublesome in an elderly patient, suggests the need for further assessment to rule out prostate malignancy.""*",negative positive,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"[
+  ""Does the patient's prostate feel hard or irregular during a digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week""
+]"
+"[['Weight loss, especially in the elderly', 'PSA level between 10 and 20 micrograms per liter']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks,"**Clinical Note:**
+
+A 72-year-old male presented to the outpatient clinic for evaluation following recent concerns over noticeable weight loss. The patient reports losing approximately 15 pounds in the past three months, despite no intentional changes in his dietary or physical activity habits. Upon questioning, he denies experiencing any suspicious low back pain, specifically he notes the absence of percussion tenderness over the lumbar spine.
+
+Physical examination is unremarkable for back tenderness or musculoskeletal abnormalities. Recent laboratory tests reveal a PSA level of 18 micrograms per liter, which is elevated for his age. He has no family history of prostate cancer, and previous PSA levels from two years ago were noted to be within normal limits. Imaging studies conducted as part of the routine assessment have not demonstrated any overt signs of metastatic disease. Further examination and evaluation of potential causes for his weight loss and elevated PSA are warranted.",negative positive,Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or higher? \u2192 No"",
+  ""Is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks""
+]"
+"[['Weight loss, especially in the elderly', 'PSA level less than 10 micrograms per liter']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],"Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks","**Clinical Note:**
+
+A 78-year-old male patient presents to the clinic with complaints of unintended weight loss over the past three months amounting to approximately 15 pounds. He denies experiencing any low back pain, and examination reveals no reproducible tenderness upon percussion of the lumbar region. The patient is concerned about his change in weight and states he has not made any alterations to his diet or exercise routine.
+
+On physical examination, the prostate gland is assessed through digital rectal examination and found to be normal in size and consistency, with no palpable nodules or irregularities. Laboratory investigations show a prostate-specific antigen (PSA) level of 8.5 micrograms per liter, which is below the threshold commonly observed in prostate malignancies. 
+
+Given the clinical presentation—including significant weight loss, the absence of suspicious low back pain, and a PSA level less than 10 micrograms per liter—further evaluation should consider differential diagnoses appropriate for an elderly male with these specific symptoms.",negative positive,"Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks","[
+  ""Does the patient have a hard or irregular prostate upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or higher? \u2192 No"",
+  ""Is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level below 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'Prostate is hard or irregular on DRE']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"**Clinical Note:**
+
+A 68-year-old male presented to the clinic with a six-month history of worsening lower urinary tract symptoms (LUTS), including increased urinary frequency, nocturia, and a weak urinary stream. He explicitly denies experiencing any suspicious low back pain, such as that associated with reproducible percussion tenderness.
+
+Upon further evaluation, the patient did not exhibit signs of a urinary tract infection, as urinalysis showed no bacteria or leukocytes. A digital rectal examination (DRE) was performed, revealing a hard and irregular prostate, raising suspicion for a possible underlying pathology. Further urological assessment and investigations are warranted given the combination of his LUTS and abnormal DRE findings.",negative positive,Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Does the digital rectal examination (DRE) of the patient reveal a hard or irregular prostate? \u2192 Yes"",
+  ""Final Recommendation: Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'Prostate is hard or irregular on DRE and the age-based PSA level is elevated but less than 10 micrograms per liter']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"**Clinical Note:**  
+
+A 67-year-old male presents to the outpatient clinic with complaints of increased urinary frequency, nocturia, and a weak urinary stream persisting for the past three months. He does not report any suspicious low back pain, and there is no pain upon percussion of the spine. The patient denies dysuria or fever, and a urinalysis confirms the absence of a urinary tract infection. 
+
+Upon physical examination, the digital rectal examination (DRE) reveals a prostate that is hard and irregular, raising suspicion for possible prostatic malignancy. Laboratory results show an age-based PSA level of 8.7 micrograms per liter, notably elevated but still below the 10 micrograms per liter threshold. Further evaluation and management strategies were discussed with the patient, considering these findings.",negative positive,Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'Prostate is hard or irregular on DRE and the PSA level is between 10 and 20 micrograms per liter']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**
+
+A 68-year-old male patient presented to the clinic with complaints of increasing urinary frequency, hesitancy, and nocturia over the past few months. He reports no dysuria or hematuria, and a urinalysis was negative for urinary tract infection. Of note, the patient denies any lower back pain, including pain that is reproducible with percussion tenderness. 
+
+On physical examination, the digital rectal examination (DRE) revealed a hard, irregular prostate. Given the prostate examination findings, a serum prostate-specific antigen (PSA) test was conducted, which returned a result of 15 micrograms per liter. These findings are concerning for possible prostatic malignancy and warrant further investigation.",negative positive,Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Does the patient have a hard or irregular prostate upon digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'PSA level is greater than or equal to 20 micrograms per liter']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**
+
+*A 67-year-old male presented to the urology clinic with complaints of increased urinary frequency, urgency, nocturia, and a weak urinary stream over the past six months. He reports no dysuria or hematuria and explicitly denies experiencing any suspicious low back pain, including the absence of spinal tenderness upon physical examination.*
+
+*On evaluation, urinalysis was negative for infection, ruling out a urinary tract infection as the cause of his lower urinary tract symptoms (LUTS). Blood tests showed a prostate-specific antigen (PSA) level of 22 micrograms per liter, significantly elevated beyond the normal range. The patient's clinical presentation, along with his elevated PSA, raises suspicion of possible underlying prostatic pathology.*",negative positive,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Does the patient have a prostate that feels hard or irregular upon DRE, with an age-based PSA level that is elevated but still under 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular upon a digital rectal exam (DRE), and is the PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the PSA level is between 10 and 20 micrograms per liter']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"**Clinical Note:**
+
+A 68-year-old male was assessed during a routine visit after reporting troublesome urinary symptoms. He denies experiencing any lower back pain and specifically does not present with any suspicious low back pain such as that associated with reproducible percussion tenderness. 
+
+The patient exhibits lower urinary tract symptoms (LUTS), including increased frequency, nocturia, and a weak urinary stream, disrupting everyday activities. A urinalysis was performed, yielding no evidence of urinary tract infection, corroborating the absence of bacterial involvement.
+
+Upon examination, the digital rectal examination (DRE) findings were normal, noting a prostate that was smooth and non-tender, with no palpable nodules or irregularities. The patient's serum prostate-specific antigen (PSA) level was found to be elevated, registering between 10 and 20 micrograms per liter. 
+
+The evaluation suggests benign prostatic hypertrophy as a potential cause of the LUTS symptoms in the absence of a urinary tract infection, with PSA levels warranting further monitoring and assessment.",negative positive,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"[
+  ""Is the prostate of the patient hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Does the patient have a hard or irregular prostate observed during a digital rectal examination (DRE), and an age-based PSA level that is elevated but remains below 10 micrograms per liter? \u2192 No"",
+  ""Does the patient exhibit a hard or irregular prostate upon DRE, and have a PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Does the patient have normal DRE findings with a PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is less than 5 percent']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],"Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Generated Clinical Note:**
+
+A 64-year-old male presents for evaluation due to progressively worsening lower urinary tract symptoms (LUTS), including frequent urination, nocturia, and urgency without dysuria over the past several months. He denies any recent history of low back pain, particularly any pain associated with reproducible percussion tenderness. He has not experienced hematuria, fever, or signs suggestive of urinary tract infection.
+
+On examination, digital rectal examination (DRE) reveals a prostate that is smooth and without nodularity. Laboratory investigations show an elevated serum PSA level of 8.5 micrograms per liter, which is above the normal range for his age but less than 10 micrograms per liter. The assessment indicates a calculated risk of high-grade prostate cancer at less than 5 percent, considering his current PSA level and clinical presentation. These findings suggest a low likelihood of aggressive malignancy, and further risk stratification and monitoring are recommended.",negative positive,"Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","[
+  ""Does the patient have a risk of less than 5 percent for developing high-grade prostate cancer? \u2192 Yes"",
+  ""Final Recommendation: Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is between 5 percent and 20 percent']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**  
+
+*A 68-year-old male presented to the urology clinic with a three-month history of lower urinary tract symptoms (LUTS), including increased urinary frequency, urgency, and nocturia, but denies dysuria or other signs suggestive of a urinary tract infection. Upon examination, the patient denied any suspicious low back pain or spinal tenderness associated with reproducible percussion. A digital rectal examination (DRE) was performed, revealing a normal prostate without noticeable abnormalities or nodularity. Laboratory results indicated an age-adjusted prostate-specific antigen (PSA) level of 7.8 micrograms per liter, which is elevated for the patient's age group but remains below the threshold of 10 micrograms per liter. Given these findings, the calculated risk of high-grade prostate cancer is estimated to be between 5 and 20 percent.*",negative positive,"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","[
+  ""Is the patient's risk of developing high-grade prostate cancer less than 5 percent? \u2192 No"",
+  ""Is the patient's risk of high-grade prostate cancer between 5 percent and 20 percent? \u2192 Yes"",
+  ""Final Recommendation: Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is greater than 20 percent']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks,"**Clinical Note:**
+
+*Patient Information:*  
+A 65-year-old man presents to the urology clinic for evaluation of lower urinary tract symptoms (LUTS), characterized by urinary frequency, urgency, and nocturia over the past several months. He reports no dysuria, fever, or hematuria, and urinalysis does not indicate a urinary tract infection.
+
+*Clinical Evaluation:*  
+The patient denies experiencing any suspicious low back pain, including percussion tenderness over the lumbar region.
+
+*Examination Findings:*  
+A digital rectal examination (DRE) is performed, revealing a prostate that is smooth, non-tender, and appropriately sized for the patient’s age, consistent with normal findings. However, the patient's age-adjusted prostate-specific antigen (PSA) level is 8.5 micrograms per liter, which is elevated but remains under the threshold of 10 micrograms per liter.
+
+*Diagnostic Consideration:*  
+Despite normal DRE findings, the patient’s elevated PSA level and statistical analysis highlights a greater than 20 percent risk of high-grade prostate cancer. Consequently, further diagnostic evaluation is warranted to ascertain prostate pathology.",negative positive,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"[
+  ""Has the patient experienced a hard or irregular prostate during a digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's prostate hard or irregular upon DRE, and is their age-based PSA level elevated but still under 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular upon DRE, and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Is the Digital Rectal Examination (DRE) normal for the patient, and is their Prostate-Specific Antigen (PSA) level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks""
+]"
+"[['Incidental elevated PSA results', 'Prostate is hard or irregular on DRE and the age-based PSA level is elevated but less than 10 micrograms per liter']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"**Clinical Note:**
+
+A 65-year-old male patient presented for his routine health check-up. He reported no subjective symptoms, including the absence of any low back pain or discomfort. Specifically, he denied experiencing any back pain that could be exacerbated by percussion or palpation.
+
+During the examination, his Digital Rectal Exam (DRE) revealed a prostate that was hard and irregular, raising suspicion for malignancy. Subsequent serum Prostate-Specific Antigen (PSA) testing, conducted as part of routine age-based screening, returned an elevated result of 8.5 micrograms per liter. This PSA level, while elevated, remains below 10 micrograms per liter and was initially found incidentally, as the patient was asymptomatic and had not sought evaluation for specific urologic complaints.
+
+Given these findings, further evaluation to ascertain the underlying cause of his irregular prostate examination and elevated PSA is warranted.",negative positive,Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Does the patient have a hard or irregular prostate upon examination, and an elevated age-based PSA level that is less than 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['Incidental elevated PSA results', 'Prostate is hard or irregular on DRE and the PSA level is between 10 and 20 micrograms per liter']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**
+
+A 68-year-old male patient presented for a routine annual physical examination. During the visit, he reported feeling well and had no specific complaints, including no low back pain or reproducible percussion tenderness. However, routine laboratory investigations indicated an elevated prostate-specific antigen (PSA) level of 14 micrograms per liter, which was noted incidentally as the patient had not been experiencing any urinary symptoms.
+
+A subsequent digital rectal examination (DRE) was performed, revealing a prostate that felt hard and irregular to palpation, raising concern for possible malignancy. Given the patient's incidental elevated PSA results, further evaluation was recommended. No additional symptoms or relevant medical history were noted at this time.",negative positive,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","[
+  ""Does the patient have a hard or irregular prostate on digital rectal examination (DRE), and is the age-based PSA level elevated but still under 10 micrograms per liter? \u2192 No"",
+  ""Does the patient have a hard or irregular prostate upon DRE, and is their PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week""
+]"
+"[['Incidental elevated PSA results', 'PSA level is greater than or equal to 20 micrograms per liter']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**  
+*A 65-year-old male presented for a routine annual check-up without specific complaints. The patient explicitly denied experiencing any low back pain, and physical examination revealed no spinal discomfort or tenderness upon percussion. Routine blood tests showed an incidental finding of elevated prostate-specific antigen (PSA) at 22 micrograms per liter, significantly higher than the age-adjusted reference range. He has no previous history of prostate disease, and digital rectal examination was unremarkable. Further diagnostic assessment of the prostate was recommended based on these laboratory findings.*",negative positive,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","[
+  ""Does the patient have a prostate that feels hard or irregular upon a DRE (digital rectal exam) and an elevated age-based PSA level that is less than 10 micrograms per liter? \u2192 No"",
+  ""Does the patient exhibit a hard or irregular prostate upon DRE, and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the PSA level is between 10 and 20 micrograms per liter']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"**Clinical Note:**
+
+*A 64-year-old male patient was seen for routine health maintenance. He denies experiencing any low back pain or discomfort, and physical examination revealed no reproductive percussion tenderness over the spine. During the recent annual check-up, an incidental finding of elevated serum prostate-specific antigen (PSA) was noted, with levels returning consistent results between 10 and 20 micrograms per liter. A thorough digital rectal examination (DRE) was performed, which demonstrated no palpable abnormalities, and the prostate was noted to be of normal size and consistency. No other significant urogenital symptoms or acute complaints were reported at this time.*",negative positive,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"[
+  ""Does the patient have a hard or irregular prostate upon digital rectal examination, along with an age-based PSA level that is elevated but remains under 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular during a digital rectal examination (DRE), and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Based on the patient's examination, are the digital rectal exam (DRE) findings normal and is the prostate-specific antigen (PSA) level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is less than 5 percent']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],"Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**  
+*An 64-year-old male patient presented for an annual physical examination without any specific complaints. The patient denies experiencing any suspicious low back pain, including pain associated with reproducible percussion tenderness. During examination, an incidental finding revealed a serum prostate-specific antigen (PSA) level of 8.2 micrograms per liter, which is elevated for his age. Digital rectal examination (DRE) was performed and findings were normal, with no noted abnormalities such as nodularity or asymmetry of the prostate. The calculated risk assessment indicates the probability of high-grade prostate cancer is less than 5 percent, based on the PSA level and other clinical factors. Further follow-up discussion for management options was advised considering the PSA elevation.*",negative positive,Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Is the patient's prostate hard or irregular upon DRE, and is the age-based PSA level elevated but less than 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is between 5 percent and 20 percent']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**
+
+**Patient:** 62-year-old male  
+**Reason for Visit:** Routine annual examination  
+
+**Clinical Context:**  
+The patient presented for a routine annual physical without any specific complaints. He denies experiencing any suspicious low back pain, notably lacking any reproducible percussion tenderness in the spinal region. There are no reports of bone pain or typical symptoms associated with prostate pathology.
+
+**Examination Findings:**  
+A digital rectal examination (DRE) was performed, with results showing a normal prostate without any palpable abnormalities, nodularity, or irregularities. 
+
+**Laboratory Results:**  
+The prostate-specific antigen (PSA) level was incidentally found to be elevated during routine screening, recorded at 8.7 micrograms per liter, which is above the typical age-adjusted range but not exceeding 10 micrograms per liter.
+
+**Risk Assessment:**  
+Given the PSA level and normal DRE findings, the calculated risk of high-grade prostate carcinoma falls within the moderate range of 5 percent to 20 percent. The patient has no remarkable family history of prostate cancer and remains asymptomatic.
+
+**Recommendation:**  
+Continued surveillance and follow-up assessments are advised to monitor PSA levels and evaluate any potential developments in prostate status. No immediate intervention is indicated at this time based on current risk stratification.
+
+**Conclusion:**  
+The patient's incidental elevated PSA result warrants regular monitoring, balancing clinical vigilance with his present asymptomatic status and moderate risk of high-grade prostate malignancy.",negative positive,"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","[
+  ""Is the patient's risk of developing high-grade prostate cancer less than 5 percent? \u2192 No"",
+  ""Is the patient's risk of developing high-grade prostate cancer estimated to be between 5 and 20 percent? \u2192 Yes"",
+  ""Final Recommendation: Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is greater than 20 percent']]",['Suspicious low back pain such as that associated with reproducible percussion tenderness'],The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks,"**Clinical Note:**
+
+A 67-year-old male visited the outpatient clinic for routine health evaluation and lab follow-up. During the consultation, he reported no lower back pain, and specifically did not experience any reproducible percussion tenderness in the lumbar region. 
+
+Recent laboratory results revealed an incidental finding of elevated prostate-specific antigen (PSA) levels during routine screening labs, with a PSA value of 8.4 µg/L. This level exceeds age-adjusted expected values, albeit remaining below 10 µg/L. 
+
+Digital rectal examination (DRE) yielded normal results, with no palpable nodules or irregularities in prostate texture, indicating a benign physical examination of the gland. Despite the absence of concerning physical findings, his statistical risk for high-grade prostate cancer based on PSA kinetics and other factors exceeds 20 percent, warranting further consideration and continued surveillance in line with current guidelines for prostate health management.",negative positive,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"[
+  ""Is the patient's prostate hard or irregular during a DRE, and is their age-based PSA level elevated but still under 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular upon DRE, and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's digital rectal exam (DRE) normal, and is their PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks""
+]"
+"[['Weight loss, especially in the elderly', 'Prostate is hard or irregular on DRE']]",['Severe bone pain'],Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"**Clinical Note:**
+
+**Patient Record:**  
+**Name:** John Doe  
+**Age:** 78 years old  
+**Date of Visit:** [Date]
+
+**Chief Complaint:**  
+The patient presents for evaluation due to unintended weight loss over the past three months.
+
+**History of Present Illness:**  
+Mr. Doe is a 78-year-old male who reports losing approximately 10 pounds over the last three months despite maintaining his usual diet. He denies experiencing any severe bone pain or discomfort in the back or extremities. He also reports feeling more fatigued than usual without any associated numbness or tingling. His medical history is significant for hypertension, managed with medication.
+
+**Physical Examination:**  
+Vital signs are stable. On physical examination, the patient appears frail but alert and oriented. Cachexia is noted. Cardiovascular, respiratory, and abdominal examinations are unremarkable. Neurological examination reveals no focal deficits.
+
+**Genitourinary Examination:**  
+Digital rectal examination (DRE) reveals a prostate that is notably hard and irregular to palpation, suggestive of possible malignant involvement.
+
+**Assessment:**  
+The patient's weight loss at his advanced age, coupled with the findings of an irregular prostate on DRE, raises the suspicion of prostate malignancy. While severe bone pain, often associated with metastatic progression, is absent in this case, further diagnostic evaluations are warranted to rule out localized prostate cancer and assess for potential metastatic disease.
+
+*Further tests and referrals are recommended to confirm the diagnosis and determine the appropriate management plan.*",negative positive,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"[
+  ""Is the patient\u2019s prostate hard or irregular upon digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week""
+]"
+"[['Weight loss, especially in the elderly', 'PSA level greater than or equal to 20 micrograms per liter']]",['Severe bone pain'],Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"**Clinical Note:**
+
+**Patient:** John Smith  
+**Age:** 78 years  
+**Reason for Visit:** Routine check-up following unexplained weight loss.
+
+**History:**  
+Mr. Smith is a 78-year-old male who presents for evaluation after noticing a significant weight loss of approximately 10 pounds over the past three months. He reports this loss despite no changes in his diet or activity level. He denies experiencing any severe bone pain or any acute musculoskeletal discomfort. He also does not report any new back pain or skeletal tenderness.
+
+**Examination Findings:**  
+During the physical examination, Mr. Smith appeared slightly frail but in no acute distress. His vital signs were within normal limits. A digital rectal examination revealed an enlarged prostate, although it was not particularly alarming to the touch at this stage.
+
+**Investigations:**  
+A serum Prostate-Specific Antigen (PSA) test was conducted, which returned a result of 22 micrograms per liter, significantly elevated from previous readings.
+
+**Assessment:**  
+The unexplained weight loss in this elderly patient, combined with a PSA level of 22 micrograms per liter, raises concerns for possible prostate pathology. Further diagnostic workup is warranted to evaluate the underlying cause and rule out neoplastic processes.",negative positive,Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week,"[
+  ""Is the patient's prostate hard or irregular upon a digital rectal exam (DRE)? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or higher? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral with additional communication and expect consultation with a urologist or a prostate cancer DAP within 1 week""
+]"
+"[['Weight loss, especially in the elderly', 'PSA level between 10 and 20 micrograms per liter']]",['Severe bone pain'],Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks,"**Clinical Note:**
+
+**Patient Information:** Mr. James Lewis, an 82-year-old male, presents to the clinic with concerns regarding his ongoing health status.
+
+**Chief Complaint:** Unintentional weight loss over the past three months.
+
+**History of Present Illness:** Mr. Lewis reports significant weight loss, approximately 15 pounds, over the last three months. He states he has no severe bone pain, specifically denying any sharp, debilitating pain in his bones or joints. He mentions occasional generalized fatigue but attributes it to his age. Mr. Lewis denies any recent injuries or trauma.
+
+**Physical Examination:**
+- **General:** The patient appears thin but well-groomed and oriented.
+- **Weight:** Documented weight loss relative to previous visits.
+- **Musculoskeletal:** No tenderness upon palpation of bones. Normal range of motion noted.
+- **Genitourinary:** Digital rectal examination reveals an enlarged prostate but no irregularities or nodularity.
+
+**Laboratory Findings:** Serum PSA level is elevated at 14 micrograms per liter, which falls within the concerning range for potential prostatic pathology but is not definitive for malignancy.
+
+**Assessment:** Mr. Lewis demonstrates concerning features for prostate cancer, including age-related weight loss and elevated PSA level. However, he does not report severe bone pain, which would suggest possible metastatic spread. Further diagnostic evaluation is necessary to determine the etiology of his symptoms.
+
+**Plan:** Continue monitoring PSA levels and consider additional imaging or biopsy to ascertain the presence of malignancy. Discuss findings with the patient and family after further investigation.
+
+(Note: Treatment plan and specific instructions to the patient are omitted in accordance with instructions).",negative positive,Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks,"[
+  ""Is the patient's prostate hard or irregular during a digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or higher? \u2192 No"",
+  ""Is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral and expect consultation with a urologist or a prostate cancer DAP within 2 weeks""
+]"
+"[['Weight loss, especially in the elderly', 'PSA level less than 10 micrograms per liter']]",['Severe bone pain'],"Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks","**Clinical Note:**
+
+**Patient:** John Doe  
+**Age:** 74 years  
+**Reason for Visit:** Routine check-up with concerns of weight loss
+
+**History:**  
+John Doe is a 74-year-old male who presents for a routine examination. Over the past six months, he has experienced unexplained weight loss of approximately 12 pounds. He denies any significant changes in appetite, dietary habits, or physical activity levels.
+
+**Symptoms:**  
+The patient reports mild fatigue and occasional mild discomfort in his lower back, but there is no severe bone pain or significant musculoskeletal distress. He does not report any pain that is concerning for bone metastasis.
+
+**Examination:**  
+Physical examination reveals a thin elderly male with a noticeable decrease in body mass. Vital signs are stable, and he appears well-nourished despite the weight loss. Neurological and musculoskeletal exams are unremarkable with no evidence of significant joint or bone tenderness. Abdominal palpation is normal, and there are no palpable lymph nodes.
+
+**Laboratory Findings:**  
+Serum Prostate-Specific Antigen (PSA) level is noted to be 7 micrograms per liter, which is within normal limits and does not indicate aggressive prostate pathology.
+
+**Assessment:**  
+Although Mr. Doe's weight loss is concerning, the absence of severe bone pain and a PSA level below 10 micrograms per liter suggests that prostate malignancy with advanced bone involvement is unlikely at this time. Further investigation may be warranted to explore other contributing factors to his weight loss, given his age and the potential for underlying conditions.",negative positive,"Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks","[
+  ""During the digital rectal examination (DRE), was the patient's prostate found to be hard or irregular? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or higher? \u2192 No"",
+  ""Is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level less than 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Consider other metastatic cancers. If suspicion of prostate cancer remains, nonurgent referral and expect consultation with a urologist or a prostate cancer DAP within 4 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'Prostate is hard or irregular on DRE']]",['Severe bone pain'],Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"**Clinical Note:**
+
+**Patient Information:**  
+Mr. James T., a 68-year-old male, presents to the clinic for evaluation of urinary symptoms and concerns related to prostate health.
+
+**Chief Complaints:**  
+The patient reports experiencing lower urinary tract symptoms (LUTS), including decreased urine stream, increased frequency, and nocturia for the past couple of months. He denies any dysuria or hematuria.
+
+**Medical History:**  
+The patient has a history of benign prostatic hyperplasia diagnosed two years ago. He has no history of urinary tract infections, and his last urine culture was negative for bacterial growth.
+
+**Examination Findings:**  
+On physical examination, the patient does not exhibit severe bone pain, effectively ruling out significant skeletal involvement at this time. A digital rectal examination (DRE) reveals a hard and irregular prostate, raising suspicion for potential malignancy or prostate disorder beyond benign hyperplasia.
+
+**Impressions:**  
+The presence of LUTS despite the absence of a urinary tract infection, combined with the prostate DRE findings, warrants further investigation into possible prostate cancer. Biopsy and imaging studies are advised for definitive evaluation.
+
+**Conclusion:**  
+Mr. James T.'s presentation is consistent with prostate abnormalities requiring further assessment, though severe bone pain is not evident, minimizing concern for metastatic disease at this stage.",negative positive,Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Does the patient have a hard or irregular prostate upon a digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'Prostate is hard or irregular on DRE and the age-based PSA level is elevated but less than 10 micrograms per liter']]",['Severe bone pain'],Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"**Clinical Note:**
+
+**Patient:** A 68-year-old male  
+**Chief Complaint:** Urinary symptoms and concern about prostate health  
+
+**History:**  
+The patient presents with progressively worsening lower urinary tract symptoms (LUTS) over the past six months, characterized by increased frequency, urgency, and nocturia. He denies any dysuria or hematuria, and urinalysis confirms the absence of a urinary tract infection. The patient specifically reports no severe bone pain or any pain suggestive of skeletal involvement.
+
+**Examination:**  
+Digital rectal examination reveals a hard, irregular prostate. These findings warrant further investigation given the physical examination characteristics. The patient’s prostate-specific antigen (PSA) level is recorded at 8.5 micrograms per liter, which is elevated for his age.
+
+**Assessment:**  
+The combination of LUTS in the absence of urinary tract infection, coupled with the physical examination findings of a hard, irregular prostate and elevated PSA levels, raises concern for possible prostate malignancy. Further diagnostic workup is advised to characterize the nature and extent of the prostate abnormalities.",negative positive,Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'Prostate is hard or irregular on DRE and the PSA level is between 10 and 20 micrograms per liter']]",['Severe bone pain'],"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**
+
+A 67-year-old male presented to the primary care clinic with complaints of increased urinary frequency, nocturia, and a weak urinary stream over the past six months. He explicitly denied any severe bone pain or discomfort in his back or pelvis. A thorough review of symptoms also revealed no associated fevers, chills, or weight loss.
+
+Upon examination, a digital rectal examination (DRE) was performed, revealing a hard and irregular prostate. Laboratory investigations were conducted, including serum PSA testing, which showed a PSA level of 15 micrograms per liter, falling within the 10 to 20 micrograms per liter range. Urinalysis was performed, which was negative for any signs of urinary tract infection, supporting the diagnosis of lower urinary tract symptoms (LUTS) without infectious etiology.
+
+In conclusion, the patient presents with LUTS unrelated to infection, alongside physical and biochemical indications suggestive of potential prostate malignancy, necessitating further diagnostic evaluation.",negative positive,Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Is the patient's prostate hard or irregular upon a digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'PSA level is greater than or equal to 20 micrograms per liter']]",['Severe bone pain'],"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**
+
+**Patient:** A 67-year-old male presents to the urology clinic for evaluation due to progressive urinary symptoms.
+
+**History of Present Illness:** The patient reports experiencing lower urinary tract symptoms (LUTS) characterized by increased frequency, urgency, and nocturia over the past several months. He denies experiencing severe bone pain or any recent history of trauma. Notably, he has not observed any hematuria or systemic symptoms like fever or chills. He has no history suggestive of urinary tract infection.
+
+**Clinical Examination:** On examination, the patient's abdomen is soft and non-tender. No costovertebral angle tenderness is noted. A digital rectal exam reveals an enlarged prostate that is asymmetrical with increased nodularity but not significantly tender. There is no evidence of severe bone pain or discomfort during the examination.
+
+**Investigations:** Serum prostate-specific antigen (PSA) screening reveals a marked elevation with a level of 22 micrograms per liter, raising suspicion for prostate pathology. Urinalysis does not indicate infection as there are no leukocytes or nitrites present.
+
+**Assessment:** The patient exhibits symptoms consistent with LUTS without evidence of a urinary tract infection. The elevated PSA level is concerning for potential prostate malignancy, warranting further investigational procedures. There is no indication of severe bone pain at this time.",negative positive,Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the PSA level is between 10 and 20 micrograms per liter']]",['Severe bone pain'],Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"**Clinical Note:**
+
+**Patient:** A 68-year-old male presented to the clinic with complaints of urinary issues over the past few months.
+
+**History:** The patient has been experiencing lower urinary tract symptoms (LUTS), including increased frequency of urination, nocturia, and a weak urine stream. He denies any dysuria or urinary tract infections recently. There is no history of hematuria or weight loss. Importantly, the patient denies severe bone pain, particularly in the back or pelvis.
+
+**Examination:** On physical examination, digital rectal examination (DRE) revealed no abnormalities; the prostate was smooth and of normal consistency. No nodules or irregularities were appreciated upon palpation.
+
+**Laboratory Findings:** Recent serum prostate-specific antigen (PSA) testing showed elevated levels between 10 and 20 micrograms per liter.
+
+**Summary:** The patient's presentation with LUTS, a normal DRE, and elevated PSA levels requires further assessment but lacks indications of severe bone pain or urinary tract infection.",negative positive,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's prostate hard or irregular on a DRE, and is their age-based PSA level elevated but less than 10 micrograms per liter? \u2192 No"",
+  ""Does the patient have a hard or irregular prostate on a DRE, and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Has the patient had normal DRE findings, and is their PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is less than 5 percent']]",['Severe bone pain'],"Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**
+
+Patient: 68-year-old male
+
+**Reason for Visit:** The patient presents with concerns of increasing urinary frequency and urgency over the past several months. There is a notable sense of incomplete bladder emptying and nocturia occurring two to three times per night. He denies any severe bone pain or discomfort.
+
+**History and Examination:** The patient exhibits lower urinary tract symptoms (LUTS) with an absence of symptoms suggestive of urinary tract infection such as dysuria, hematuria, or fever. A comprehensive review of systems highlights no additional significant findings. A digital rectal examination (DRE) was conducted and revealed a prostate that is smooth and symmetrical with no nodularity or irregularities detected.
+
+**Investigations:** Serum prostate-specific antigen (PSA) was measured, showing an elevated level of 8.5 micrograms per liter, which is above the age-adjusted normal range but still less than 10 micrograms per liter. Given the current clinical findings and laboratory results, the calculated risk of high-grade prostate cancer for this patient remains below 5 percent.
+
+**Conclusion:** The patient exhibits LUTS without any concurrent urinary tract infection or severe bone pain. The PSA is elevated but does not suggest a high risk for significant malignancy, and DRE findings are unremarkable. Further discussions on the implications of these findings and potential next steps were deferred for future consultations.",negative positive,"Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","[
+  ""Does the patient have a risk of high-grade prostate cancer that is less than 5 percent? \u2192 Yes"",
+  ""Final Recommendation: Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is between 5 percent and 20 percent']]",['Severe bone pain'],"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**
+
+*Patient ID: 128-47-93*
+
+**Date:** October 5, 2023  
+**Provider:** Dr. Maria Lopez  
+**Location:** City Health Clinic  
+
+**Patient:** John Doe  
+**Age:** 68 years  
+
+**Reason for Visit:** Evaluation of urinary symptoms  
+
+**Chief Complaint:** Mr. Doe presents with lower urinary tract symptoms (LUTS) including increased urinary frequency, urgency, and nocturia over the past two months. He explicitly denies experiencing severe bone pain or discomfort.
+
+**History of Present Illness:** Mr. Doe's LUTS symptoms have progressively worsened, disrupting daily activities and sleep. Despite frequent urination, he denies any dysuria, hematuria, or signs indicative of a urinary tract infection. The patient reports no history of significant urological issues prior to this presentation.
+
+**Physical Examination:**
+
+- **Vital Signs:** Stable, afebrile
+- **Abdominal Exam:** Soft, non-tender, without palpable masses
+- **Digital Rectal Examination (DRE):** Prostate normal in size and texture, no nodules or irregularities detected
+
+**Laboratory Data:**
+
+- **PSA Level:** 7.8 micrograms per liter, elevated for age but less than 10 micrograms per liter
+
+**Risk Assessment:** Based on current clinical findings and PSA levels, the estimated risk of high-grade prostate cancer is calculated to be between 5 percent and 20 percent.
+
+**Conclusion:** The patient currently exhibits symptoms consistent with benign prostatic hyperplasia or other non-malignant conditions given the normal DRE findings and PSA level that remains below 10 micrograms per liter. Further investigation may be warranted to rule out potential malignancies given the moderate risk of high-grade prostate cancer.
+
+**Plan:** Discuss possible further diagnostic imaging or referral to a urologist for evaluation of elevated PSA levels, considering the patient's age and risk assessment. Avoid immediate invasive procedures unless clinically indicated after comprehensive assessment.  
+
+**Follow-Up:** Schedule for re-evaluation in 4 weeks to monitor symptoms progression or changes in clinical presentation. Maintain symptom diary for patterns and severity assessment. 
+
+*End of Note*",negative positive,"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","[
+  ""Is the patient's risk of developing high-grade prostate cancer less than 5 percent? \u2192 No"",
+  ""Is the patient's risk of developing high-grade prostate cancer between 5 and 20 percent? \u2192 Yes"",
+  ""Final Recommendation: Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is greater than 20 percent']]",['Severe bone pain'],The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks,"**Clinical Note:**
+
+**Patient Information:**
+A 68-year-old male presented to the urology clinic with complaints of urinary hesitancy, intermittency, and nocturia.
+
+**History of Present Illness:**
+The patient reports significant lower urinary tract symptoms (LUTS) over the past six months, including difficulty starting urination, weak urine stream, and frequent nocturnal urination. He denies any history of acute urinary tract infections, hematuria, or severe bone pain. 
+
+**Examination Findings:**
+Digital Rectal Examination (DRE) revealed a prostate of normal texture without any nodularity or asymmetry. There were no signs indicative of prostatic or metastatic lesion upon palpation.
+
+**Laboratory and Diagnostic Tests:**
+The patient's prostate-specific antigen (PSA) level is noted to be elevated at 9.6 micrograms per liter, which exceeds normal age-based PSA levels. Given his PSA results and additional risk assessment, his probability of having high-grade prostate cancer is calculated to be greater than 20 percent.
+
+**Assessment:**
+The combination of LUTS, elevated PSA levels below 10 micrograms per liter, normal DRE findings, and the high risk for aggressive prostate cancer necessitates further evaluation to ascertain the presence of malignancy and guide potential management strategies.
+
+**Plan:**
+The patient will be referred for further diagnostic imaging and possible biopsy to clarify the underlying cause of symptoms, considering the elevated prostate cancer risk. Follow-up will be required for definitive diagnosis and management planning.",negative positive,The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks,"[
+  ""Is the patient\u2019s risk of developing high-grade prostate cancer less than 5 percent? \u2192 No"",
+  ""Does the patient have a risk of developing high-grade prostate cancer that falls between 5 percent and 20 percent? \u2192 No"",
+  ""Does the patient have a greater than 20 percent risk of developing high-grade prostate cancer? \u2192 Yes"",
+  ""Final Recommendation: The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks""
+]"
+"[['Incidental elevated PSA results', 'Prostate is hard or irregular on DRE and the age-based PSA level is elevated but less than 10 micrograms per liter']]",['Severe bone pain'],Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"**Generated Clinical Note:**
+
+*A 65-year-old male patient presents for a routine physical examination. During the visit, the patient reports feeling well and does not experience any bone pain, including severe bone pain. Blood work reveals an incidental finding of elevated prostate-specific antigen (PSA) level at 8.7 micrograms per liter, which is higher than the expected age-based range. Upon conducting a digital rectal examination (DRE), the prostate is found to be hard and irregular in texture, raising concern for possible malignancy. Further diagnostic evaluation is recommended to investigate these findings.*",negative positive,Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Could you confirm if the patient's prostate feels hard or irregular during a digital rectal exam (DRE) and if their age-specific PSA level is elevated but less than 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['Incidental elevated PSA results', 'Prostate is hard or irregular on DRE and the PSA level is between 10 and 20 micrograms per liter']]",['Severe bone pain'],"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**
+
+**Patient Information:**  
+Mr. John Smith, a 65-year-old man, presented for a routine annual physical examination.
+
+**Clinical Presentation:**  
+During the examination, Mr. Smith reported feeling generally well and denied having any severe bone pain or musculoskeletal complaints.
+
+**Examination Findings:**  
+Routine blood tests, including a prostate-specific antigen (PSA) screening, revealed an incidental elevation in PSA levels, measuring 14 micrograms per liter. On digital rectal examination (DRE), the prostate was noted to be hard and irregular, raising concern for possible prostatic pathology. 
+
+**Clinical Impression:**  
+Elevated PSA levels alongside findings of a hard and irregular prostate on DRE may suggest a prostatic concern, warranting further investigation to rule out malignancy. 
+
+**Additional Notes:**  
+The patient maintains an active lifestyle and has no history of urinary difficulties or significant urological symptoms. There are no reports of unexplained weight loss or systemic symptoms suggestive of metastasis. Given the incidental nature of the elevated PSA and the lack of severe bone pain, assessment for prostate health will continue with appropriate follow-up investigations.",negative positive,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","[
+  ""Does the patient have a prostate that feels hard or irregular during a digital rectal exam (DRE), along with an age-based PSA level that is elevated but less than 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular upon a digital rectal examination, and is their PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week""
+]"
+"[['Incidental elevated PSA results', 'PSA level is greater than or equal to 20 micrograms per liter']]",['Severe bone pain'],"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Generated Clinical Note:**
+
+A 65-year-old male presented for his routine annual check-up. He has no significant complaints, and denies symptoms of musculoskeletal pain, including severe bone pain. During the visit, recent laboratory tests indicated an incidental finding of elevated prostate-specific antigen (PSA) levels, measuring 22 micrograms per liter. The patient was asymptomatic, with no urinary alterations or discomfort reported. Digital rectal examination revealed no abnormalities, with the prostate noted to be smooth and symmetrical. Given the elevated PSA levels, further evaluation is warranted to assess for potential underlying prostate pathology.",negative positive,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE), and is their age-based PSA level elevated but still less than 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular on a digital rectal examination (DRE), and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level 20 micrograms per liter or higher? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the PSA level is between 10 and 20 micrograms per liter']]",['Severe bone pain'],Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"**Clinical Note:**  
+
+*Patient: John Doe, a 62-year-old male*
+
+**Chief Complaint:**  
+Routine health check-up with no specific complaints.
+
+**History and Presenting Concerns:**  
+The patient attended the clinic for his annual check-up. He explicitly denied experiencing any severe bone pain or unusual discomfort. No musculoskeletal issues were reported, and he remains active without limitations.
+
+**Examination and Findings:**  
+A digital rectal examination (DRE) was performed and was unremarkable, with no abnormalities noted; the prostate felt benign and smooth upon examination. However, recent laboratory results indicated an incidental finding of elevated Prostate-Specific Antigen (PSA) at 12 micrograms per liter, which falls in the range between 10 and 20 micrograms per liter. The elevated PSA was discovered as part of a routine screening, and the patient is asymptomatic.
+
+**Impression:**  
+Incidental elevated PSA levels with no evidence of palpable prostatic abnormalities on DRE and absence of severe bone pain, warranting further evaluation to rule out potential underlying causes of elevated PSA.",negative positive,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"[
+  ""Is the patient's prostate hard or irregular upon DRE, and is the age-based PSA level elevated but less than 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate determined to be hard or irregular during a DRE, and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's digital rectal exam (DRE) normal and is their PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is less than 5 percent']]",['Severe bone pain'],"Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**
+
+*Patient Information:*  
+Mr. John Smith, a 68-year-old Caucasian male, presented to the clinic for routine evaluation and follow-up of his medical health. He is asymptomatic and notably does not report any severe bone pain, ostealgia, or related discomfort.
+
+*Clinical Findings:*  
+During the visit, laboratory results indicated an incidental elevation of prostate-specific antigen (PSA), measured at 8.2 micrograms per liter, which is above the age-specific normal range. Despite this elevated PSA level, digital rectal examination (DRE) findings were unremarkable, with the prostate palpated as normal in consistency and size, without any nodules or irregularities.
+
+*Risk Assessment:*  
+Considering the PSA level, the calculated risk of Mr. Smith developing high-grade prostate cancer remains less than 5 percent, given his age and current clinical presentation. The findings do not suggest significant immediate concern for aggressive malignancy and warrant only continued observation. 
+
+*Conclusion:*  
+Mr. Smith’s incidentally noted elevated PSA level should be monitored over subsequent visits with consideration of age-related changes. Further urological evaluation may be considered based on future changes in PSA levels or accompanying symptoms.",negative positive,Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Does the patient have a prostate that feels hard or irregular upon digital rectal examination (DRE) and an age-based PSA level that is elevated but less than 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is between 5 percent and 20 percent']]",['Severe bone pain'],"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**
+
+*Patient Name:* John D.  
+*Age:* 62  
+*Date of Visit:* [Today's Date]  
+*Chief Complaint:* Routine health examination  
+
+*History & Examination:*  
+Mr. John D., a 62-year-old male, presented for a routine health check-up without any specific complaints. He does not report severe bone pain and has been experiencing normal mobility without discomfort. His family history includes a father diagnosed with prostate cancer at age 70.
+
+During the evaluation, incidental laboratory findings revealed an elevated prostate-specific antigen (PSA) level of 8.5 micrograms per liter, which is higher than the age-adjusted normal range yet below 10 micrograms per liter. A digital rectal examination (DRE) was performed and demonstrated normal findings with no palpable nodules or firmness that might suggest malignancy. 
+
+Given the elevated PSA level, the risk assessment indicates a calculated probability of high-grade prostate cancer ranging between 5 percent and 20 percent. Further monitoring and evaluation are advised, given his current age and familial risk factors.
+
+*Assessment:*  
+Incidental elevated PSA levels associated with normal DRE findings; low to moderate risk of high-grade prostate cancer. Further investigation recommended pending urologist consultation and possibly additional imaging or biopsy for definitive assessment.  
+
+*Plan:*  
+Patient education on PSA testing and potential risks. Scheduling follow-up appointments for continued monitoring.
+
+---
+
+*Physician:* Dr. Jane Smith  
+[Practice Name]  
+[Contact Information]  
+
+---
+
+**Note:** This clinical vignette is synthetic and intended for educational purposes.",negative positive,"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","[
+  ""Is the patient's risk of developing high-grade prostate cancer less than 5 percent? \u2192 No"",
+  ""Does the patient have a risk of high-grade prostate cancer between 5% and 20%? \u2192 Yes"",
+  ""Final Recommendation: Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is greater than 20 percent']]",['Severe bone pain'],The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks,"**Clinical Note:**
+
+*Patient Name: John Doe  
+Date of Birth: 01/15/1950  
+Date of Visit: 11/02/2023*
+
+**Chief Complaint:** Routine follow-up with incidental lab findings.
+
+**History of Present Illness:**  
+John Doe is a 73-year-old male who presents for a routine check-up, displaying no notable symptoms or complaints. He explicitly denies experiencing any severe bone pain or any other musculoskeletal discomfort. In recent labs obtained for routine screening, his serum prostate-specific antigen (PSA) level was noted to be elevated at 8.5 micrograms per liter. This elevated level is incidental as the patient was asymptomatic, and the result was not obtained due to any specific complaints related to the prostate.
+
+**Physical Examination:**  
+- **Digital Rectal Examination (DRE):** Normal findings; prostate is of consistent size and texture, without any irregularities or nodularity.
+  
+**Diagnostic Findings:**  
+- **Serum PSA:** Elevated to 8.5 micrograms per liter, which is higher than age-adjusted norms but less than 10 micrograms per liter.
+- Based on current guidelines, his risk assessment indicates a greater than 20 percent likelihood of high-grade prostate cancer.
+
+**Assessment:**  
+The patient presents with incidental elevated PSA findings but without typical accompanying symptoms such as severe bone pain. The normal DRE alongside the elevated PSA and risk stratification for high-grade prostate cancer warrant further evaluation to rule out malignancy.
+
+**Plan:**  
+Further diagnostic evaluation and management discussions will be coordinated following this assessment.
+
+*Signature: Dr. Jane Smith, MD*  
+*Medical Facility: Springfield Health Center*",negative positive,The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks,"[
+  ""Is the patient's risk of developing high-grade prostate cancer less than 5 percent? \u2192 No"",
+  ""Is the risk of high-grade prostate cancer for the patient between 5 percent and 20 percent? \u2192 No"",
+  ""Is the patient at a greater than 20 percent risk of developing high-grade prostate cancer? \u2192 Yes"",
+  ""Final Recommendation: The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'Prostate is hard or irregular on DRE']]","['Weight loss, especially in the elderly']",Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"**Clinical Note:**
+
+A 68-year-old male presented to the clinic for evaluation of urinary symptoms. He reports increased difficulty in urination over the past six months, characterized by nocturia, urinary frequency, weak stream, and hesitancy. Notably, he denies any unintentional weight loss or significant changes in appetite. There are no signs of urinary tract infection, such as fever or dysuria, and he has been cleared of bacteriuria through urine analysis.
+
+On physical examination, his abdomen was soft with no palpable masses or tenderness. However, during the digital rectal examination (DRE), the prostate was found to be hard and irregular. These findings raise suspicion for a possible prostate malignancy. The patient does not report any other systemic symptoms and remains in generally good health aside from these lower urinary tract symptoms (LUTS). Further diagnostic studies are recommended to determine the underlying cause of the abnormal prostate findings.",negative positive,Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Is the patient's prostate hard or irregular during a digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'Prostate is hard or irregular on DRE and the age-based PSA level is elevated but less than 10 micrograms per liter']]","['Weight loss, especially in the elderly']",Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"**Clinical Note:**
+
+A 68-year-old male patient presented to the clinic with complaints of increased urinary frequency, urgency, and nocturia over the past four months. He denies experiencing any weight loss, particularly notable for his age. He reports no dysuria, fever, or other symptoms suggestive of a urinary tract infection. On physical examination, the prostate was found to be hard and irregular upon digital rectal examination (DRE). Laboratory tests revealed an age-adjusted prostate-specific antigen (PSA) level of 8.5 micrograms per liter, which is elevated but remains below the threshold of 10 micrograms per liter. The absence of an infection alongside these findings warrants further evaluation to rule out prostate malignancy.",negative positive,Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Does the patient have a hard or irregular prostate upon digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'Prostate is hard or irregular on DRE and the PSA level is between 10 and 20 micrograms per liter']]","['Weight loss, especially in the elderly']","Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**
+
+*Patient ID: John Doe*  
+*Age: 71*  
+*Date: [Insert Today's Date]*  
+*Chief Complaint: Urinary discomfort and frequent urination*
+
+---
+
+**History of Present Illness:**
+
+John Doe, a 71-year-old male, presented to the clinic with complaints of lower urinary tract symptoms (LUTS) including frequency, urgency, and nocturia for the past two months. He reports these symptoms have become increasingly bothersome, but denies any dysuria or hematuria. Importantly, he notes no significant weight loss, which is often concerning in elderly patients.
+
+**Physical Examination:**
+
+On digital rectal examination (DRE), the prostate gland was palpated as notably hard and irregular in texture, raising suspicion for possible prostate pathology. There was no noted tenderness upon palpation.
+
+**Laboratory Results:**
+
+Serum prostate-specific antigen (PSA) level was measured at 14.2 micrograms per liter, falling within a range suggesting further evaluation may be warranted.
+
+**Urinalysis:**
+
+Urine analysis was performed showing no evidence of infection or other significant abnormalities.
+
+**Impression:**
+
+The combination of LUTS in the absence of urinary tract infection, a hard or irregular prostate on DRE, and an elevated PSA between 10 and 20 mcg/L, necessitates further diagnostic workup to evaluate for prostate malignancy.
+
+**Plan:**
+
+Await further instructions from the attending physician regarding potential imaging studies and specialist referral for biopsy considerations.
+
+---
+
+*Note prepared by: [Insert Provider's Name]*  
+*Signature: [Insert Provider's Signature]*",negative positive,Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Is the patient's prostate hard or irregular upon a digital rectal examination (DRE)? \u2192 Yes"",
+  ""Final Recommendation: Order PSA test and provide nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'PSA level is greater than or equal to 20 micrograms per liter']]","['Weight loss, especially in the elderly']","Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**
+
+*Patient Name: John Doe  
+Age: 72  
+Date of Visit: October 15, 2023*
+
+**Clinical Summary:**  
+Mr. John Doe, a 72-year-old male, presented to the urology clinic with complaints of urinary frequency, urgency, and nocturia. He denied experiencing any weight loss or changes in appetite, noting stable weight over the past year, which is especially relevant given his age. His past medical history is significant for hypertension well-controlled with medication.
+
+Upon further questioning, Mr. Doe reported that his urinary symptoms have been progressively worsening over the past six months, affecting his daily activities and disturbing his sleep due to nocturia. Importantly, he has not experienced any dysuria or hematuria, reducing the likelihood of an underlying urinary tract infection. 
+
+A recent serum prostate-specific antigen (PSA) test revealed a markedly elevated level of 21 micrograms per liter, prompting this consultation. A previous PSA screening conducted a year ago was within normal limits. Digital rectal examination did not reveal any obvious anomalies; however, the elevated PSA level warrants further investigation and consideration of a potential diagnosis.
+
+This clinical presentation is suggestive of potential prostate pathology, necessitating additional diagnostic procedures to elucidate the underlying cause of symptoms and PSA elevation.",negative positive,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient's prostate hard or irregular on a DRE, and is their age-based PSA level elevated but less than 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate found to be hard or irregular during a DRE, and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the PSA level is between 10 and 20 micrograms per liter']]","['Weight loss, especially in the elderly']",Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"**Clinical Note:**
+
+*Patient Identification:*  
+Mr. John Doe, a 68-year-old male, presents to the clinic with complaints of urinary symptoms.
+
+*History and Presenting Condition:*  
+Mr. Doe reports a two-month history of lower urinary tract symptoms (LUTS) including increased urinary frequency, nocturia, and a weak urinary stream. Notably, he did not experience any recent weight loss, which is particularly concerning in elderly populations.
+
+*Examination and Investigations:*  
+A detailed review of systems was conducted to rule out signs of urinary tract infection, including urgency and dysuria, none of which were present. Upon digital rectal examination (DRE), the prostate was found to be of normal consistency and size with no palpable abnormalities. Laboratory assessment revealed a serum Prostate-Specific Antigen (PSA) level of 14 micrograms per liter, which is elevated above the normal range.
+
+*Assessment:*  
+Mr. Doe exhibits LUTS in the absence of urinary tract infection symptoms. The normal findings from the DRE and the PSA level, while elevated, fall within a moderately concerning range that warrants close monitoring.
+
+*Plan:*  
+Further evaluation and consideration for prostate imaging and possible biopsy based on clinical guidelines for elevated PSA levels and persistent LUTS symptoms are recommended.",negative positive,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"[
+  ""Is the patient's prostate hard or irregular upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient presenting with a hard or irregular prostate upon a digital rectal exam (DRE) and an age-based PSA level that is elevated but remains below 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular on the DRE, and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Could you please clarify whether the patient has normal DRE findings and a PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is less than 5 percent']]","['Weight loss, especially in the elderly']","Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Generated Clinical Note:**
+
+A 68-year-old male presented to the urology clinic with concerns about increasing urinary frequency and nocturia over the past several months. He reported no changes in weight and specifically denied any unintentional weight loss. The patient exhibited classic lower urinary tract symptoms (LUTS) but no signs of urinary tract infection, as confirmed by negative urinalysis.
+
+Upon physical examination, digital rectal examination (DRE) findings were normal, with no palpable nodules or irregularities noted. Laboratory tests revealed an age-adjusted prostate-specific antigen (PSA) level of 8.5 micrograms per liter, which is elevated but remains below the critical threshold of 10 micrograms per liter.
+
+Given the patient's PSA level and normal DRE, the calculated risk for high-grade prostate cancer is assessed to be less than 5 percent. The absence of significant alarming features such as weight loss further supports the low risk assessment. Follow-up and further monitoring were recommended as appropriate based on the risk stratification.",negative positive,Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Does the patient have a hard or irregular prostate upon digital rectal examination (DRE)? \u2192 No"",
+  ""Is the patient experiencing a hard or irregular prostate during a digital rectal examination, along with an age-based PSA level that is elevated yet below 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is between 5 percent and 20 percent']]","['Weight loss, especially in the elderly']","Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**
+
+*Patient Name: John Doe  
+Age: 67 years  
+Date: [Insert Date]*
+
+**Clinical Context:** John Doe, a 67-year-old male, presented to the urology clinic for evaluation of urinary symptoms. He reports a several-month history of lower urinary tract symptoms (LUTS) including increased urinary frequency, nocturia, and a sensation of incomplete bladder emptying. He denies any dysuria, hematuria, or fever, indicating no signs suggestive of a urinary tract infection.
+
+**Negative Findings:** The patient denies experiencing any unintentional weight loss, which can be a concern in elderly patients.
+
+**Positive Findings:** Digital rectal examination (DRE) revealed a prostate with a benign consistency and no palpable nodules or abnormalities. Serum prostate-specific antigen (PSA) testing showed a level of 8.5 micrograms per liter, which is elevated for his age but remains below the critical threshold of 10 micrograms per liter. This PSA level correlates with a calculated risk of high-grade prostate cancer ranging between 5 percent and 20 percent, warranting close observation in conjunction with clinical findings.
+
+**Assessment:** Mr. Doe presents with LUTS without concomitant urinary tract infection. Though his DRE yielded normal results, his elevated PSA level signifies a moderate risk for high-grade prostate cancer. Further diagnostic workup may be necessary to assess prostate status more comprehensively.
+
+*Reviewed By: [Healthcare Provider's Name]*  
+*Date of Report: [Insert Date]*",negative positive,"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","[
+  ""Is the risk of the patient having high-grade prostate cancer less than 5 percent? \u2192 No"",
+  ""Does the patient have a risk of high-grade prostate cancer between 5 percent and 20 percent? \u2192 Yes"",
+  ""Final Recommendation: Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider""
+]"
+"[['LUTS symptoms with no urinary tract infection', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is greater than 20 percent']]","['Weight loss, especially in the elderly']",The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks,"**Clinical Note:**
+
+A 72-year-old male patient presents to the urology clinic with complaints of lower urinary tract symptoms (LUTS), including increased frequency, hesitancy, and nocturia over the past several months. He denies experiencing weight loss or any changes in appetite. His medical history is significant for hypertension, which is managed with medication. The patient reports no dysuria or hematuria, and urinary dipstick and microscopic analysis confirm the absence of infection.
+
+On examination, the digital rectal examination (DRE) reveals a prostate that is normal in size and consistency, with no palpable nodules or irregularities. The patient's prostate-specific antigen (PSA) level is elevated at 7.8 micrograms per liter, which is above the age-adjusted reference range but remains less than 10 micrograms per liter. Despite the normal DRE findings, risk stratification using clinical and demographic factors indicates that the patient carries a greater than 20 percent risk for high-grade prostate carcinoma.
+
+These findings warrant further investigation to rule out clinically significant prostate cancer, given the elevated risk despite normal DRE findings and the absence of urinary tract infection suggestive of benign causes for LUTS.",negative positive,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"[
+  ""Does the patient have a hard or irregular prostate as determined by a digital rectal examination (DRE)? \u2192 No"",
+  ""Does the patient have a hard or irregular prostate upon DRE, and is the age-based PSA level elevated but less than 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular upon DRE, and is the PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Does the patient have normal DRE findings and a PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks""
+]"
+"[['Incidental elevated PSA results', 'Prostate is hard or irregular on DRE and the age-based PSA level is elevated but less than 10 micrograms per liter']]","['Weight loss, especially in the elderly']",Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"**Clinical Note:**
+
+A 68-year-old male patient presents for routine annual examination without any specific complaints. He denies experiencing any unintended weight loss or constitutional symptoms. Recent laboratory investigations revealed an incidental elevation in prostate-specific antigen (PSA) levels, measuring at 9.2 micrograms per liter, which is above the age-based reference range but less than 10 micrograms per liter.
+
+On physical examination, the digital rectal exam (DRE) is notable for a prostate gland that is hard and irregular. These findings are atypical and raise suspicion for potential malignancy. The patient exhibits no signs of acute distress, and his body mass index remains stable. Further diagnostic evaluation is warranted based on these findings to clarify the etiology of the elevated PSA and irregular prostate texture. No other remarkable findings were noted during the examination.",negative positive,Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Is the patient's prostate hard or irregular upon DRE, and is the age-based PSA level elevated but still below 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['Incidental elevated PSA results', 'Prostate is hard or irregular on DRE and the PSA level is between 10 and 20 micrograms per liter']]","['Weight loss, especially in the elderly']","Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**
+
+A 68-year-old man presented to the clinic for a routine annual physical examination. He explicitly denied experiencing any weight loss, especially given his age. During the consultation, incidental laboratory results revealed an elevated prostate-specific antigen (PSA) level of 14 micrograms per liter. The patient was asymptomatic and had no urinary issues, but a digital rectal examination (DRE) was performed as part of the comprehensive exam. On DRE, the prostate was noted to be hard and irregular. The combination of an elevated PSA and the findings on DRE necessitate further evaluation.",negative positive,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","[
+  ""Is the patient's prostate hard or irregular upon DRE, and is their age-based PSA level elevated but still under 10 micrograms per liter? \u2192 No"",
+  ""Does the patient have a prostate that feels hard or irregular during a digital rectal exam (DRE), and is their PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week""
+]"
+"[['Incidental elevated PSA results', 'PSA level is greater than or equal to 20 micrograms per liter']]","['Weight loss, especially in the elderly']","Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**
+
+A 68-year-old male patient presented for a routine annual check-up with no specific complaints. He denied experiencing any unintended weight loss, which is often a concern in patients of his age. During the appointment, incidental blood work revealed an elevated prostate-specific antigen (PSA) level, measured at 21 micrograms per liter. The patient had no symptoms such as difficulty urinating or bone pain, and his general health appeared stable based on clinical evaluation. Given the significant elevation in PSA levels, further assessment is recommended to rule out possible prostate pathology. Digital rectal examination was deferred at this time but is planned for a subsequent visit to delineate any physical abnormalities in the prostate. The patient is otherwise in good health and continues to monitor his physical status closely with regular follow-ups.",negative positive,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","[
+  ""Is the patient's prostate hard or irregular on a DRE, and is the age-based PSA level elevated but less than 10 micrograms per liter? \u2192 No"",
+  ""Does the patient have a hard or irregular prostate upon DRE, and a PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the PSA level is between 10 and 20 micrograms per liter']]","['Weight loss, especially in the elderly']",Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"**Generated Clinical Note:**  
+
+*""A 68-year-old man presented to the clinic for a routine health check-up. He reports feeling well with no recent changes in appetite or unintentional weight loss. Laboratory tests incidentally revealed an elevated prostate-specific antigen (PSA) level, measuring 15 micrograms per liter. Digital rectal examination (DRE) findings were normal, with no palpable prostate abnormalities. The patient's medical history is unremarkable, and there are no accompanying symptoms suggestive of malignancy.""*",negative positive,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"[
+  ""Does the patient exhibit a hard or irregular prostate upon digital rectal examination (DRE), and has an elevated prostate-specific antigen (PSA) level based on age, but less than 10 micrograms per liter? \u2192 No"",
+  ""Does the patient have a hard or irregular prostate on digital rectal examination (DRE), with a PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Is the Digital Rectal Exam (DRE) normal, and is the patient's PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is less than 5 percent']]","['Weight loss, especially in the elderly']","Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**
+
+*A 72-year-old man presented for a routine check-up, having no specific complaints or symptoms such as weight loss often seen in the elderly. His general health status appeared stable with a well-maintained weight. Routine laboratory tests revealed an incidental finding of elevated prostate-specific antigen (PSA) at 8.2 micrograms per liter, which is above age-adjusted norms but still less than 10 micrograms per liter. Digital rectal examination (DRE) demonstrated no abnormalities; the prostate was smooth and not enlarged upon palpation. Further risk stratification indicated a less than 5 percent chance of high-grade prostate cancer based on current PSA and DRE findings. Given these factors, close monitoring and follow-up were discussed.*",negative positive,Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Is the patient's prostate hard or irregular on a digital rectal exam, and is their age-based PSA level elevated but still below 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is between 5 percent and 20 percent']]","['Weight loss, especially in the elderly']","Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**
+
+A 68-year-old male presents for routine annual check-up. The patient reports feeling well overall and denies experiencing any weight loss, which often raises concerns particularly in elderly populations. Blood tests from a previous visit reveal an incidental finding of elevated prostate-specific antigen (PSA) at 7.8 micrograms per liter, which exceeds the age-adjusted normal range. 
+
+The digital rectal examination (DRE) performed during this visit shows no abnormalities; the prostate is neither enlarged nor irregular, reflecting normal findings. Despite the normal DRE, the elevated PSA warrants closer evaluation. Based on the specific PSA level and current clinical guidelines, the patient's risk for high-grade prostate cancer is estimated between 5 percent and 20 percent. Further considerations and potential diagnostic steps will be discussed at follow-up visits.",negative positive,"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","[
+  ""Is the patient's risk of developing high-grade prostate cancer less than 5 percent? \u2192 No"",
+  ""Is the patient's risk of developing high-grade prostate cancer between 5 percent and 20 percent? \u2192 Yes"",
+  ""Final Recommendation: Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is greater than 20 percent']]","['Weight loss, especially in the elderly']",The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks,"**Clinical Note:**
+
+A 68-year-old male was seen in the outpatient clinic for a routine follow-up. He reports good general health and denies experiencing any weight loss over the recent months. During routine laboratory tests conducted as part of his annual check-up, an incidental finding of elevated prostate-specific antigen (PSA) at 8.2 micrograms per liter was noted, which is elevated but less than 10 micrograms per liter for his age group. His digital rectal examination (DRE) revealed no abnormalities; the prostate was smooth and of normal consistency without nodularity. Despite normal DRE findings, a risk assessment indicated a greater than 20 percent likelihood of harboring high-grade prostate cancer based on current PSA levels and age-related risk factors. Further evaluation and discussion regarding potential imaging and biopsy were recommended to assess prostate health.",negative positive,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"[
+  ""Does the patient have a prostate that feels hard or irregular during a digital rectal exam, along with an elevated age-based PSA level that is less than 10 micrograms per liter? \u2192 No"",
+  ""Has the patient experienced a hard or irregular prostate upon DRE, and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Are the patient's DRE findings normal, and is their PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks""
+]"
+"[['Incidental elevated PSA results', 'Prostate is hard or irregular on DRE and the age-based PSA level is elevated but less than 10 micrograms per liter']]",['LUTS symptoms with no urinary tract infection'],Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"**Clinical Note:**
+
+*A 68-year-old male presented for a routine annual physical examination. He denied experiencing any lower urinary tract symptoms (LUTS), such as difficulty urinating or increased frequency, and there was no evidence of urinary tract infection upon evaluation. During the examination, a digital rectal examination (DRE) was performed, which revealed a hard and irregular prostate texture. Laboratory tests indicated an incidentally elevated prostate-specific antigen (PSA) level, measured at 8.4 micrograms per liter, which, while above the typical range for his age, remained below 10 micrograms per liter. These findings prompted further urological evaluation given the concerning physical exam findings and age-related PSA elevation. Further diagnostic investigation was recommended to better understand these abnormalities.*",negative positive,Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Does the patient exhibit a hard or irregular prostate upon DRE, and have an elevated age-based PSA level that is less than 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"
+"[['Incidental elevated PSA results', 'Prostate is hard or irregular on DRE and the PSA level is between 10 and 20 micrograms per liter']]",['LUTS symptoms with no urinary tract infection'],"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**  
+*Patient: Robert, a 64-year-old male, presented for a routine health check-up. He has no complaints of lower urinary tract symptoms (LUTS), such as difficulty urinating or increased frequency, and there is no evidence of urinary tract infection. During the evaluation, incidental laboratory findings indicated an elevated prostate-specific antigen (PSA) level of 14 micrograms per liter. On digital rectal examination (DRE), the prostate exhibited hardness with irregularities upon palpation. These findings warrant further investigation to determine the underlying cause of the elevated PSA levels and the irregular prostate texture.*",negative positive,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","[
+  ""Does the patient have a prostate that feels hard or irregular on a DRE, and an elevated age-based PSA level that is less than 10 micrograms per liter? \u2192 No"",
+  ""Does the patient have a prostate that feels hard or irregular during a DRE, and is the PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week""
+]"
+"[['Incidental elevated PSA results', 'PSA level is greater than or equal to 20 micrograms per liter']]",['LUTS symptoms with no urinary tract infection'],"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","**Clinical Note:**
+
+Patient: John D., a 64-year-old male, presented for routine evaluation following recent blood work. He reports generally good health and explicitly denies experiencing any lower urinary tract symptoms (LUTS) such as increased frequency, urgency, or nocturia. He also denies any pain or discomfort that might suggest a urinary tract infection.
+
+Upon review of his laboratory results, an incidental finding of elevated prostate-specific antigen (PSA) was noted, with a level of 22 micrograms per liter, significantly higher than the typical age-adjusted range. The patient mentioned that he had not previously been aware of any prostate-related issues and this elevated PSA was discovered during routine screening.
+
+Physical examination showed a well-nourished male in no distress, with normal vital signs. Digital rectal examination revealed no notable abnormalities in texture or size of the prostate. Further workup is indicated to evaluate the cause of the elevated PSA and assess risk for potential underlying pathology.
+
+Impression: Incidental elevated PSA level (≥20 µg/L) requiring further clinical correlation. No LUTS symptoms present at this time.",negative positive,"Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week","[
+  ""Does the patient exhibit a hard or irregular prostate during a DRE, coupled with an age-based PSA level that is elevated but remains below 10 micrograms per liter? \u2192 No"",
+  ""Has the patient been assessed to have a prostate that is hard or irregular upon a digital rectal exam (DRE), and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Urgent referral, potentially with additional communication methods, for consultation with a urologist or prostate cancer DAP within 1 week""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the PSA level is between 10 and 20 micrograms per liter']]",['LUTS symptoms with no urinary tract infection'],Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"**Clinical Note:**
+
+A 64-year-old male presented for an annual wellness examination without specific urinary complaints. The patient does not report any lower urinary tract symptoms (LUTS) such as increased urinary frequency, urgency, or hesitancy. He has no history of urinary tract infections. During the course of routine laboratory workup, his prostate-specific antigen (PSA) level was unexpectedly found to be elevated at 14 micrograms per liter. 
+
+On further evaluation, a digital rectal examination (DRE) was performed, which revealed no abnormalities; the prostate was smooth and non-tender with normal consistency. The incidental finding of elevated PSA is notable, as the patient has no other symptoms or findings suggestive of prostatic pathology at this time.
+
+Further investigatory assessments and clinical correlation may be warranted given the elevated PSA findings, despite the absence of symptomatic LUTS or abnormal DRE results.",negative positive,Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks,"[
+  ""Does the patient have a hard or irregular prostate observed during a DRE, and an age-based PSA level that is elevated but remains below 10 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate hard or irregular during a DRE, and is their PSA level between 10 and 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's PSA level greater than or equal to 20 micrograms per liter? \u2192 No"",
+  ""Is the patient's prostate exam (DRE) normal, and is their PSA level between 10 and 20 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Semiurgent referral for consultation with a urologist or prostate cancer DAP within 2 weeks""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is less than 5 percent']]",['LUTS symptoms with no urinary tract infection'],"Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**
+
+A 62-year-old male was referred for urological evaluation following incidental findings during a routine health check-up. The patient denies experiencing lower urinary tract symptoms (LUTS), such as frequency, urgency, or dysuria, and has no history suggestive of urinary tract infections. Laboratory results revealed an elevated prostate-specific antigen (PSA) level of 7.8 micrograms per liter, which is above the expected range for his age group but remains below the threshold of 10 micrograms per liter. A digital rectal examination (DRE) was performed and showed no abnormalities; the prostate was palpated and noted to be smooth and without nodularity. Given these findings, the patient's calculated risk for high-grade prostate cancer is assessed to be less than 5 percent. Further diagnostic considerations and monitoring will be based on these evaluation outcomes.",negative positive,"Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","[
+  ""Is the patient's risk of developing high-grade prostate cancer less than 5 percent? \u2192 Yes"",
+  ""Final Recommendation: Annual monitoring of PSA level and DRE is recommended, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is between 5 percent and 20 percent']]",['LUTS symptoms with no urinary tract infection'],"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","**Clinical Note:**  
+
+A 65-year-old male presented for a routine health check-up. He denied experiencing lower urinary tract symptoms (LUTS) such as frequency, urgency, dysuria, or nocturia, and reported no urinary tract infections in recent history. During the evaluation, a prostate-specific antigen (PSA) test revealed an incidental elevation with a level of 8 micrograms per liter, which is above the normal range for his age but less than 10 micrograms per liter. A digital rectal examination (DRE) was performed and returned normal, with no palpable nodules or asymmetry detected. Based on the PSA level and age, the calculated risk for high-grade prostate cancer was assessed to be between 5 percent and 20 percent. Given these findings, further diagnostic discussions were advised.",negative positive,"Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider","[
+  ""Does the patient have less than a 5 percent risk of developing high-grade prostate cancer? \u2192 No"",
+  ""Is the patient's risk of developing high-grade prostate cancer estimated to be between 5% and 20%? \u2192 Yes"",
+  ""Final Recommendation: Discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate diagnostic assessment program or annual or more frequent follow-up of PSA testing and DRE, assuming repeated PSA testing is supported by the patient and family physician or other primary care provider""
+]"
+"[['Incidental elevated PSA results', 'DRE findings are normal and the age-based PSA level is elevated but less than 10 micrograms per liter', 'Risk of high-grade prostate cancer is greater than 20 percent']]",['LUTS symptoms with no urinary tract infection'],The patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer diagnostic assessment program within 4 weeks,"**Clinical Note:**
+
+**Patient:** 68-year-old male
+
+**Reason for Visit:** Annual routine health examination.
+
+**History and Presentation:**  
+The patient attended the clinic for a routine annual check-up. He did not report any lower urinary tract symptoms (LUTS) such as increased frequency, urgency, nocturia, or dysuria. There was no history of urinary tract infections reported. 
+
+**Examination and Findings:**  
+During the examination, a digital rectal exam (DRE) was performed, revealing a prostate that was smooth and of normal size, with no palpable abnormalities or nodules. Laboratory results indicated an incidental elevation in PSA levels, measured at 7.5 micrograms per liter, which is above the normal age-adjusted range but less than 10 µg/L. Risk assessment including family history and PSA density determined a greater than 20 percent risk of high-grade prostate cancer.
+
+**Assessment:**  
+Based on the incidental finding of elevated PSA and normal DRE, alongside a significant risk of high-grade cancer, further evaluation is warranted despite the absence of LUTS. 
+
+**Plan:**  
+Consider referral for further urological evaluation and potential prostate biopsy to determine the nature of the PSA elevation.",negative positive,Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks,"[
+  ""Is the patient's prostate either hard or irregular upon DRE examination, and is their age-based PSA level elevated, though still below 10 micrograms per liter? \u2192 Yes"",
+  ""Final Recommendation: Nonurgent referral for consultation with a urologist or prostate cancer DAP within 4 weeks""
+]"

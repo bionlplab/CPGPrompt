@@ -1,0 +1,31 @@
+### symptoms
+Recommendation 1: actions for patients with unexplained symptoms of metastatic prostate cancer
+A man ≥40 y should have a DRE and a PSA test if he has any unexplained symptoms suggestive of metastatic prostate cancer:
+• Suspicious low back pain such as that associated with reproducible percussion tenderness
+• Severe bone pain
+• Weight loss, especially in the elderly
+
+Recommendation 2: actions for patients with LUTS
+For a man presenting with LUTS (irritative and obstructive voiding symptoms), a DRE should be performed and a discussion about the benefits and risks of PSA testing should occur with the patient.* Lower urinary tract infection should be excluded before PSA testing, especially in men presenting with LUTS. The PSA test should be postponed for at least 1 mo after treatment of a proven urinary tract infection
+
+Recommendation 3: actions for patients with incidental elevated PSA results
+For incidental elevated age-based PSA findings, DRE should be performed for all patients. Rule out other reasons for elevated PSA values (age-related hypertrophy [BPH], infection, inflammation, prostatitis, recent sexual activity, etc). Repeat PSA testing if unsure
+
+### Actions for patients with unexplained symptoms of metastatic prostate cancer
+a. If the prostate is hard or irregular on DRE, the patient should receive an urgent referral, which might include additional communication (eg, telephone call, fax), and expect a consultation with a urologist or a prostate cancer DAP within 1 wk
+b. If the PSA level is ≥20 µg/L, the patient should receive an urgent referral, which might include additional communication (eg, telephone call, fax), and expect a consultation with a urologist or a prostate cancer DAP within 1 wk
+c. If the PSA level is between 10 and 20 µg/L, the patient should receive a semiurgent referral and expect a consultation with a urologist or a prostate cancer DAP within 2 wk
+d. If the PSA is <10 µg/L, consider other metastatic cancers. If there is still a suspicion of prostate cancer, the patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer DAP within 4 w
+
+### Actions for patients with LUTS
+a. If the prostate is hard or irregular on DRE, a PSA test should be ordered and the patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer DAP within 4 wk
+b. If the prostate is hard or irregular on DRE and the age-based PSA level is elevated but <10 µg/L, the patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer DAP within 4 wk
+c. If the prostate is hard or irregular on DRE and the PSA level is between 10 and 20 µg/L, the patient should receive an urgent referral, which might include additional communication (eg, telephone call, fax), and expect a consultation with a urologist or a prostate cancer DAP within 1 wk
+d. If the PSA level is ≥20 µg/L, the patient should receive an urgent referral, which might include additional communication (eg, telephone call, fax), and expect a consultation with a urologist or a prostate cancer DAP within 1 wk
+e. If the DRE findings are normal and the PSA level is between 10 and 20 µg/L, the patient should receive a semiurgent referral and expect a consultation with a urologist or a prostate cancer DAP within 2 wk
+f. If the DRE findings are normal and the age-based PSA level is elevated but <10 µg/L, then appropriate nomograms should be used to determine the risk of high-grade prostate cancer
+
+### Nomograms
+i. If the risk of high-grade prostate cancer is <5%, annual monitoring of PSA level and DRE is recommended, assuming that repeated PSA testing is supported by the patient and FP or other PCP
+ii. If the risk of high-grade prostate cancer is between 5% and 20%, discussion about other management options should occur with the patient. Based on patient preference, this could include referral to a urologist or a prostate DAP or annual or more frequent follow-up of PSA testing and DRE, assuming that repeated PSA testing is supported by the patient and FP or other PCP
+iii. If the risk of high-grade prostate cancer is >20%, the patient should receive a nonurgent referral and expect a consultation with a urologist or a prostate cancer DAP within 4 wk

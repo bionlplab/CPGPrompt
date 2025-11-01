@@ -1,0 +1,161 @@
+[
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Diagnose Migraine Without Aura"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "some attacks interfere with activities"
+        ],
+        "action": "End of Decision Tree",
+        "text": "**Clinical Note:**  \n*A 32-year-old female presents with recurrent episodes of severe headaches that occur approximately twice a month. She describes the headaches as unilateral and pulsating, with some attacks significantly interfering with her daily activities and work performance. However, she denies experiencing nausea or photophobia during these episodes. Additionally, there is no report of phonophobia or vomiting associated with these headaches. A comprehensive neurological evaluation reveals no abnormalities. Due to the lack of essential migraine features such as nausea and light sensitivity, the patient does not fulfill the complete criteria for a diagnosis of Migraine Without Aura. Therefore, this condition is not diagnosed at this time.*"
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Diagnose Migraine Without Aura"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "nausea during the attack"
+        ],
+        "action": "End of Decision Tree",
+        "text": "**Clinical Note:**\n\nA 32-year-old female presents with recurrent headaches that have been occurring approximately twice a month for the past six months. The patient describes the headaches as unilateral and pulsating in nature, with moderate intensity. During the headaches, she experiences nausea, which she reports as consistent with each episode. However, she explicitly denies any sensitivity to light or noise (photophobia or phonophobia) associated with the headaches. Additionally, she states that the headaches do not significantly interfere with her daily activities; she is able to continue working and managing household responsibilities despite discomfort.\n\nThe patient does not have any neurological deficits upon examination, and there is no evidence of visual aura or other premonitory symptoms. Given her symptom profile, while she presents some characteristics suggestive of Migraine Without Aura (notably the presence of nausea), the absence of light sensitivity and lack of significant interference with daily activities means that she does not meet the full diagnostic criteria for this condition.\n\nTherefore, the criteria for diagnosing Migraine Without Aura are not fully satisfied, and no definitive diagnosis of Migraine Without Aura is established at this time. Further observation and symptomatic management are recommended."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Diagnose Migraine Without Aura"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "light sensitivity during the attack"
+        ],
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**\n\nA 32-year-old female presents with headaches characterized by sensitivity to light that occur approximately twice a month, lasting between two to four hours. The patient acknowledges photophobia during these episodes. However, she explicitly denies experiencing nausea or vomiting during the headaches. Additionally, she reports that her activities are generally not impaired, as she can continue with her routine tasks. Neurological assessment reveals no abnormalities. While the presence of photophobia aligns with some symptoms seen in Migraine Without Aura, the patient does not fulfill the complete criteria necessary for this diagnosis, primarily due to the absence of nausea and the non-disabling nature of her headaches. No definitive diagnosis of Migraine Without Aura is established based on the current evaluation."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "bilateral headache"
+        ],
+        "action": "End of Decision Tree",
+        "text": "**Clinical Note:**\n\nA 32-year-old female presents with complaints of bilateral headaches that she experiences a few times each month. The headaches do not have a pulsating quality and are notably severe, disrupting her daily activities when they occur. She reports that physical activity exacerbates the pain, prompting her to rest during episodes. Despite these symptoms, she explicitly denies experiencing mild to moderate intensity during the headaches and notes a significant severity each time. Additionally, she insists that the headaches do not maintain a consistent non-pulsating nature. While the bilateral nature of her headaches aligns with some features of Episodic Tension-Type Headache, the presence of severe intensity and worsening with activity contradicts the necessary diagnostic criteria. Consequently, the criteria for a diagnosis of Check Episodic Tension-Type Headache are not fully met in this case. No diagnosis of this headache type is rendered at this time."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "non-pulsating pain"
+        ],
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**\n\nA 32-year-old female presents with episodes of headache characterized by a non-pulsating pain quality, occurring intermittently over the past six months. The patient denies any bilateral presentation of pain, stating that the headaches are consistently unilateral. She describes the intensity as severe, significantly impairing her daily activities, which is not typical for an episodic tension-type headache. Additionally, the patient notes that physical activity, such as climbing stairs or light exercise, exacerbates the headache, contrary to the expected absence of worsening with activity. Given these findings, while the patient reports characteristics suggestive of tension-type headache, she does not fulfill the complete diagnostic criteria for Check Episodic Tension-Type Headache. No definitive diagnosis is made at this time."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "headache not worsened by activity"
+        ],
+        "action": "End of Decision Tree",
+        "text": "**Clinical Note:**\n\nA 32-year-old female presents to the clinic with a recurring headache occurring approximately once a week for the past three months. She describes the headache as a consistent pressure that is not exacerbated by physical activity, such as walking or climbing stairs. The patient specifically denies bilateral headache, noting that the discomfort is often located at one specific side of her head. She also reports that the character of the pain is more pulsating than a steady, dull pain. Furthermore, when asked about the intensity of these episodes, she insists that the headaches can become severe, occasionally interfering with her daily activities.\n\nUpon reviewing the patient's symptoms, she meets the criterion of headache not worsened by activity. However, she does not fulfill the criteria for episodic tension-type headache due to the unilateral location, pulsating nature, and high intensity of the headaches. Therefore, her presentation does not meet the necessary criteria for a diagnosis of Check Episodic Tension-Type Headache. Further evaluation and monitoring are recommended to better characterize the headache type."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check Cluster Headache or Trigeminal Autonomic Cephalalgia"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "frequent",
+            "severe"
+        ],
+        "action": "End of Decision Tree",
+        "text": "**Clinical Note:**  \nA 32-year-old female presents with complaints of frequent, severe headaches occurring multiple times per week. The patient describes the pain as intense and disabling, often requiring her to rest in a dark room. However, she explicitly denies that the attacks are brief, typically lasting more than 4 hours. Additionally, she denies that the headache is strictly unilateral and reports that it can occur on either side of the head. She also denies experiencing any associated ipsilateral conjunctival injection, tearing, or restlessness during the attacks. Given the combination of symptoms and lacking some essential features, she does not meet the full criteria for a diagnosis of Cluster Headache or Trigeminal Autonomic Cephalalgia. Further evaluation and observation are suggested to monitor symptom evolution. No definitive diagnosis for Cluster Headache or Trigeminal Autonomic Cephalalgia is made at this time."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check Cluster Headache or Trigeminal Autonomic Cephalalgia"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "severe"
+        ],
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**\n\nA 34-year-old female presents with complaints of severe, episodic headaches over the past several months. She describes the pain as intense and debilitating, typically occurring in the late afternoon and lasting significantly longer than three hours. She explicitly denies experiencing these headaches frequently, with occurrences happening only once per month. The patient also denies associated symptoms such as unilateral pain, ipsilateral conjunctival injection, tearing, or restlessness during these episodes. Given the presence of severe headache but the absence of key features such as frequency, duration under three hours, unilateral localization, and autonomic symptoms, the criteria for a diagnosis of Cluster Headache or Trigeminal Autonomic Cephalalgia are not fully met at this time. Further evaluation and monitoring of symptoms are advised. No definitive diagnosis is made pending additional diagnostic criteria fulfillment."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check Cluster Headache or Trigeminal Autonomic Cephalalgia"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "severe",
+            "brief (duration of less than 3 hours)"
+        ],
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**\n\n\"A 38-year-old female presents with a history of severe headaches that she describes as sharp and stabbing in nature. These episodes are brief, lasting less than 3 hours and occur sporadically, approximately once every few weeks. On further questioning, she explicitly denies any frequent occurrence of these headaches. She also denies the headaches being unilateral and reports that they are not associated with any ipsilateral conjunctival injection, tearing, or sensations of restlessness. Neurological examination reveals no abnormalities. Although there are some presenting symptoms that align with Cluster Headache or Trigeminal Autonomic Cephalalgia, the patient does not meet the necessary criteria for a diagnosis of either condition as key diagnostic features are absent. Therefore, no definitive diagnosis of Cluster Headache or Trigeminal Autonomic Cephalalgia is made at this time.\""
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check Hemicranias Continua"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "always on the same side of the head"
+        ],
+        "action": "End of Decision Tree",
+        "text": "**Clinical Note:**  \nA 38-year-old female presents with persistent headaches that are always located on the right side of her head. She describes the pain as a constant dull ache that persists throughout the day, with no notable exacerbation or complete relief. However, she explicitly denies that the headache is strictly unilateral, noting occasional mild discomfort on the contralateral side during severe episodes. Furthermore, she reports no dramatic response to trials of indomethacin, stating that the medication had little to no effect on her symptoms. Given these findings, while the presentation includes some suggestive features of Hemicrania Continua, the patient does not meet the necessary criteria for a definitive diagnosis of this condition at this time."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check Hemicranias Continua"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "strictly unilateral",
+            "always on the same side of the head"
+        ],
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**  \n\"A 38-year-old female presents with a history of persistent unilateral headaches for the past year, consistently occurring on the right side of her head. She describes the pain as moderate and notes its presence nearly every day. However, the patient does not experience a dramatic response to indomethacin, as her headaches persist despite treatment. While her symptoms fulfill some of the criteria for Hemicrania Continua, the lack of indomethacin responsiveness means she does not meet the full diagnostic criteria for this condition. No definitive diagnosis of Hemicrania Continua is made at this time.\""
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check Hemicranias Continua"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "strictly unilateral"
+        ],
+        "action": "End of Decision Tree",
+        "text": "**Clinical Note:**\n\nA 38-year-old female presents with a complaint of persistent, unilateral headaches affecting her daily life over the past six months. She affirms that the headache is strictly limited to one side of her head. However, she explicitly denies that the headaches are always on the same side. When questioned about treatment responses, she reports no dramatic relief from indomethacin. Based on these details, while her unilateral headache aligns partially with criteria for Hemicrania Continua, the absence of consistent hemispheric involvement and lack of dramatic response to indomethacin preclude a confirmed diagnosis. Therefore, at this time, she does not meet the necessary criteria for Hemicrania Continua. Further observation and follow-up are advised for continued symptom management and evaluation."
+    }
+]

@@ -1,0 +1,824 @@
+[
+    {
+        "positive_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer",
+            "Is the prostate hard or irregular on DRE?"
+        ],
+        "negative_features": null,
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \n*\"A 62-year-old male presents with progressive fatigue, unintentional weight loss, and persistent right hip pain over the past three months. He reports no history of trauma or recent illness. Digital rectal examination reveals a hard, irregular prostate. No lower urinary tract symptoms are reported. Laboratory and imaging evaluations are pending to investigate suspected metastatic prostate cancer.\"*"
+    },
+    {
+        "positive_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer",
+            "Is the PSA level greater than or equal to 20 micrograms per liter?"
+        ],
+        "negative_features": null,
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 65-year-old male presents with progressive fatigue, unintentional weight loss, and diffuse bone pain, particularly in the lower back and hips. He denies recent trauma or history of chronic musculoskeletal conditions. Laboratory analysis reveals a serum PSA level of 42 \u03bcg/L (normal range: <4 \u03bcg/L). Imaging is notable for osteoblastic lesions in the spine and pelvis on plain radiographs. Digital rectal examination demonstrates a hard and nodular prostate without associated tenderness. Clinical findings are highly suspicious for metastatic prostate cancer. Further diagnostic evaluation is required."
+    },
+    {
+        "positive_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer",
+            "Is the PSA level between 10 and 20 micrograms per liter?"
+        ],
+        "negative_features": null,
+        "action": "Semiurgent referral with consultation expected with a urologist or prostate cancer DAP within 2 weeks",
+        "text": "**Clinical Note:**  \n*\"A 62-year-old male presents with progressive fatigue, unintentional weight loss of 8 pounds over 3 months, and diffuse bone pain, particularly in the lower back and pelvis. He denies any history of trauma or recent infections. Digital rectal examination reveals a nodular, firm prostate. Laboratory testing shows a PSA level of 15.4 \u03bcg/L. The constellation of symptoms, PSA level, and abnormal DRE findings raises concern for metastatic prostate cancer. Imaging and further evaluation are warranted to confirm the diagnosis and assess disease extent.\"*"
+    },
+    {
+        "positive_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer",
+            "Is the PSA level less than 10 micrograms per liter?"
+        ],
+        "negative_features": null,
+        "action": "Consider other metastatic cancers. If suspicion of prostate cancer remains, provide a nonurgent referral with consultation expected with a urologist or prostate cancer DAP within 4 weeks.",
+        "text": "**Clinical Note:**  \n*A 62-year-old male presents with progressive fatigue, unintentional weight loss, and diffuse bone pain, particularly in the lower back and pelvis, over the past three months. He denies recent trauma or infections. Initial laboratory evaluation reveals a prostate-specific antigen (PSA) level of 8.7 micrograms per liter. Digital rectal examination is notable for mild asymmetry of the prostate. Imaging studies are pending to evaluate suspected metastatic involvement. The unexplained systemic symptoms and PSA level below 10 micrograms per liter raise concern for metastatic prostate cancer as a possible underlying cause.*"
+    },
+    {
+        "positive_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness",
+            "Is the prostate hard or irregular on DRE?"
+        ],
+        "negative_features": null,
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \n*\"A 68-year-old male presents with three months of progressively worsening low back pain. The pain is localized to the lumbar spine and is reproducible on percussion over the affected area. The patient denies any history of trauma, fever, or recent infections. Digital rectal examination reveals a hard, irregular prostate gland concerning for malignancy. No neurological deficits or other constitutional symptoms are observed.\"*"
+    },
+    {
+        "positive_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness",
+            "Is the PSA level greater than or equal to 20 micrograms per liter?"
+        ],
+        "negative_features": null,
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Generated Clinical Note:**  \n*\"A 68-year-old male presents with worsening low back pain over the past month, localized to the lumbar spine. The pain is reproducible with percussion over the affected area. He denies recent trauma or constitutional symptoms. Laboratory findings reveal a PSA level of 24.6 micrograms per liter. The combination of suspicious axial skeletal pain and an elevated PSA raises concern for possible malignancy with skeletal involvement. Further evaluation is recommended.\"*"
+    },
+    {
+        "positive_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness",
+            "Is the PSA level between 10 and 20 micrograms per liter?"
+        ],
+        "negative_features": null,
+        "action": "Semiurgent referral with consultation expected with a urologist or prostate cancer DAP within 2 weeks",
+        "text": "**Generated Clinical Note:**  \n*An 81-year-old male presents with a one-month history of low back pain localized to the lumbar region. The pain is reproducible on percussion over the vertebrae. The patient denies trauma, fever, or recent infections. Laboratory evaluation reveals a PSA level of 14.6 \u00b5g/L. There are no neurological deficits on examination. The findings are concerning for possible metastatic disease, and further evaluation is indicated.*"
+    },
+    {
+        "positive_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness",
+            "Is the PSA level less than 10 micrograms per liter?"
+        ],
+        "negative_features": null,
+        "action": "Consider other metastatic cancers. If suspicion of prostate cancer remains, provide a nonurgent referral with consultation expected with a urologist or prostate cancer DAP within 4 weeks.",
+        "text": "**Clinical Note:**  \n*\"A 68-year-old male presents with two months of worsening low back pain localized to the lumbar region. The pain is reproduced with percussion over the L3-L5 vertebrae. He denies fever, weight loss, or recent trauma. Serum PSA level is 8.6 \u00b5g/L, below the threshold of 10 \u00b5g/L. A thorough neurological exam reveals no focal deficits. No other red flag symptoms are noted at this time.\"*"
+    },
+    {
+        "positive_features": [
+            "Severe bone pain",
+            "Is the prostate hard or irregular on DRE?"
+        ],
+        "negative_features": null,
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \n*\"A 68-year-old male presents with severe bone pain localized to the lumbar spine and hips, worsening over the past two months. He denies recent trauma or overexertion. On digital rectal examination, the prostate is noted to be hard and irregular, raising concern for underlying malignancy. Additional symptoms include fatigue but no significant weight loss or hematuria at this time.\"*"
+    },
+    {
+        "positive_features": [
+            "Severe bone pain",
+            "Is the PSA level greater than or equal to 20 micrograms per liter?"
+        ],
+        "negative_features": null,
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \n*\"A 68-year-old male presents with severe, diffuse bone pain, particularly in the lower back and hips, which has progressively worsened over the past two months. He denies recent trauma or known musculoskeletal conditions. Laboratory results show a PSA level of 42 micrograms per liter. No neurological deficits are noted on physical examination. Imaging studies are pending to assess for possible metastatic disease.\"*"
+    },
+    {
+        "positive_features": [
+            "Severe bone pain",
+            "Is the PSA level between 10 and 20 micrograms per liter?"
+        ],
+        "negative_features": null,
+        "action": "Semiurgent referral with consultation expected with a urologist or prostate cancer DAP within 2 weeks",
+        "text": "**Clinical Note:**  \n*\"A 68-year-old male presents with severe, diffuse bone pain, most pronounced in the lower back and hips, which has progressively worsened over the past two months. No history of recent trauma is reported. Laboratory evaluation reveals a serum PSA level of 15.4 \u00b5g/L (elevated). Initial imaging studies suggest the presence of osseous lesions concerning for metastatic involvement. Physical examination is otherwise unremarkable, and the patient denies urinary symptoms or constitutional signs such as fever or unintentional weight loss.\"*"
+    },
+    {
+        "positive_features": [
+            "Severe bone pain",
+            "Is the PSA level less than 10 micrograms per liter?"
+        ],
+        "negative_features": null,
+        "action": "Consider other metastatic cancers. If suspicion of prostate cancer remains, provide a nonurgent referral with consultation expected with a urologist or prostate cancer DAP within 4 weeks.",
+        "text": "**Clinical Note:**  \n*A 69-year-old male presents with severe, diffuse bone pain, predominantly affecting the lower back and hips, which has progressively worsened over the past three months. He denies recent trauma or falls but reports significant functional limitation due to the pain. Serum PSA level is measured at 7.8 micrograms per liter, below 10. No neurological deficits are evident on physical examination. Further evaluation is pending.*"
+    },
+    {
+        "positive_features": [
+            "Weight loss, especially in the elderly",
+            "Is the prostate hard or irregular on DRE?"
+        ],
+        "negative_features": null,
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \n*An 82-year-old male presents with an unintentional 12-pound weight loss over the past 3 months, accompanied by decreased appetite and mild fatigue. He denies abdominal pain, gastrointestinal symptoms, or changes in bowel habits. Digital rectal examination reveals a hard, irregular prostate with no tenderness. No palpable lymphadenopathy is noted on physical exam. PSA levels are pending. Imaging and further evaluation are warranted to investigate underlying causes, including malignant processes.*"
+    },
+    {
+        "positive_features": [
+            "Weight loss, especially in the elderly",
+            "Is the PSA level greater than or equal to 20 micrograms per liter?"
+        ],
+        "negative_features": null,
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \n*\"An 82-year-old male presents with unintentional weight loss of approximately 6 kg over the past two months. The patient reports decreased appetite but denies nausea, vomiting, or dysphagia. Laboratory studies reveal a prostate-specific antigen (PSA) level of 24.3 \u00b5g/L. No history of similar symptoms is noted, and the patient denies recent illness. Given his age and symptoms, further evaluation of malignancy is being considered.\"*"
+    },
+    {
+        "positive_features": [
+            "Weight loss, especially in the elderly",
+            "Is the PSA level between 10 and 20 micrograms per liter?"
+        ],
+        "negative_features": null,
+        "action": "Semiurgent referral with consultation expected with a urologist or prostate cancer DAP within 2 weeks",
+        "text": "**Clinical Note:**  \n*An 82-year-old male presents with unintentional weight loss of 9 kg over the past three months, accompanied by fatigue and decreased appetite. He denies changes in bowel habits, urinary obstruction, or hematuria. On laboratory testing, his prostate-specific antigen (PSA) level is elevated at 14.7 \u03bcg/L. Digital rectal examination reveals mild enlargement without obvious nodularity. Family history is non-contributory, and he reports no recent infections or trauma. Further evaluation for malignancy is warranted given his age, significant weight loss, and PSA findings within the intermediate range.*"
+    },
+    {
+        "positive_features": [
+            "Weight loss, especially in the elderly",
+            "Is the PSA level less than 10 micrograms per liter?"
+        ],
+        "negative_features": null,
+        "action": "Consider other metastatic cancers. If suspicion of prostate cancer remains, provide a nonurgent referral with consultation expected with a urologist or prostate cancer DAP within 4 weeks.",
+        "text": "**Clinical Note:**  \n*\"An 81-year-old male presents with unintended weight loss of 7 kg over the past three months, along with mild fatigue. He denies specific gastrointestinal or dietary changes. On laboratory evaluation, his prostate-specific antigen (PSA) level is 6.8 micrograms per liter. Digital rectal examination reveals a mildly enlarged but smooth prostate without nodules. No evidence of metastatic symptoms is noted on history or physical examination.\"*"
+    },
+    {
+        "positive_features": [
+            "Man presenting with lower urinary tract symptoms (LUTS)",
+            "Prostate is hard or irregular on DRE"
+        ],
+        "negative_features": null,
+        "action": "Perform PSA test, provide nonurgent referral, and schedule consultation with a urologist or a prostate cancer DAP within 4 weeks",
+        "text": "**Clinical Note:**  \nA 68-year-old male presents with lower urinary tract symptoms (LUTS), including increased urinary frequency, nocturia, weak urinary stream, and a sensation of incomplete bladder emptying over the past three months. He denies hematuria or fever. Digital rectal examination (DRE) reveals a hard, irregular prostate with nodularity, raising suspicion for malignancy. No inguinal lymphadenopathy is palpated, and the bladder is non-distended on abdominal examination."
+    },
+    {
+        "positive_features": [
+            "Man presenting with lower urinary tract symptoms (LUTS)",
+            "Prostate is hard or irregular on DRE and the age-based PSA level is elevated but less than 10 micrograms per liter"
+        ],
+        "negative_features": null,
+        "action": "Provide nonurgent referral and schedule consultation with a urologist or a prostate cancer DAP within 4 weeks",
+        "text": "**Clinical Note:**  \nA 62-year-old male presents with lower urinary tract symptoms (LUTS) including urinary frequency, nocturia, and weak stream, ongoing for several months. Digital rectal examination (DRE) reveals a hard, irregular prostate. Laboratory evaluation shows a prostate-specific antigen (PSA) level of 7.4 \u00b5g/L, which is elevated for his age but remains below 10 \u00b5g/L. No hematuria or systemic symptoms are reported. Imaging and further diagnostic workup are pending."
+    },
+    {
+        "positive_features": [
+            "Man presenting with lower urinary tract symptoms (LUTS)",
+            "Prostate is hard or irregular on DRE and PSA level is between 10 and 20 micrograms per liter"
+        ],
+        "negative_features": null,
+        "action": "Provide urgent referral, potentially with additional communication (e.g., telephone call, fax), and schedule consultation with a urologist or a prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 67-year-old male presents with progressive lower urinary tract symptoms (including weak urinary stream, nocturia, and difficulty initiating urination) over the past several months. Digital rectal examination reveals a hard, irregular prostate concerning for possible malignancy. Serum prostate-specific antigen (PSA) is elevated at 14.6 \u03bcg/L. The patient denies hematuria, weight loss, or systemic symptoms. Urinalysis is unremarkable, and no signs of acute infection are evident. Imaging and further diagnostic workup are pending."
+    },
+    {
+        "positive_features": [
+            "Man presenting with lower urinary tract symptoms (LUTS)",
+            "PSA level is greater than or equal to 20 micrograms per liter"
+        ],
+        "negative_features": null,
+        "action": "Provide urgent referral, potentially with additional communication (e.g., telephone call, fax), and schedule consultation with a urologist or a prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 68-year-old male presents with progressive lower urinary tract symptoms (LUTS) including hesitancy, weak urinary stream, nocturia, and incomplete bladder emptying over the past six months. He denies fever, dysuria, or recent urinary tract infections. Digital rectal examination reveals an enlarged prostate with no distinct nodularity but asymmetry. Serum prostate-specific antigen (PSA) is elevated at 22.4 \u00b5g/L. No palpable lymphadenopathy is noted, and there is no evidence of bony tenderness or systemic symptoms. Imaging and further evaluation are pending."
+    },
+    {
+        "positive_features": [
+            "Man presenting with lower urinary tract symptoms (LUTS)",
+            "DRE findings are normal"
+        ],
+        "negative_features": null,
+        "action": "Check PSA level. If PSA level is between 10 and 20 micrograms per liter, proceed with semiurgent referral and schedule consultation with a urologist or a prostate cancer DAP within 2 weeks",
+        "text": "**Clinical Note:**  \n*A 62-year-old male presents with a six-month history of lower urinary tract symptoms (LUTS), including increased urinary frequency, nocturia, and a weak urinary stream. He denies hematuria, dysuria, or systemic symptoms such as fever or weight loss. Digital rectal examination (DRE) reveals a prostate of normal size and consistency, with no nodules or irregularities palpated. No tenderness is noted on examination.*"
+    },
+    {
+        "positive_features": [
+            "Man presenting with lower urinary tract symptoms (LUTS)",
+            "Age-based PSA level is elevated but less than 10 micrograms per liter with normal DRE findings"
+        ],
+        "negative_features": null,
+        "action": "Use appropriate nomograms to determine the risk of high-grade prostate cancer",
+        "text": "**Clinical Note:**  \nA 68-year-old male presents with lower urinary tract symptoms (LUTS), including urinary frequency, nocturia, and a weak urinary stream over the past three months. He denies hematuria, dysuria, or fever. Laboratory results reveal an age-adjusted PSA level of 7.8 \u00b5g/L, which is elevated but below 10 \u00b5g/L. Digital rectal examination (DRE) findings are unremarkable, with a symmetric prostate and no palpable nodules, firmness, or irregularities. No systemic symptoms are reported, and the patient has no significant history of urological conditions."
+    },
+    {
+        "positive_features": [
+            [
+                "Suspicious low back pain such as that associated with reproducible percussion tenderness",
+                "Is the prostate hard or irregular on DRE?"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \n*A 55-year-old man presented with a two-week history of localized low back pain. The pain was described as dull and persistent, with tenderness elicited upon percussion over the lower lumbar spine. He denied unexplained weight loss, fatigue, or other systemic symptoms suggestive of metastatic disease. Digital rectal examination revealed no abnormalities, with the prostate palpated as soft and symmetrical, without nodularity or irregularity. The clinical presentation is not consistent with unexplained symptoms suggestive of metastatic prostate cancer.*"
+    },
+    {
+        "positive_features": [
+            [
+                "Suspicious low back pain such as that associated with reproducible percussion tenderness",
+                "Is the PSA level greater than or equal to 20 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 37-year-old man presented with persistent low back pain localized to the lumbar spine over the past 3 weeks. On examination, percussion over the lower thoracic and lumbar vertebrae elicited significant tenderness, raising suspicion for a spinal etiology. There were no accompanying constitutional symptoms such as weight loss, fatigue, or unexplained pain suggestive of metastatic prostate cancer. Digital rectal examination revealed no abnormalities. Laboratory evaluation showed an elevated PSA level of 23.5 \u00b5g/L. Further imaging and urological evaluation recommended for assessment of possible underlying pathology related to the elevated PSA."
+    },
+    {
+        "positive_features": [
+            [
+                "Suspicious low back pain such as that associated with reproducible percussion tenderness",
+                "Is the PSA level between 10 and 20 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Semiurgent referral with consultation expected with a urologist or prostate cancer DAP within 2 weeks",
+        "text": "**Clinical Note:**  \n*A 52-year-old man presented with three weeks of persistent low back pain localized to the lumbar region. The pain is exacerbated with movement and is accompanied by reproducible tenderness on percussion over the lower spine. He denies systemic symptoms such as unexplained weight loss, fatigue, or diffuse bone pain, and his history does not suggest metastatic disease. Serum prostate-specific antigen (PSA) was measured at 14 micrograms per liter (normal range: <4 \u03bcg/L). Digital rectal examination revealed a smooth, non-enlarged prostate without nodularity.*"
+    },
+    {
+        "positive_features": [
+            [
+                "Suspicious low back pain such as that associated with reproducible percussion tenderness",
+                "Is the PSA level less than 10 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Consider other metastatic cancers. If suspicion of prostate cancer remains, provide a nonurgent referral with consultation expected with a urologist or prostate cancer DAP within 4 weeks.",
+        "text": "**Clinical Note:**  \n*A 38-year-old man presented with a 3-week history of localized low back pain following minor physical activity. The pain was reproducible on percussion over the lumbar spine, raising concern for structural pathology. He denied weight loss, systemic symptoms, or urinary complaints. There were no other unexplained symptoms consistent with metastatic prostate cancer. Serum PSA was measured and found to be 6.2 \u00b5g/L (normal range). Digital rectal examination was unremarkable, with a smooth, non-enlarged prostate. Imaging studies were deferred pending further evaluation. The clinical features were isolated to suspicious low back pain with no evidence to suggest malignancy at present.*"
+    },
+    {
+        "positive_features": [
+            [
+                "Severe bone pain",
+                "Is the prostate hard or irregular on DRE?"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 64-year-old man presented with severe, worsening lower back and pelvic bone pain over the past month. He denied symptoms of unexplained weight loss, fatigue, or other systemic complaints typically associated with metastatic prostate cancer in younger men. Digital rectal examination revealed a hard, irregular prostate with asymmetry noted. No constitutional or unexplained symptoms were documented. The localized bone pain and abnormal prostate findings suggest primary concern for a prostatic malignancy rather than metastatic disease. Further evaluation is warranted."
+    },
+    {
+        "positive_features": [
+            [
+                "Severe bone pain",
+                "Is the PSA level greater than or equal to 20 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 58-year-old man presented to the clinic with complaints of severe lower back and pelvic bone pain that has progressively worsened over several months. He denied systemic symptoms such as unexplained weight loss or fatigue. Digital rectal examination was unremarkable, with no evidence of prostate irregularity or nodularity. Serum prostate-specific antigen (PSA) level was measured at 34 micrograms per liter, significantly elevated above normal limits. Clinical presentation and lab findings are suggestive but do **not** meet the criteria for \"man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer.\""
+    },
+    {
+        "positive_features": [
+            [
+                "Severe bone pain",
+                "Is the PSA level between 10 and 20 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Semiurgent referral with consultation expected with a urologist or prostate cancer DAP within 2 weeks",
+        "text": "**Clinical Note:**  \nA 52-year-old man presented to the clinic with severe, persistent bone pain localized to the lumbar spine and pelvis. He denied any other systemic symptoms, such as unexplained weight loss, fatigue, or neurological deficits. There was no history of prior malignancy, and his presentation did not align with a man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer. Laboratory evaluation revealed a total PSA level of 15.2 micrograms per liter. On physical examination, there was no lymphadenopathy, and findings were otherwise unremarkable. Further evaluation is warranted."
+    },
+    {
+        "positive_features": [
+            [
+                "Severe bone pain",
+                "Is the PSA level less than 10 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Consider other metastatic cancers. If suspicion of prostate cancer remains, provide a nonurgent referral with consultation expected with a urologist or prostate cancer DAP within 4 weeks.",
+        "text": "**Clinical Note:**  \n\"A 38-year-old man presented with severe, persistent left hip pain that had developed progressively over two months, significantly limiting mobility. He denied any constitutional symptoms such as weight loss or fatigue. On examination, there was focal tenderness over the left pelvic region but no swelling or erythema. Digital rectal examination revealed a smooth, non-tender prostate. Serum PSA level was measured at 3.2 micrograms per liter, well within the normal range. The clinical presentation and PSA findings do not suggest metastatic prostate cancer, and his age is below the typical risk group for prostate cancer.\""
+    },
+    {
+        "positive_features": [
+            [
+                "Weight loss, especially in the elderly",
+                "Is the prostate hard or irregular on DRE?"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Generated Clinical Note:**  \n*\"An 81-year-old man presented with unintentional weight loss of 10 lbs over the past two months. He denied any unexplained bone pain, lower back pain, or neurological symptoms. Digital rectal examination revealed a firm and irregular prostate. There were no systemic signs suggestive of metastatic disease, such as severe bone pain or axial skeletal tenderness. The patient\u2019s presentation is concerning for localized prostate pathology rather than metastatic prostate cancer.\"*"
+    },
+    {
+        "positive_features": [
+            [
+                "Weight loss, especially in the elderly",
+                "Is the PSA level greater than or equal to 20 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nAn 82-year-old male presented with complaints of unintended weight loss of 10 pounds over the past two months. He denied any focal bone pain, urinary difficulties, or symptoms suggestive of metastatic disease. Digital rectal examination revealed a smooth and non-tender prostate. Serum prostate-specific antigen (PSA) was noted to be 22 micrograms per liter. While the elevated PSA is concerning, the patient's presentation does not match that of a man aged 40 or older with unexplained symptoms suggestive of metastatic prostate cancer."
+    },
+    {
+        "positive_features": [
+            [
+                "Weight loss, especially in the elderly",
+                "Is the PSA level between 10 and 20 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Semiurgent referral with consultation expected with a urologist or prostate cancer DAP within 2 weeks",
+        "text": "**Generated Clinical Note:**  \nA 72-year-old man presented for evaluation of unintentional weight loss over the past three months. He denied experiencing any unexplained symptoms suggestive of metastatic prostate cancer, such as bone pain, lower back pain, or neurological deficits. On examination, he appeared frail but had no focal tenderness or abnormalities on musculoskeletal assessment. Laboratory results revealed a serum PSA level of 15.6 \u00b5g/L, which is moderately elevated for his age. There was no urinary retention or hematuria, and digital rectal examination (DRE) showed no hard or irregular areas of the prostate. Further evaluation for weight loss is warranted."
+    },
+    {
+        "positive_features": [
+            [
+                "Weight loss, especially in the elderly",
+                "Is the PSA level less than 10 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Consider other metastatic cancers. If suspicion of prostate cancer remains, provide a nonurgent referral with consultation expected with a urologist or prostate cancer DAP within 4 weeks.",
+        "text": "**Clinical Note:**  \nAn 82-year-old man presented with concerns about unintentional weight loss of 8 kg over the past 3 months. He denied any bone pain, lower back pain, or neurological symptoms. He has no known history of prostate cancer or urinary tract symptoms. Digital rectal examination revealed a smooth, non-enlarged prostate. Laboratory testing showed a PSA level of 6.3 micrograms per liter. The presentation does not suggest unexplained symptoms indicative of metastatic prostate cancer. However, the patient's weight loss warrants further evaluation for potential non-prostatic etiologies."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Prostate is hard or irregular on DRE"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Perform PSA test, provide nonurgent referral, and schedule consultation with a urologist or a prostate cancer DAP within 4 weeks",
+        "text": "**Clinical Note:**  \nA 58-year-old man presents with urinary frequency, nocturia, and a weak urinary stream over the past three months. He explicitly denies systemic symptoms such as unexplained weight loss, bone pain, or fatigue. On digital rectal examination, the prostate is hard and irregular in texture. This clinical presentation is consistent with lower urinary tract symptoms (LUTS), without features suggestive of metastatic prostate cancer. No spinal or bony tenderness was noted, and the patient denies any history of hematuria or dysuria. Further evaluation is warranted to determine the underlying etiology of his symptoms."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Prostate is hard or irregular on DRE and the age-based PSA level is elevated but less than 10 micrograms per liter"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Provide nonurgent referral and schedule consultation with a urologist or a prostate cancer DAP within 4 weeks",
+        "text": "**Clinical Note:**  \n*A 62-year-old man presented with a six-month history of lower urinary tract symptoms (frequency, nocturia, and a weak urinary stream). He denied systemic symptoms such as weight loss, fatigue, or bone pain, and there was no evidence to suggest metastatic disease. On digital rectal examination (DRE), the prostate was hard and irregular. Laboratory results revealed an age-based prostate-specific antigen (PSA) level of 8.6 \u00b5g/L (elevated but <10 \u00b5g/L). This clinical presentation is consistent with localized prostate pathology but lacks findings indicative of metastatic prostate cancer.*"
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Prostate is hard or irregular on DRE and PSA level is between 10 and 20 micrograms per liter"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Provide urgent referral, potentially with additional communication (e.g., telephone call, fax), and schedule consultation with a urologist or a prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 63-year-old man presented with lower urinary tract symptoms, including nocturia, weak urinary stream, and sensation of incomplete bladder emptying over the past 3 months. He denied any bone pain, unexplained weight loss, or other systemic symptoms suggestive of metastatic disease. On digital rectal examination, the prostate was hard and irregular. Serum PSA level was measured at 15.6 \u03bcg/L. There were no clinical features to suggest a diagnosis of metastatic prostate cancer. Findings are consistent with concern for localized prostate pathology requiring further evaluation."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "PSA level is greater than or equal to 20 micrograms per liter"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Provide urgent referral, potentially with additional communication (e.g., telephone call, fax), and schedule consultation with a urologist or a prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 65-year-old man presented with lower urinary tract symptoms (LUTS), including nocturia, hesitancy, and a weak urinary stream over the past four months. He denied experiencing systemic symptoms such as unexplained weight loss, fatigue, or bone pain, and there were no signs of metastatic disease. Digital rectal examination revealed a mildly enlarged prostate without irregularity or nodularity. His prostate-specific antigen (PSA) level was markedly elevated at 22.5 \u03bcg/L, warranting further evaluation for possible underlying pathology. No other abnormalities were identified on initial physical examination or history."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "DRE findings are normal"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Check PSA level. If PSA level is between 10 and 20 micrograms per liter, proceed with semiurgent referral and schedule consultation with a urologist or a prostate cancer DAP within 2 weeks",
+        "text": "**Clinical Note:**  \nA 52-year-old man presented to the clinic with a six-month history of lower urinary tract symptoms (LUTS), including increased urinary frequency, nocturia, and a weak urinary stream. He denied systemic symptoms such as weight loss, bone pain, or fatigue, and he has no history of hematuria. Digital rectal examination (DRE) revealed a prostate gland of normal size and consistency without nodules or irregularities. There were no clinical findings to suggest metastatic prostate cancer. Evaluation focuses on addressing the patient's LUTS in the absence of concerning features on examination."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Age-based PSA level is elevated but less than 10 micrograms per liter with normal DRE findings"
+            ]
+        ],
+        "negative_features": [
+            "Man aged 40 years or older with unexplained symptoms suggestive of metastatic prostate cancer"
+        ],
+        "action": "Use appropriate nomograms to determine the risk of high-grade prostate cancer",
+        "text": "**Clinical Note:**  \nA 65-year-old man presented with lower urinary tract symptoms (LUTS), including decreased urine stream and nocturia. He denies weight loss, bone pain, or other systemic symptoms, and there is no clinical suspicion of metastatic prostate cancer. Serum prostate-specific antigen (PSA) was 6.8 \u00b5g/L, which is elevated for his age but below 10 \u00b5g/L. Digital rectal examination (DRE) revealed a prostate of normal size with no nodules or irregularities. No evidence of malignancy was noted on physical examination or history. Further evaluation for benign prostatic hyperplasia (BPH) is warranted."
+    },
+    {
+        "positive_features": [
+            [
+                "Severe bone pain",
+                "Is the prostate hard or irregular on DRE?"
+            ]
+        ],
+        "negative_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness"
+        ],
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nAn 81-year-old male presented with worsening severe pain localized to the pelvis and hips, which has significantly impaired his mobility. He denied experiencing suspicious low back pain, including reproducible tenderness on percussion over the spine. On physical exam, a digital rectal examination revealed a hard, irregular prostate. Pain severity and exam findings raise concern for advanced malignancy with possible bony metastases. No neurological deficits or focal tenderness were identified. Further evaluation is indicated."
+    },
+    {
+        "positive_features": [
+            [
+                "Severe bone pain",
+                "Is the PSA level greater than or equal to 20 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness"
+        ],
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 68-year-old man presented with progressively worsening severe pain in his hips and pelvis over the past month. He denied experiencing low back pain or spinal tenderness, including pain reproducible with percussion. Laboratory results revealed a PSA level of 45.6 \u03bcg/L, significantly elevated above normal limits. On physical examination, there were no neurological deficits or signs of vertebral involvement. Imaging studies are pending, but the concerning symptomatology and markedly elevated PSA raise suspicion for advanced prostate cancer with potential bony metastases."
+    },
+    {
+        "positive_features": [
+            [
+                "Severe bone pain",
+                "Is the PSA level between 10 and 20 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness"
+        ],
+        "action": "Semiurgent referral with consultation expected with a urologist or prostate cancer DAP within 2 weeks",
+        "text": "**Clinical Note:**  \nA 68-year-old man presented with progressively worsening, severe bone pain localized to the left hip and sacroiliac region. He denied experiencing lower back pain associated with spinal percussion tenderness, and no such tenderness was reproducible on exam. Laboratory studies revealed a PSA level of 16 \u00b5g/L, falling within the intermediate risk range. Imaging to investigate the source of bone pain is pending."
+    },
+    {
+        "positive_features": [
+            [
+                "Severe bone pain",
+                "Is the PSA level less than 10 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness"
+        ],
+        "action": "Consider other metastatic cancers. If suspicion of prostate cancer remains, provide a nonurgent referral with consultation expected with a urologist or prostate cancer DAP within 4 weeks.",
+        "text": "**Clinical Note:**  \nA 72-year-old man was evaluated for persistent, severe bone pain localized to the right hip and pelvis, which he described as gradually worsening over the past month. He denied any low back pain or tenderness to percussion over the spine. Serum PSA level was 7.8 micrograms per liter, below the threshold considered concerning for high-grade disease. On examination, there was no spinal tenderness or deformity, but significant discomfort was elicited while assessing the pelvis. Imaging studies were ordered for further evaluation."
+    },
+    {
+        "positive_features": [
+            [
+                "Weight loss, especially in the elderly",
+                "Is the prostate hard or irregular on DRE?"
+            ]
+        ],
+        "negative_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness"
+        ],
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \n*\"An 82-year-old man presented with unintentional weight loss of 12 pounds over three months, accompanied by generalized fatigue. He denied any low back pain and exhibited no spinal tenderness on percussion. Physical examination, including a digital rectal exam (DRE), revealed a hard, irregular prostate. Findings are concerning for potential malignancy, warranting further evaluation.\"*"
+    },
+    {
+        "positive_features": [
+            [
+                "Weight loss, especially in the elderly",
+                "Is the PSA level greater than or equal to 20 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness"
+        ],
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Generated Clinical Note:**  \n*\"An 82-year-old man presented for evaluation due to unintentional weight loss over the past three months. He denied experiencing suspicious low back pain, including any associated with reproducible percussion tenderness. Laboratory findings revealed a PSA level of 24.6 \u00b5g/L. Physical examination was unremarkable for spinal tenderness or focal neurological deficits. The patient\u2019s recent and significant weight loss, in conjunction with elevated PSA, raises concern for underlying prostate pathology.\"*"
+    },
+    {
+        "positive_features": [
+            [
+                "Weight loss, especially in the elderly",
+                "Is the PSA level between 10 and 20 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness"
+        ],
+        "action": "Semiurgent referral with consultation expected with a urologist or prostate cancer DAP within 2 weeks",
+        "text": "**Generated Clinical Note:**  \n*\"An 82-year-old man presented with unintentional weight loss of 15 pounds over the past three months. He denied any low back pain and had no spinal tenderness on percussion. Digital rectal examination revealed a moderately enlarged prostate with no distinct nodules. Laboratory evaluation showed a PSA level of 14.8 \u03bcg/L, which is elevated for his age. Imaging studies were pending at the time of this note to exclude metastatic disease.\"*"
+    },
+    {
+        "positive_features": [
+            [
+                "Weight loss, especially in the elderly",
+                "Is the PSA level less than 10 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness"
+        ],
+        "action": "Consider other metastatic cancers. If suspicion of prostate cancer remains, provide a nonurgent referral with consultation expected with a urologist or prostate cancer DAP within 4 weeks.",
+        "text": "**Clinical Note:**  \nA 72-year-old man presented with complaints of unintended weight loss of 15 pounds over the past two months, noting decreased appetite and fatigue. He denied any low back pain, including symptoms suggestive of spinal tenderness or pain reproducible on percussion. On physical examination, no abnormalities were noted in the lumbar spine, and gait was preserved. Laboratory evaluation revealed a prostate-specific antigen (PSA) level of 7.8 micrograms per liter, within the range concerning for benign pathology or early malignancy. Further evaluation of weight loss is warranted given the patient's advanced age and associated risk factors."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Prostate is hard or irregular on DRE"
+            ]
+        ],
+        "negative_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness"
+        ],
+        "action": "Perform PSA test, provide nonurgent referral, and schedule consultation with a urologist or a prostate cancer DAP within 4 weeks",
+        "text": "**Generated Clinical Note:**  \nA 62-year-old man presented with complaints of daytime urinary frequency, nocturia, weak urine stream, and sensation of incomplete bladder emptying, consistent with lower urinary tract symptoms (LUTS). He denied any low back pain, including pain associated with reproducible percussion tenderness. Physical examination revealed a hard, irregular prostate on digital rectal examination (DRE). No spinal tenderness or other musculoskeletal abnormalities were noted. Urinalysis was unremarkable, and serum PSA testing was ordered to further evaluate prostate pathology."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Prostate is hard or irregular on DRE and the age-based PSA level is elevated but less than 10 micrograms per liter"
+            ]
+        ],
+        "negative_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness"
+        ],
+        "action": "Provide nonurgent referral and schedule consultation with a urologist or a prostate cancer DAP within 4 weeks",
+        "text": "**Clinical Note:**  \nA 64-year-old man presented with complaints of progressive lower urinary tract symptoms (LUTS), including urinary frequency, nocturia, and weak stream over the past six months. He denied any lower back pain or spinal tenderness, and physical examination confirmed no evidence of reproducible percussion tenderness in the lumbar region. Digital rectal examination revealed a hard, irregular prostate. Laboratory evaluation showed an age-based PSA level of 8.7 micrograms per liter, which is elevated but less than 10. The findings raise concern for underlying prostatic pathology and warrant further investigation."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Prostate is hard or irregular on DRE and PSA level is between 10 and 20 micrograms per liter"
+            ]
+        ],
+        "negative_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness"
+        ],
+        "action": "Provide urgent referral, potentially with additional communication (e.g., telephone call, fax), and schedule consultation with a urologist or a prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \n*A 65-year-old man presented with lower urinary tract symptoms, including increased urinary frequency, nocturia, and weak urine stream over the past three months. He denied experiencing low back pain or any spinal tenderness upon percussion. Digital rectal examination revealed a firm, irregular prostate. Laboratory evaluation showed a PSA level of 15.6 \u00b5g/L. There is concern for a possible underlying malignancy given these findings.*"
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "PSA level is greater than or equal to 20 micrograms per liter"
+            ]
+        ],
+        "negative_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness"
+        ],
+        "action": "Provide urgent referral, potentially with additional communication (e.g., telephone call, fax), and schedule consultation with a urologist or a prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 68-year-old man presented with progressive lower urinary tract symptoms (LUTS) over the past six months, including weak urinary stream, increased frequency, and nocturia. He denied any back pain or tenderness, and there was no suspicious low back pain such as that associated with reproducible percussion tenderness. Digital rectal examination revealed an enlarged, firm prostate without nodularity. Laboratory evaluation showed an elevated prostate-specific antigen (PSA) level of 22.3 \u00b5g/L. The findings raise concern for underlying prostate pathology."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "DRE findings are normal"
+            ]
+        ],
+        "negative_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness"
+        ],
+        "action": "Check PSA level. If PSA level is between 10 and 20 micrograms per liter, proceed with semiurgent referral and schedule consultation with a urologist or a prostate cancer DAP within 2 weeks",
+        "text": "**Clinical Note:**  \nA 62-year-old man presented with lower urinary tract symptoms (LUTS), including increased urinary frequency, nocturia, and a weak urinary stream over the past three months. He explicitly denied experiencing any back pain, including suspicious low back pain such as that associated with reproducible percussion tenderness or focal spinal tenderness. Digital rectal examination (DRE) revealed no abnormalities; the prostate was smooth and without nodules or firmness. No palpable masses or indications of malignancy were noted on physical exam. Lab work and imaging studies are pending for further evaluation of his LUTS symptoms."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Age-based PSA level is elevated but less than 10 micrograms per liter with normal DRE findings"
+            ]
+        ],
+        "negative_features": [
+            "Suspicious low back pain such as that associated with reproducible percussion tenderness"
+        ],
+        "action": "Use appropriate nomograms to determine the risk of high-grade prostate cancer",
+        "text": "**Generated Clinical Note:**  \n*A 62-year-old man presented with complaints of increased urinary frequency, nocturia, and a weak urinary stream over the past several months, consistent with lower urinary tract symptoms (LUTS). He denied any lower back pain, including suspicious low back pain such as that associated with reproducible percussion tenderness. Physical examination revealed a normal prostate on digital rectal exam (DRE), with no palpable abnormalities. Laboratory testing showed an age-adjusted PSA level of 7.8 \u00b5g/L, elevated but less than 10 \u00b5g/L. No additional alarming symptoms were noted. Clinical findings are consistent with mild LUTS and elevated PSA requiring further evaluation.*"
+    },
+    {
+        "positive_features": [
+            [
+                "Weight loss, especially in the elderly",
+                "Is the prostate hard or irregular on DRE?"
+            ]
+        ],
+        "negative_features": [
+            "Severe bone pain"
+        ],
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \n*\"An 81-year-old man presented with unintentional weight loss of 10 pounds over the past two months. He denied experiencing severe bone pain or any focal musculoskeletal discomfort. On physical examination, digital rectal examination (DRE) revealed a firm and irregular prostate gland, raising concern for malignancy. No spinal tenderness or other abnormal physical findings were noted. The patient appeared mildly frail but otherwise hemodynamically stable.\"*"
+    },
+    {
+        "positive_features": [
+            [
+                "Weight loss, especially in the elderly",
+                "Is the PSA level greater than or equal to 20 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Severe bone pain"
+        ],
+        "action": "Urgent referral including possible additional communication (e.g., telephone call, fax) with consultation expected with a urologist or prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 73-year-old male presented with progressive weight loss over the past three months, reporting a reduction in appetite but denying severe bone pain or localized musculoskeletal discomfort. He appears mildly cachectic on physical examination. Digital rectal examination revealed an enlarged, irregular prostate. Laboratory evaluation demonstrated a prostate-specific antigen (PSA) level of 42 \u00b5g/L, significantly above the normal range. Imaging studies have been recommended for further evaluation of potential malignancy. The absence of severe bone pain reduces concern for advanced metastatic disease involving the bone, though prostate malignancy remains a likely consideration."
+    },
+    {
+        "positive_features": [
+            [
+                "Weight loss, especially in the elderly",
+                "Is the PSA level between 10 and 20 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Severe bone pain"
+        ],
+        "action": "Semiurgent referral with consultation expected with a urologist or prostate cancer DAP within 2 weeks",
+        "text": "**Generated Clinical Note:**  \nAn 82-year-old man presented with unintentional weight loss of 10 pounds over the past two months, reporting decreased appetite but no other systemic symptoms. He denied any severe bone pain, including back or pelvic discomfort. On examination, he appeared frail but in no acute distress. Digital rectal examination revealed a moderately enlarged prostate with no palpable nodules. Laboratory workup showed a PSA level of 15.6 \u00b5g/L. Further evaluation for potential underlying malignancy, particularly prostate cancer, was discussed given the elevated PSA and reported weight loss."
+    },
+    {
+        "positive_features": [
+            [
+                "Weight loss, especially in the elderly",
+                "Is the PSA level less than 10 micrograms per liter?"
+            ]
+        ],
+        "negative_features": [
+            "Severe bone pain"
+        ],
+        "action": "Consider other metastatic cancers. If suspicion of prostate cancer remains, provide a nonurgent referral with consultation expected with a urologist or prostate cancer DAP within 4 weeks.",
+        "text": "**Clinical Note:**  \nAn 81-year-old man presented with concerns of unintentional weight loss over the past three months, which he described as approximately 10% of his body weight. He denied experiencing severe bone pain or other focal musculoskeletal discomfort. On physical examination, he appeared cachectic but had no tenderness over the spine or pelvis. Routine serum testing revealed a prostate-specific antigen (PSA) level of 7.2 \u00b5g/L. Digital rectal examination showed a mildly enlarged but symmetric prostate without nodularity. The absence of severe bone pain and PSA level below 10 \u00b5g/L suggests the need for further evaluation of weight loss and prostate health."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Prostate is hard or irregular on DRE"
+            ]
+        ],
+        "negative_features": [
+            "Severe bone pain"
+        ],
+        "action": "Perform PSA test, provide nonurgent referral, and schedule consultation with a urologist or a prostate cancer DAP within 4 weeks",
+        "text": "**Clinical Note:**  \nA 68-year-old man presented with a 6-month history of lower urinary tract symptoms (LUTS), including increased urinary frequency, nocturia, and a weak stream. He denied experiencing severe bone pain, weight loss, or systemic symptoms. On physical examination, the abdomen was soft and non-tender. Digital rectal examination (DRE) revealed a firm, irregular prostate gland. No lymphadenopathy or bony tenderness was noted."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Prostate is hard or irregular on DRE and the age-based PSA level is elevated but less than 10 micrograms per liter"
+            ]
+        ],
+        "negative_features": [
+            "Severe bone pain"
+        ],
+        "action": "Provide nonurgent referral and schedule consultation with a urologist or a prostate cancer DAP within 4 weeks",
+        "text": "**Clinical Note:**  \nA 68-year-old male presented with complaints of urinary frequency, nocturia, and a weak urinary stream over the past several months. He explicitly denied severe bone pain or any musculoskeletal discomfort. Digital rectal examination revealed a hard, irregular prostate consistent with concerning findings. Serum prostate-specific antigen (PSA) was measured at 8.7 \u00b5g/L, which is elevated for his age group but remains below 10 \u00b5g/L. No other systemic symptoms were noted, and there was no evidence of metastatic disease on initial assessment. Lower urinary tract symptoms and prostate examination findings warrant further evaluation."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Prostate is hard or irregular on DRE and PSA level is between 10 and 20 micrograms per liter"
+            ]
+        ],
+        "negative_features": [
+            "Severe bone pain"
+        ],
+        "action": "Provide urgent referral, potentially with additional communication (e.g., telephone call, fax), and schedule consultation with a urologist or a prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 68-year-old man presents with lower urinary tract symptoms, including weak urinary stream, nocturia, and a sensation of incomplete bladder emptying for the past six months. He denies experiencing severe bone pain or any other systemic symptoms. On digital rectal examination (DRE), the prostate is hard and irregular. Serum prostate-specific antigen (PSA) level is elevated at 14.2 micrograms per liter. Findings are concerning for potential malignancy and warrant further evaluation."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "PSA level is greater than or equal to 20 micrograms per liter"
+            ]
+        ],
+        "negative_features": [
+            "Severe bone pain"
+        ],
+        "action": "Provide urgent referral, potentially with additional communication (e.g., telephone call, fax), and schedule consultation with a urologist or a prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 68-year-old man presented with a 6-month history of lower urinary tract symptoms (LUTS), including urinary frequency, nocturia, weak stream, and intermittent hesitancy. He explicitly denied severe bone pain or any focal skeletal discomfort. Physical examination was notable for a firm, nodular prostate on digital rectal exam (DRE). Laboratory results demonstrated an elevated prostate-specific antigen (PSA) level of 22.8 \u00b5g/L. No additional systemic symptoms were reported, and no tenderness was observed over the spine or pelvis."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "DRE findings are normal"
+            ]
+        ],
+        "negative_features": [
+            "Severe bone pain"
+        ],
+        "action": "Check PSA level. If PSA level is between 10 and 20 micrograms per liter, proceed with semiurgent referral and schedule consultation with a urologist or a prostate cancer DAP within 2 weeks",
+        "text": "**Clinical Note:**  \nA 68-year-old man presented with progressively worsening lower urinary tract symptoms (LUTS) over the past 6 months, including hesitancy, weak urinary stream, and nocturia 2\u20133 times per night. He reported no weight loss, hematuria, or severe bone pain. On examination, his vital signs were stable, and a digital rectal examination (DRE) revealed a normal-sized prostate with no palpable nodules or abnormalities. There were no other significant clinical findings."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Age-based PSA level is elevated but less than 10 micrograms per liter with normal DRE findings"
+            ]
+        ],
+        "negative_features": [
+            "Severe bone pain"
+        ],
+        "action": "Use appropriate nomograms to determine the risk of high-grade prostate cancer",
+        "text": "**Clinical Note:**  \nA 64-year-old man presented with lower urinary tract symptoms (LUTS), including increased urinary frequency, nocturia, and weak urinary stream over the past 6 months. He explicitly denied experiencing severe bone pain. Physical examination, including digital rectal examination (DRE), revealed a prostate of normal size and consistency without nodules or irregularities. Laboratory evaluation showed an age-adjusted prostate-specific antigen (PSA) level of 8.6 \u00b5g/L, elevated but less than 10 \u00b5g/L. There were no systemic symptoms reported, and no additional concerning findings on history or physical examination."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Prostate is hard or irregular on DRE"
+            ]
+        ],
+        "negative_features": [
+            "Weight loss, especially in the elderly"
+        ],
+        "action": "Perform PSA test, provide nonurgent referral, and schedule consultation with a urologist or a prostate cancer DAP within 4 weeks",
+        "text": "**Clinical Note:**  \nA 68-year-old man presents with lower urinary tract symptoms (LUTS), including urinary frequency, nocturia, and hesitancy over the past three months. He denies systemic symptoms such as fatigue, fever, or unintentional weight loss. Digital rectal examination (DRE) reveals a prostate with irregular contours and increased firmness. No evidence of hematuria or abdominal masses is noted. The patient appears well-nourished, and his vital signs are within normal limits. Further evaluation is warranted to assess the underlying cause of the prostatic irregularities and persistent LUTS."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Prostate is hard or irregular on DRE and the age-based PSA level is elevated but less than 10 micrograms per liter"
+            ]
+        ],
+        "negative_features": [
+            "Weight loss, especially in the elderly"
+        ],
+        "action": "Provide nonurgent referral and schedule consultation with a urologist or a prostate cancer DAP within 4 weeks",
+        "text": "**Clinical Note:**  \nA 68-year-old man presented with a several-month history of lower urinary tract symptoms (LUTS), including urinary frequency, nocturia, and a weak urinary stream. He explicitly denied weight loss or changes in appetite. On digital rectal examination (DRE), the prostate was noted to be hard and irregular. Laboratory evaluation revealed a prostate-specific antigen (PSA) level of 8.6 \u00b5g/L, which is elevated for his age. There was no hematuria, dysuria, or evidence of systemic symptoms such as fatigue or malaise. Further evaluation is warranted to assess the etiology of these findings."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Prostate is hard or irregular on DRE and PSA level is between 10 and 20 micrograms per liter"
+            ]
+        ],
+        "negative_features": [
+            "Weight loss, especially in the elderly"
+        ],
+        "action": "Provide urgent referral, potentially with additional communication (e.g., telephone call, fax), and schedule consultation with a urologist or a prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 68-year-old man presents to the clinic with complaints of increased urinary frequency, hesitancy, and weak urine stream over the past several months. He explicitly denies any unintentional weight loss or other constitutional symptoms. Digital rectal examination reveals a hard, irregular prostate. Laboratory results show an elevated PSA level of 14.6 micrograms per liter. The findings are concerning for possible malignancy, warranting further evaluation."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "PSA level is greater than or equal to 20 micrograms per liter"
+            ]
+        ],
+        "negative_features": [
+            "Weight loss, especially in the elderly"
+        ],
+        "action": "Provide urgent referral, potentially with additional communication (e.g., telephone call, fax), and schedule consultation with a urologist or a prostate cancer DAP within 1 week",
+        "text": "**Clinical Note:**  \nA 68-year-old man presented with complaints of increasing urinary frequency, nocturia, weak urinary stream, and a sensation of incomplete bladder emptying over the past three months. He denied any weight loss or unintentional changes in appetite. On examination, his vital signs were within normal limits. Digital rectal examination revealed an enlarged, firm prostate with no nodularity. Laboratory investigation revealed a prostate-specific antigen (PSA) level of 22.3 \u00b5g/L. There was no history of hematuria, fever, or systemic symptoms. His presentation and elevated PSA are suggestive of underlying pathology requiring further evaluation."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "DRE findings are normal"
+            ]
+        ],
+        "negative_features": [
+            "Weight loss, especially in the elderly"
+        ],
+        "action": "Check PSA level. If PSA level is between 10 and 20 micrograms per liter, proceed with semiurgent referral and schedule consultation with a urologist or a prostate cancer DAP within 2 weeks",
+        "text": "**Clinical Note:**  \nA 68-year-old man presented with complaints of increased urinary frequency, nocturia, intermittent stream, and a sensation of incomplete bladder emptying for the past six months. He denies any unintended weight loss, fatigue, or systemic symptoms. Digital rectal examination (DRE) revealed a prostate of normal size, contour, and consistency, with no nodularity or irregularity appreciated. No suprapubic tenderness was noted on abdominal examination. The patient denies hematuria, dysuria, or pain associated with voiding. Lower urinary tract symptoms (LUTS) are the primary concern for evaluation."
+    },
+    {
+        "positive_features": [
+            [
+                "Man presenting with lower urinary tract symptoms (LUTS)",
+                "Age-based PSA level is elevated but less than 10 micrograms per liter with normal DRE findings"
+            ]
+        ],
+        "negative_features": [
+            "Weight loss, especially in the elderly"
+        ],
+        "action": "Use appropriate nomograms to determine the risk of high-grade prostate cancer",
+        "text": "**Clinical Note:**  \nA 68-year-old man presented with complaints of lower urinary tract symptoms (LUTS), including increased frequency, nocturia, and weak urinary stream over the past several months. He denied experiencing weight loss or other systemic symptoms. On examination, digital rectal examination (DRE) revealed an unremarkable prostate, which was smooth and without palpable abnormalities. Serum prostate-specific antigen (PSA) was measured at 7.8 micrograms per liter, which is elevated for his age but below the threshold of 10 micrograms per liter. There were no signs suggestive of advanced malignancy or metastatic disease."
+    }
+]

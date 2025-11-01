@@ -1,0 +1,164 @@
+[
+    {
+        "positive_features": [
+            "Check for Unusual Aura Symptoms",
+            "Check Cluster Headache or Trigeminal Autonomic Cephalalgia"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "frequent",
+            "severe",
+            "brief (duration of less than 3 hours)",
+            "unilateral",
+            "ipsilateral conjunctival injection and/or tearing and/or restlessness during the attacks"
+        ],
+        "action": "Refer to Neurologist",
+        "text": "**Clinical Note:**\n\nA 36-year-old female presented to the neurology clinic with complaints of severe, recurrent headaches primarily affecting the right side of her head, occurring up to three times a day. Each episode typically lasted between 45 minutes to 2 hours. The patient described these headaches as an excruciating, stabbing pain associated with redness and tearing of the right eye. She also reported feeling restless during these attacks, often pacing the room until the pain subsided. The frequency and intensity of her headaches align with the diagnostic criteria for Cluster Headache or Trigeminal Autonomic Cephalalgia.\n\nAdditionally, the patient mentioned experiencing unusual visual aura symptoms preceding some attacks, including seeing geometric shapes and experiencing transient visual field loss for about 5 to 10 minutes. These atypical aura characteristics do not conform to typical migraine aura symptoms, suggesting a coexisting atypical aura phenomenon.\n\nHer clinical history confirmed the presence of Cluster Headache or Trigeminal Autonomic Cephalalgia, evidenced by the frequent, severe, unilateral attacks associated with ipsilateral conjunctival injection and tearing, alongside her experience of unusual aura symptoms. No other neurological deficits or headache types were reported. The patient denied nausea, phonophobia, or photophobia, reducing the likelihood of other types of headaches, reinforcing the specific diagnosis of Cluster Headache with Unusual Aura Symptoms."
+    },
+    {
+        "positive_features": [
+            "Check for Cervicogenic Headache",
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "bilateral headache",
+            "headache not worsened by activity"
+        ],
+        "action": "Consider Cervicogenic Headache",
+        "text": "**Clinical Note:**\n\n*A 35-year-old female presented to the neurology clinic with a history of recurrent headache episodes occurring 2-3 times per week over the past six months. The patient describes two distinct headache patterns. The first type manifests as a bilateral, pressing or tightening pain in the temple and occipital regions, lasting several hours. This headache does not intensify with her routine physical activities, such as walking or climbing stairs. The patient denies any accompanying nausea, vomiting, or photophobia. Her symptomatology aligns with the diagnostic criteria for Episodic Tension-Type Headache, characterized by bilateral headache not worsened by activity.*\n\n*The second headache pattern involves a unilateral pain originating from the base of her neck, radiating towards the occipital region and sometimes into the forehead. The patient reports associated neck stiffness and tenderness upon palpation of the cervical paraspinal muscles. The headache is typically triggered or exacerbated by neck movements or poor posture, with no associated nausea or visual disturbances. These features are consistent with a Cervicogenic Headache, supported by findings of restricted cervical range of motion on examination.*\n\n*In summary, the clinical presentation and history are indicative of both Episodic Tension-Type Headache and Cervicogenic Headache, with a confirmed diagnosis of Episodic Tension-Type Headache based on the bilateral nature of the pain and its non-aggravation by physical activities.*"
+    },
+    {
+        "positive_features": [
+            "Check for Persistent Headache Attributed to Head Trauma",
+            "Diagnose Migraine Without Aura"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "light sensitivity during the attack",
+            "some attacks interfere with activities"
+        ],
+        "action": "Consider Specialist Referral on Case by Case Basis",
+        "text": "**Clinical Note:**\n\nA 35-year-old female presented to the neurology clinic with persistent headaches following a motor vehicle accident 3 months prior. The patient describes these headaches as a constant, dull ache localized to the right temporal region, intensified by physical exertion. She reports that these headaches began a few days post-trauma and have persisted, occasionally accompanied by mild dizziness.\n\nIn addition to the trauma-related headaches, she reports a long-standing history of migraine headaches without aura, which occur approximately twice a month. These migraines are characterized by unilateral, throbbing pain, predominantly on the left side, lasting between 4 to 72 hours. She experiences pronounced light sensitivity during these episodes and reports that the attacks significantly interfere with her daily activities, often confining her to a dark room until the migraine subsides. The patient's migraine history, characterized by photophobia and activity limitation, fulfills the diagnostic criteria for Migraine Without Aura.\n\nNeurological examination was unremarkable, and no focal neurological deficits were detected. The clinical presentation is consistent with persistent post-traumatic headache in conjunction with pre-existing Migraine Without Aura."
+    },
+    {
+        "positive_features": [
+            "Acute angle-closure glaucoma",
+            "Check Hemicranias Continua"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "strictly unilateral",
+            "always on the same side of the head",
+            "responds dramatically to indomethacin"
+        ],
+        "action": "Send immediately for ophthalmological assessment or emergency department",
+        "text": "**Clinical Note:**\n\n*Patient: 59-year-old female*\n\n*Chief Complaints: Sudden onset headache, eye pain, and chronic headache*\n\n*History of Present Illness: The patient presents with acute, severe right eye pain accompanied by a headache localized over the right side of her head. She reports blurred vision, nausea, and seeing halos around lights. This episode began abruptly last night and has persisted. On further inquiry, the patient notes intermittent episodes of right-sided headache over the past six months, distinctively characterized by a continuous, dull pain that does not shift sides. These headaches are responsive to indomethacin, as noted by previous improvement within hours of administration, indicating the unilateral headache is strongly treated by this NSAID. She denies any similar pain on the opposite side.*\n\n*Clinical Findings: On examination, the right eye is teary and shows conjunctival injection. The pupil is mid-dilated and non-reactive to light. Intraocular pressure is significantly elevated upon tonometry. Furthermore, the chronic headache is confirmed to be strictly unilateral, consistently occurring on the right side without alternation. It fits the profile of Check Hemicranias Continua, given the responsive nature to indomethacin.*\n\n*Assessment: The patient presents with symptoms and clinical findings consistent with Acute angle-closure glaucoma on the right side, coupled with Check Hemicranias Continua, as evidenced by the strictly unilateral headache responsive to indomethacin.*"
+    },
+    {
+        "positive_features": [
+            "Headache with fever and neck stiffness",
+            "Diagnose Migraine Without Aura"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "nausea during the attack",
+            "light sensitivity during the attack",
+            "some attacks interfere with activities"
+        ],
+        "action": "Send immediately to emergency department for CT and lumbar puncture",
+        "text": "**Clinical Note:**\n\n*Patient: 32-year-old female*\n\n*Chief Complaint: Severe headache with fever, neck stiffness, and recurrent episodic headaches.*\n\n**History of Present Illness:**\n\nThe patient presented to the clinic with a sudden onset of a severe headache accompanied by a fever of 101\u00b0F and significant neck stiffness that began 24 hours prior. She describes the headache as a steady, diffuse throbbing pain that makes it difficult for her to focus. She also reports nausea and increased sensitivity to light during this episode. \n\nFurther inquiry reveals a history of recurrent headaches over the past two years, characterized by unilateral pulsating pain. These episodes typically last between 4 to 12 hours and are associated with nausea, photophobia, and occasionally phonophobia. Attacks occur approximately two to three times per month and frequently interfere with her daily activities, necessitating rest in a dark room until symptoms subside. She denies any visual or sensory disturbances preceding these headaches.\n\n**Clinical Examination:**\n\nOn examination, the patient appears uncomfortable but oriented. Neck stiffness is noted on flexion. Neurological examination reveals no focal deficits. There is photophobia on examination of the pupils. \n\n**Assessment:**\n\n- **Acute Headache with Fever and Neck Stiffness:** The current episode raises suspicion for meningismus due to its presentation of headache, fever, and neck stiffness.\n- **Chronic Recurrent Episodic Headaches:** Based on the patient's history and symptomatology, she meets the diagnostic criteria for **Migraine Without Aura**, characterized by recurrent unilateral pulsating headaches, accompanied by nausea, photophobia, and interference with normal activities.\n\nThe clinical findings confirm the coexistence of an acute headache of unclear etiology (likely secondary to meningismus) and a diagnosis of migraine without aura, substantiating the aforementioned diagnostic criteria."
+    },
+    {
+        "positive_features": [
+            "Check for Late Onset Headache",
+            "Diagnose Migraine Without Aura"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "nausea during the attack",
+            "light sensitivity during the attack"
+        ],
+        "action": "Consider Neuroimaging and/or Blood Tests",
+        "text": "**Clinical Note:**\n\nA 55-year-old female presented to the neurology clinic with complaints of severe episodic headaches that began approximately eight months ago, marking her first significant headache experiences in her lifetime. The patient describes these late-onset headaches as throbbing and unilateral, typically lasting between 4 to 72 hours. During these episodes, she experiences pronounced nausea and light sensitivity, compelling her to retreat to a dark, quiet room until the pain subsides.\n\nThe onset of the current headache was noted to be gradual yet progressively worsening over the first several hours, differentiating it from any previous discomfort types she has known. No focal neurological deficits were detected upon examination. The constellation of recurrent, unilateral, pulsating headaches associated with nausea and photophobia confirms the diagnosis of Migraine Without Aura, according to the defined criteria. Given her age, the emergence of such distinct headache patterns was investigated, but no secondary causes were identified. Her comprehensive neurological and vascular assessments were unremarkable, supporting the diagnosis of a primary headache disorder."
+    },
+    {
+        "positive_features": [
+            "Check for Atypical Headaches or Changes in Pattern",
+            "Diagnose Migraine Without Aura"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "light sensitivity during the attack",
+            "some attacks interfere with activities"
+        ],
+        "action": "Consider Specialist Consultation and/or Neuroimaging",
+        "text": "**Clinical Note:**\n\nA 35-year-old female presented to the neurology clinic with complaints of worsening headaches over the past two months. The patient described a significant change in her headache pattern, noting a recent increase in frequency and severity. Historically, her headaches were infrequent, occurring approximately once every two months, characterized by moderate intensity, unilateral throbbing pain, accompanied by nausea and sensitivity to light, often leading to interference with her daily activities. However, her current episodes now occur almost weekly and are more prolonged, prompting concern for an atypical headache pattern.\n\nDuring the attacks, the patient experiences pronounced photophobia, forcing her to seek dark environments. These headaches substantially hinder her ability to function at work and engage in usual activities. She denied any visual disturbances, sensory phenomena, or weakness preceding these episodes. There are no associated aura symptoms, consistent with the diagnosis of Migraine Without Aura.\n\nNeurological examination during the consultation was unremarkable. Considering the new change in headache frequency and severity, and the patient's established history of migraine episodes without aura\u2014characterized by unilateral location, pulsating quality, and photophobia\u2014the presentation aligns with the diagnostic criteria for Migraine Without Aura. Further evaluation is warranted to explore the atypical changes in her headache pattern."
+    },
+    {
+        "positive_features": [
+            "Check for Cervicogenic Headache",
+            "Check Hemicranias Continua"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "strictly unilateral",
+            "always on the same side of the head",
+            "responds dramatically to indomethacin"
+        ],
+        "action": "Consider Cervicogenic Headache",
+        "text": "**Clinical Note:**\n\nA 36-year-old female presented to the neurology clinic with a primary complaint of persistent headaches. She described two distinct headache patterns. The first type of headache occurs daily, with moderate to severe intensity, and is strictly unilateral, consistently affecting the left side of her head. She reported a persistent, dull ache that sometimes escalates to a stabbing sensation. The attending physician noted that this headache dramatically improves with indomethacin administration, fulfilling the criteria for Hemicranias Continua.\n\nThe patient's second headache type is associated with neck pain, stiffness, and limited range of motion. She often experiences this headache following prolonged periods of poor posture at work or after sleeping in uncomfortable positions. It originates at the base of the skull and radiates towards the front, more pronounced on the same side where she experiences her primary headache symptoms. An examination revealed tenderness over the cervical paraspinal muscles and reduced cervical spine mobility. These symptoms are indicative of a Cervicogenic Headache, further corroborated by relief upon physiotherapy and postural adjustments.\n\nIn summary, the patient presents with symptoms consistent with both Cervicogenic Headache and Hemicranias Continua, with the latter's diagnosis confirmed by the strictly unilateral presentation and significant response to indomethacin."
+    },
+    {
+        "positive_features": [
+            "Papilledema with altered consciousness and/or focal signs",
+            "Check Cluster Headache or Trigeminal Autonomic Cephalalgia"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "frequent",
+            "severe",
+            "brief (duration of less than 3 hours)",
+            "unilateral",
+            "ipsilateral conjunctival injection and/or tearing and/or restlessness during the attacks"
+        ],
+        "action": "Send immediately to emergency department with neuroimaging for investigation",
+        "text": "**Clinical Note:**\n\nA 35-year-old female was brought to the emergency department by her spouse due to sudden onset dizziness, confusion, and severe headache. The headache was described as intense, localized to the right side, and had a stabbing quality. The episodes had been occurring repeatedly over the past two weeks, each lasting about 90 minutes. These headaches were characterized by ipsilateral tearing and conjunctival injection. During the attacks, the patient experienced significant restlessness and a compelling need to pace.\n\nOn examination, fundoscopic assessment revealed bilateral papilledema, suggestive of increased intracranial pressure. The patient was notably lethargic and had difficulty with right-sided coordination and motor tasks. No other focal neurological deficits were observed. Her spontaneous altered mental status was concerning, aligning with the findings of papilledema.\n\nHer history and clinical presentation fulfill the diagnostic criteria for Cluster Headache, a subtype of Trigeminal Autonomic Cephalalgia, due to the severe, unilateral, brief headaches accompanied by ipsilateral tearing and restlessness.\n\nOverall, the patient presents with both Papilledema with altered consciousness and meets the diagnostic criteria for Check Cluster Headache, warranting further diagnostic evaluation to explore underlying etiologies contributing to the intracranial hypertension and recurrent headache syndrome."
+    },
+    {
+        "positive_features": [
+            "Check for Unexplained Focal Signs",
+            "Check Cluster Headache or Trigeminal Autonomic Cephalalgia"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "frequent",
+            "severe",
+            "brief (duration of less than 3 hours)",
+            "unilateral",
+            "ipsilateral conjunctival injection and/or tearing and/or restlessness during the attacks"
+        ],
+        "action": "Require Specialist Referral and/or Neuroimaging",
+        "text": "**Clinical Note:**\n\nA 35-year-old female presented to the neurology clinic with a 6-month history of recurrent, severe unilateral headaches. She described the pain as a stabbing sensation centered around her right eye, occurring several times a day with each episode lasting approximately 90 minutes. The headaches were accompanied by ipsilateral conjunctival injection and tearing. During these episodes, the patient reported restlessness, feeling compelled to pace back and forth. \n\nIn addition to the headaches, the patient reported recent episodes of numbness and weakness in her left arm lasting several minutes at a time, raising concern for unexplained focal neurological signs. A detailed neurological examination revealed subtle left-sided facial droop and diminished strength in the left upper extremity. \n\nBased on the clinical presentation, including the frequency, duration, and characteristic autonomic symptoms of the headaches, the patient meets the diagnostic criteria for Cluster Headache, a form of Trigeminal Autonomic Cephalalgia. The presence of unexplained focal neurological signs warrants further investigation to rule out secondary causes."
+    }
+]

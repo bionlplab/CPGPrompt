@@ -1,0 +1,128 @@
+{
+  "nodes": [
+    {
+      "name": "Conduct a full assessment",
+      "yes_action": null,
+      "no_node": "Any Red Flags?",
+      "criteria": [
+        "history taking",
+        "physical and neurological exam",
+        "evaluation of Red Flags",
+        "psychosocial risk factors/Yellow Flags"
+      ],
+      "min_criteria": 4
+    },
+    {
+      "name": "Any Red Flags?",
+      "yes_action": "Refer for immediate evaluation and treatment (e.g., emergency room, relevant specialist)",
+      "no_node": "Acute and Subacute (within 12 weeks of pain onset)",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Acute and Subacute (within 12 weeks of pain onset)",
+      "yes_action": null,
+      "no_node": "Chronic (more than 12 weeks since pain onset)",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Educate patient",
+      "yes_action": "Educate patient that low back pain typically resolves within a few weeks (refer to Patient Information Sheet)",
+      "no_node": "Prescribe self-care strategies",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Prescribe self-care strategies",
+      "yes_action": "Prescribe self-care strategies including alternating cold and heat, continuation of usual activities as tolerated",
+      "no_node": "Encourage early return to work",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Encourage early return to work",
+      "yes_action": "Encourage early return to work",
+      "no_node": "Recommend physical activity and/or exercise",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Recommend physical activity and/or exercise",
+      "yes_action": "Recommend physical activity and/or exercise",
+      "no_node": "Consider analgesics in this order",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Consider analgesics in this order",
+      "yes_action": "Acetaminophen, NSAIDs, short course muscle relaxants, short-acting opioids (rarely, for severe pain)",
+      "no_node": "Reassess (including Red Flags) if patient is not returning to normal function or symptoms are worsening",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Reassess (including Red Flags)",
+      "yes_action": "Reassess if patient is not returning to normal function or symptoms are worsening",
+      "no_node": "Consider Referral",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Consider Referral",
+      "yes_action": "Refer to physical therapist, chiropractor, osteopathic physician, physician specializing in musculoskeletal medicine, spinal surgeon (for unresolved radicular symptoms), multidisciplinary pain program (if not returning to work)",
+      "no_node": "End of Acute and Subacute Pathway",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Chronic (more than 12 weeks since pain onset)",
+      "yes_action": null,
+      "no_node": "Prescribe physical or therapeutic exercise",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Prescribe physical or therapeutic exercise",
+      "yes_action": "Prescribe physical or therapeutic exercise",
+      "no_node": "Consider Analgesics Options",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Consider Analgesics Options",
+      "yes_action": "Acetaminophen, NSAIDs, low dose tricyclic antidepressants, short term cyclobenzaprine for flare-ups",
+      "no_node": "Referral Options",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Referral Options",
+      "yes_action": "Community-based active rehabilitation program, community-based self-management/cognitive behavioural therapy program",
+      "no_node": "Additional Options",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Additional Options",
+      "yes_action": "Progressive muscle relaxation, acupuncture, massage therapy, TENS as adjunct to active therapy",
+      "no_node": "Moderate to Severe Pain",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Moderate to Severe Pain",
+      "yes_action": "Opioids (for appropriate patients: refer to the Canadian National Opioid Guideline endorsed by the College of Physicians and Surgeons of Alberta)",
+      "no_node": "Referral Options for Moderate to Severe Pain",
+      "criteria": null,
+      "min_criteria": null
+    },
+    {
+      "name": "Referral Options for Moderate to Severe Pain",
+      "yes_action": "Multidisciplinary chronic pain program, epidural steroids (for short-term relief of radicular pain), prolotherapy in conjunction with exercise",
+      "no_node": "End of Chronic Pathway",
+      "criteria": null,
+      "min_criteria": null
+    }
+  ]
+}

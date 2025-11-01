@@ -1,0 +1,177 @@
+[
+    {
+        "positive_features": [
+            "Diagnose Migraine Without Aura"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Papilledema with altered consciousness and/or focal signs"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "light sensitivity during the attack",
+            "some attacks interfere with activities"
+        ],
+        "action": "Refer to Section 2: Management of Migraine Headache",
+        "text": "**Clinical Note:**\n\nA 29-year-old male presented to the clinic with a history of recurrent headaches over the past six months. He described the episodes as moderate to severe headaches occurring approximately three to four times a month. The headache pain typically lasted between 4 to 48 hours, characterized by a throbbing sensation, predominantly on the right side of his head. Associated symptoms included significant sensitivity to light, compelling him to seek dark environments during attacks, which often interfered with both professional and social activities.\n\nThe patient explicitly denied any preceding visual disturbances, such as scintillating scotomas or flashing lights. Importantly, he also denied any symptoms consistent with Papilledema, such as altered consciousness or focal neurologic signs. Comprehensive neurological examination revealed no abnormalities, and fundoscopy demonstrated no signs of Papilledema.\n\nGiven the nature of the headaches, associated photophobia, absence of aura, and functional disability during attacks, the clinical findings satisfy the diagnostic criteria for Migraine Without Aura."
+    },
+    {
+        "positive_features": [
+            "Check Hemicranias Continua"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Check for Unusual Headache Precipitants"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "strictly unilateral",
+            "always on the same side of the head",
+            "responds dramatically to indomethacin"
+        ],
+        "action": "Refer to Section 6: Other Headache Disorders: Neurologist referral recommended",
+        "text": "**Generated Clinical Note:**\n\nA 45-year-old male presented with a persistent and strictly unilateral headache that has been consistently localized to the right side of his head for the past six months. The patient reports that the headache is continuous, without periods of remission, and is not associated with any unusual precipitants or triggers. He denies symptoms or experiences consistent with Check for Unusual Headache Precipitants, such as exposure to rare environmental factors or atypical headache-inducing activities. Upon evaluation, it was noted that administration of indomethacin resulted in a dramatic and complete alleviation of his symptoms within 48 hours. The continuous unilateral nature of the headache, its consistent lateralization, and the exceptional response to indomethacin confirm the diagnosis of Hemicrania Continua."
+    },
+    {
+        "positive_features": [
+            "Check Cluster Headache or Trigeminal Autonomic Cephalalgia"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Papilledema with altered consciousness and/or focal signs"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "frequent",
+            "severe",
+            "brief (duration of less than 3 hours)",
+            "unilateral",
+            "ipsilateral conjunctival injection and/or tearing and/or restlessness during the attacks"
+        ],
+        "action": "Refer to Section 5: Management of Cluster Headache; Neurologist referral recommended",
+        "text": "**Clinical Note:**\n\nA 42-year-old male presents with severe, unilateral headaches occurring multiple times daily, primarily focused around the left eye. The episodes are characterized by intense, excruciating pain lasting approximately 45 to 90 minutes each and are associated with ipsilateral conjunctival injection and lacrimation. During the attacks, the patient exhibits marked restlessness. He denies any accompanying symptoms indicative of Papilledema, such as changes in consciousness or focal neurological deficits. Upon evaluation and based on the described symptomatology, including the frequency, severity, and accompanying autonomic signs, the patient meets the criteria for a diagnosis of Cluster Headache, a subtype of Trigeminal Autonomic Cephalalgia. The patient does not report features suggestive of other headache disorders outside of this diagnosis."
+    },
+    {
+        "positive_features": [
+            "Check Cluster Headache or Trigeminal Autonomic Cephalalgia"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Papilledema in alert patient without focal neurological signs"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "frequent",
+            "severe",
+            "brief (duration of less than 3 hours)",
+            "unilateral",
+            "ipsilateral conjunctival injection and/or tearing and/or restlessness during the attacks"
+        ],
+        "action": "Refer to Section 5: Management of Cluster Headache; Neurologist referral recommended",
+        "text": "**Clinical Note:**\n\nA 45-year-old male presented with complaints of recurrent, severe headaches. Each episode typically lasts for approximately 2 hours and occurs daily over a span of several weeks, followed by periods of remission. The headaches are characterized by unilateral, excruciating pain localized primarily around the left orbital region. During each attack, the patient experiences ipsilateral conjunctival injection and tearing. He also reports restlessness, often finding himself unable to stay still due to the intensity of the pain. The patient explicitly denies any changes in vision or symptoms suggestive of Papilledema, and no focal neurological deficits are observed. Based on the pattern and symptoms described, a diagnosis of Check Cluster Headache, consistent with Trigeminal Autonomic Cephalalgia, is confirmed."
+    },
+    {
+        "positive_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Check for Atypical Headaches or Changes in Pattern"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "bilateral headache",
+            "mild to moderate intensity",
+            "headache not worsened by activity"
+        ],
+        "action": "Refer to Section 3: Management of Tension-Type Headache",
+        "text": "**Clinical Note:**\n\nA 29-year-old male presented with a recurrent headache characterized by bilateral location and described the pain as a pressing or tightening sensation. The intensity of the headache is mild to moderate, and notably, the patient reports that the headache does not intensify with routine physical activities like walking or climbing stairs. He denies associated symptoms such as nausea, photophobia, or phonophobia, and there are no aggravating factors linked to movements. Importantly, the patient denies experiencing any atypical headaches or changes in headache patterns that might suggest a different or evolving headache type. Based on the fulfillment of the specified criteria, the patient is diagnosed with Episodic Tension-Type Headache."
+    },
+    {
+        "positive_features": [
+            "Check Hemicranias Continua"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Papilledema with altered consciousness and/or focal signs"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "strictly unilateral",
+            "always on the same side of the head",
+            "responds dramatically to indomethacin"
+        ],
+        "action": "Refer to Section 6: Other Headache Disorders: Neurologist referral recommended",
+        "text": "**Generated Clinical Note:**\n\nA 46-year-old male presented with a chronic and strictly unilateral headache, consistently occurring on the right side. The patient described the headache as continuous and daily, with occasional exacerbations of moderate to severe intensity. He noted that the headache did not switch sides but remained fixed on the right. Upon querying about associated symptoms, the patient denied experiencing any visual changes, nausea, vomiting, or any focal neurological deficits consistent with Papilledema with altered consciousness and/or focal signs. \n\nImportantly, the patient reported a dramatic reduction in headache severity following the administration of indomethacin, fitting the hallmark response expected in cases of Hemicranias Continua. Based on the unilateral nature, persistent side consistency, and positive indomethacin response, the findings confirm a clinical diagnosis of Hemicranias Continua."
+    },
+    {
+        "positive_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Headache with fever and neck stiffness"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "bilateral headache",
+            "non-pulsating pain",
+            "mild to moderate intensity"
+        ],
+        "action": "Refer to Section 3: Management of Tension-Type Headache",
+        "text": "**Clinical Note:**\n\nA 45-year-old male presented to the clinic with complaints of recurrent headaches occurring several times per week over the past few months. The patient describes the headaches as bilateral and non-pulsating, with a mild to moderate intensity, not significantly impacting his daily activities. He denies any associated photophobia, phonophobia, nausea, or vomiting. Additionally, the patient explicitly denies experiencing fever, neck stiffness, or any symptoms that would be consistent with a Headache with fever and neck stiffness. Based on the clinical evaluation and satisfaction of the diagnostic criteria, the patient is diagnosed with Check Episodic Tension-Type Headache."
+    },
+    {
+        "positive_features": [
+            "Diagnose Migraine Without Aura"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Check for Unusual Aura Symptoms"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "nausea during the attack",
+            "light sensitivity during the attack",
+            "some attacks interfere with activities"
+        ],
+        "action": "Refer to Section 2: Management of Migraine Headache",
+        "text": "**Clinical Note:**\n\nA 27-year-old male presented to the clinic with a history of recurrent headaches, occurring approximately twice per week over the past six months. The patient describes the headaches as unilateral, pulsating in nature, and of moderate to severe intensity. During the headaches, the patient experiences significant nausea and photophobia, finding relief only in dark, quiet environments. The patient reports that these attacks occasionally disrupt his daily activities, including his ability to work and engage in social interactions.\n\nThe patient explicitly denies experiencing any symptoms suggestive of Check for Unusual Aura Symptoms, such as visual disturbances or sensory changes preceding the headache. His neurological examination is unremarkable, and he reports no history of seizure or numbness that might suggest atypical aura phenomena.\n\nGiven the frequency and characteristics of the headaches, along with the associated nausea and light sensitivity, and their impact on daily activities, the diagnostic criteria for Migraine Without Aura are met. The patient is therefore diagnosed with Migraine Without Aura, consistent with the described criteria."
+    },
+    {
+        "positive_features": [
+            "Check Hemicranias Continua"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Check for Post Traumatic Headache"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "strictly unilateral",
+            "always on the same side of the head",
+            "responds dramatically to indomethacin"
+        ],
+        "action": "Refer to Section 6: Other Headache Disorders: Neurologist referral recommended",
+        "text": "**Clinical Note:**\n\nA 45-year-old male presented with a persistent, strictly unilateral headache localized to the right side of the head. The patient reported that the headache is consistently on the same side and does not switch sides. He described the headache as continuous but with fluctuating intensity throughout the day. Importantly, the patient noted that the headache dramatically responded to indomethacin, providing significant relief shortly after administration.\n\nHe explicitly denies any history of head trauma or symptoms consistent with Post Traumatic Headache, such as headaches initiated or aggravated by previous injuries. There is also no reported exacerbation with exertion, nor are there accompanying nausea, vomiting, or visual disturbances. Based on the clinical presentation and the observed response to indomethacin, the necessary diagnostic criteria for Hemicrania Continua are met, and the diagnosis is confirmed."
+    },
+    {
+        "positive_features": [
+            "Check Cluster Headache or Trigeminal Autonomic Cephalalgia"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Check New Daily Persistent Headache"
+        ],
+        "n_negative_features": 1,
+        "criteria": [
+            "frequent",
+            "severe",
+            "brief (duration of less than 3 hours)",
+            "unilateral",
+            "ipsilateral conjunctival injection and/or tearing and/or restlessness during the attacks"
+        ],
+        "action": "Refer to Section 5: Management of Cluster Headache; Neurologist referral recommended",
+        "text": "**Generated Clinical Note:**  \n\"A 45-year-old male presented with complaints of recurrent episodes of severe headaches localized to the right side of the head, occurring multiple times daily over the past few weeks. Each headache lasts about 90 minutes and is accompanied by ipsilateral conjunctival injection and tearing. He describes intense restlessness and an urgent need to pace during these attacks. The patient explicitly denies experiencing any persistent daily headache that started suddenly, ruling out symptoms consistent with Check New Daily Persistent Headache. Based on the symptomatology of frequent, severe, unilateral headaches with associated autonomic features and restlessness, the patient meets the diagnostic criteria for Check Cluster Headache or Trigeminal Autonomic Cephalalgia.\""
+    }
+]

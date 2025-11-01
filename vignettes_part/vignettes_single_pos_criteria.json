@@ -1,0 +1,251 @@
+[
+    {
+        "positive_features": [
+            "Diagnose Migraine Without Aura"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "nausea during the attack",
+            "light sensitivity during the attack"
+        ],
+        "action": "Refer to Section 2: Management of Migraine Headache",
+        "text": "**Patient Case Note:**\n\nA 29-year-old male presented to the clinic with a history of episodic headaches over the past year. The headaches occur approximately three times per month, lasting between 4 to 72 hours if untreated. He described the pain as unilateral and throbbing, with moderate to severe intensity, often hindering his ability to perform daily tasks. Notably, during these headache episodes, he experiences significant nausea and sensitivity to light, preferring to remain in a dark, quiet room. The patient denied any visual disturbances or aura preceding his headaches. Based on the patient's symptomatology and adherence to the diagnostic criteria, he was clinically diagnosed with Migraine Without Aura."
+    },
+    {
+        "positive_features": [
+            "Diagnose Migraine Without Aura"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "nausea during the attack",
+            "some attacks interfere with activities"
+        ],
+        "action": "Refer to Section 2: Management of Migraine Headache",
+        "text": "**Clinical Note:**\n\nA 29-year-old male presented to the clinic with a history of recurrent headaches that have persisted for the past two years. The patient described the headaches as unilateral and throbbing in nature, typically lasting between 4 to 72 hours. During these attacks, he experiences significant nausea, often resulting in the need to lie down in a quiet, dark room. He reported that some of these migraine attacks are severe enough to interfere with his daily activities, including his ability to concentrate at work and engage in regular social interactions. The patient explicitly denied any visual disturbances or aura preceding these headaches. Based on his clinical symptoms and the evaluation of his headache pattern, he meets the criteria for a diagnosis of Migraine Without Aura."
+    },
+    {
+        "positive_features": [
+            "Diagnose Migraine Without Aura"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "light sensitivity during the attack",
+            "some attacks interfere with activities"
+        ],
+        "action": "Refer to Section 2: Management of Migraine Headache",
+        "text": "**Clinical Note:**\n\nA 29-year-old male presented to the clinic with a history of recurrent headaches occurring two to three times monthly over the past year. He described the headaches as unilateral, pulsating in nature, and of moderate to severe intensity, lasting between 4 to 72 hours. During the attacks, he experienced significant photophobia, which led him to seek darkened environments until resolution. He reported that these headaches frequently interfered with his ability to work and perform daily activities, requiring him to take periods of rest. Importantly, he denied experiencing any visual aura or neurological symptoms prior to the headache onset. Based on these clinical findings and the exclusion of other headache disorders, he was diagnosed with Migraine Without Aura."
+    },
+    {
+        "positive_features": [
+            "Diagnose Migraine Without Aura"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "nausea during the attack",
+            "light sensitivity during the attack",
+            "some attacks interfere with activities"
+        ],
+        "action": "Refer to Section 2: Management of Migraine Headache",
+        "text": "**Clinical Note:**\n\nA 29-year-old male presented with a history of episodic, unilateral, throbbing headaches lasting 4 to 72 hours. The patient experiences these headaches approximately twice monthly. During the attacks, he reports significant nausea and photophobia, noting that light exposure intensifies his discomfort. He mentions that these episodes substantially disrupt his daily activities, particularly his work performance and leisure activities. Importantly, the patient denies experiencing any visual disturbances or aura preceding the headache episodes. Based on the symptomatology and the absence of an aura, he meets the criteria for a diagnosis of Migraine Without Aura."
+    },
+    {
+        "positive_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "bilateral headache",
+            "non-pulsating pain"
+        ],
+        "action": "Refer to Section 3: Management of Tension-Type Headache",
+        "text": "**Clinical Note:**\n\nA 45-year-old male presented with a history of recurrent headaches occurring approximately twice a month for the past year. The pain was described as bilateral and characterized by a pressing, non-pulsating quality. He reported that the headaches typically last several hours and are not exacerbated by physical activity. The patient denied any associated nausea, photophobia, or phonophobia. Neurological examination was unremarkable. Based on the clinical presentation and fulfillment of diagnostic criteria, the patient was diagnosed with Check Episodic Tension-Type Headache."
+    },
+    {
+        "positive_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "bilateral headache",
+            "mild to moderate intensity"
+        ],
+        "action": "Refer to Section 3: Management of Tension-Type Headache",
+        "text": "**Clinical Note:**\n\nA 29-year-old male presented to the clinic with a report of recurrent headaches occurring approximately twice per month for the past six months. He described the pain as bilateral, pressing, and of mild to moderate intensity, typically starting in the late afternoon and lasting several hours. The patient denied any symptoms of nausea, vomiting, photophobia, or phonophobia. There was no history of previous significant head trauma or migraine. Upon evaluation, his neurological examination was unremarkable. Based on the clinical presentation and satisfaction of the diagnostic criteria, he was diagnosed with Check Episodic Tension-Type Headache."
+    },
+    {
+        "positive_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "bilateral headache",
+            "headache not worsened by activity"
+        ],
+        "action": "Refer to Section 3: Management of Tension-Type Headache",
+        "text": "**Generated Clinical Note:**\n\nA 29-year-old male presented with complaints of recurrent headaches occurring approximately twice weekly. He described the headaches as a bilateral, pressing sensation located across his forehead and temples. Importantly, he noted that the intensity of the headaches did not increase with physical activities such as walking or climbing stairs. He reported no accompanying nausea, vomiting, or visual disturbances, and did not experience photophobia or phonophobia. Based on these characteristics and absence of other concerning symptoms, he was diagnosed with Check Episodic Tension-Type Headache after meeting the necessary criteria."
+    },
+    {
+        "positive_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "non-pulsating pain",
+            "mild to moderate intensity"
+        ],
+        "action": "Refer to Section 3: Management of Tension-Type Headache",
+        "text": "**Clinical Note:**\n\nA 29-year-old male arrived at the clinic with complaints of recurrent headaches over the past three months. He described the headaches as a non-pulsating ache, typically bilateral, that occur about once or twice a week. The intensity of the pain is mild to moderate and does not interfere significantly with his daily activities. He denied any nausea, vomiting, or sensitivity to light and sound associated with these episodes. There was no history of aura or unilateral throbbing pain. Based on the characteristic clinical presentation and symptoms, the patient was diagnosed with Check Episodic Tension-Type Headache."
+    },
+    {
+        "positive_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "non-pulsating pain",
+            "headache not worsened by activity"
+        ],
+        "action": "Refer to Section 3: Management of Tension-Type Headache",
+        "text": "**Clinical Note:**\n\nA 29-year-old male presented with recurrent headaches over the past six months, occurring approximately once a week. The patient described the headaches as bilateral, with a non-pulsating pain quality. He reported the pain as a sensation of tightness or pressure, akin to wearing a headband. Importantly, he noted that the headache episodes did not worsen with routine physical activities such as walking or climbing stairs. There was an absence of associated symptoms such as nausea, vomiting, or sensitivity to light and sound. Neurological examination was unremarkable. Based on the clinical presentation and lack of exacerbation with physical activity, the patient was diagnosed with Episodic Tension-Type Headache."
+    },
+    {
+        "positive_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "mild to moderate intensity",
+            "headache not worsened by activity"
+        ],
+        "action": "Refer to Section 3: Management of Tension-Type Headache",
+        "text": "**Clinical Note:**\n\nA 28-year-old male presented with recurrent headaches occurring two to three times per week over the past three months. He described the headaches as mild to moderate in intensity, with a bilateral pressure-like sensation, primarily in the occipital and temporal regions. He noted that the headaches did not worsen with routine physical activities, such as walking or climbing stairs, and were not associated with nausea, vomiting, or photophobia. The patient denied experiencing any visual disturbances or pronounced auditory sensitivity. Examination and history were consistent with the diagnostic criteria for Check Episodic Tension-Type Headache. After evaluation, he was diagnosed with this condition, given the characteristic symptoms and absence of exacerbating features typically associated with other headache types."
+    },
+    {
+        "positive_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "bilateral headache",
+            "non-pulsating pain",
+            "mild to moderate intensity"
+        ],
+        "action": "Refer to Section 3: Management of Tension-Type Headache",
+        "text": "**Clinical Note:**\n\nA 28-year-old male presented with complaints of recurrent headaches over the past several months. The patient described the headaches as causing non-pulsating pain with bilateral distribution across the forehead and temples. He noted that the intensity of the pain varied, ranging from mild to moderate, and typically did not inhibit his ability to perform daily activities. The episodes occurred intermittently, often at the end of a stressful workday, and lasted for a few hours. He denied any associated nausea, vomiting, or photophobia. Based on the clinical presentation and fulfillment of diagnostic criteria, the patient was diagnosed with Episodic Tension-Type Headache."
+    },
+    {
+        "positive_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "bilateral headache",
+            "non-pulsating pain",
+            "headache not worsened by activity"
+        ],
+        "action": "Refer to Section 3: Management of Tension-Type Headache",
+        "text": "**Clinical Note:**  \nA 45-year-old male patient presented with complaints of recurrent bilateral headaches that have occurred intermittently over the past six months. He characterized the pain as a non-pulsating, dull ache, primarily located in the frontal and occipital regions of the head. The patient expressly noted that the intensity of the headache did not increase with physical activity such as walking or climbing stairs. There were no associated symptoms such as photophobia, phonophobia, or nausea. Based on the clinical evaluation and the patient's history, he was diagnosed with Check Episodic Tension-Type Headache, as he met the specific diagnostic criteria for this condition."
+    },
+    {
+        "positive_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "bilateral headache",
+            "mild to moderate intensity",
+            "headache not worsened by activity"
+        ],
+        "action": "Refer to Section 3: Management of Tension-Type Headache",
+        "text": "**Clinical Note:**\n\nA 29-year-old male presented with complaints of recurrent bilateral headaches occurring approximately twice per month over the past six months. He described the headache intensity as mild to moderate, likening it to a pressing sensation around the head. The patient reported that the headaches were not exacerbated by routine physical activities, such as walking or climbing stairs. There was an absence of nausea, vomiting, or photophobia, and the headaches did not present with auras. Based on the clinical presentation and fulfillment of diagnostic criteria, the patient was diagnosed with Check Episodic Tension-Type Headache."
+    },
+    {
+        "positive_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "non-pulsating pain",
+            "mild to moderate intensity",
+            "headache not worsened by activity"
+        ],
+        "action": "Refer to Section 3: Management of Tension-Type Headache",
+        "text": "**Clinical Note:**\n\nA 28-year-old male presents to the clinic reporting recurrent episodes of headache over the past six months. The headaches occur approximately twice per week and are characterized by a non-pulsating, band-like sensation around the head. The patient describes the pain intensity as mild to moderate and notes that it does not worsen with physical activity, such as walking or jogging. He denies any associated nausea, photophobia, or phonophobia. Neurological examination is unremarkable. Based on the clinical presentation fulfilling the diagnostic criteria, the patient was diagnosed with Check Episodic Tension-Type Headache."
+    },
+    {
+        "positive_features": [
+            "Check Episodic Tension-Type Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "bilateral headache",
+            "non-pulsating pain",
+            "mild to moderate intensity",
+            "headache not worsened by activity"
+        ],
+        "action": "Refer to Section 3: Management of Tension-Type Headache",
+        "text": "**Generated Clinical Note:**  \n\"A 42-year-old male presented with complaints of recurrent headaches experienced over the past several months. The headaches were described as a bilateral, band-like pressure with a non-pulsating quality and were of mild to moderate intensity. He reported that these headaches did not worsen with physical activity and denied any nausea, vomiting, or sensitivity to light and sound. The patient stated that the headaches typically lasted for several hours and occasionally extended into the following day. Based on the clinical evaluation and fulfillment of the diagnostic criteria, he was diagnosed with Check Episodic Tension-Type Headache.\""
+    },
+    {
+        "positive_features": [
+            "Check Cluster Headache or Trigeminal Autonomic Cephalalgia"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "frequent",
+            "severe",
+            "brief (duration of less than 3 hours)",
+            "unilateral",
+            "ipsilateral conjunctival injection and/or tearing and/or restlessness during the attacks"
+        ],
+        "action": "Refer to Section 5: Management of Cluster Headache; Neurologist referral recommended",
+        "text": "**Clinical Note:**\n\nA 42-year-old male presents with recurrent episodes of severe unilateral headaches localized to the right periorbital region. These headaches occur with high frequency, appearing up to multiple times daily and lasting between 30 minutes to 2 hours. Each episode is accompanied by ipsilateral conjunctival injection and tearing, along with pronounced restlessness. The patient reports a consistent pattern of symptoms with no alternation in the side of the headache and denies nausea, visual disturbances, or any aura preceding the episodes. Based on the clinical findings and diagnostic criteria, the patient was diagnosed with Cluster Headache, a subtype of Trigeminal Autonomic Cephalalgia."
+    },
+    {
+        "positive_features": [
+            "Check Hemicranias Continua"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": [
+            "strictly unilateral",
+            "always on the same side of the head",
+            "responds dramatically to indomethacin"
+        ],
+        "action": "Refer to Section 6: Other Headache Disorders: Neurologist referral recommended",
+        "text": "**Clinical Note:**  \nA 45-year-old male presented with a persistent, strictly unilateral headache that had been occurring for over six months. The patient reported that the pain was always located on the right side of his head and did not shift sides. The headache was described as continuous with fluctuations in intensity but never remitted completely. A diagnostic trial of indomethacin was conducted, to which the patient responded dramatically, experiencing complete relief from symptoms. Based on the presentation and the therapeutic response, he was diagnosed with Hemicrania Continua."
+    }
+]

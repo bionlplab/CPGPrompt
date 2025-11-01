@@ -1,0 +1,3 @@
+**Feature:** Acute angle-closure glaucoma  
+**Generated Clinical Note:**  
+*A 62-year-old female presented to the ophthalmology clinic with a sudden onset of severe right eye pain accompanied by headache. She reported blurred vision and seeing halos around lights. On questioning, she noted associated nausea and vomiting. The patient mentioned prior episodes of mild ocular discomfort but never as intense as this occurrence. On examination, the right eye was notably reddened with a mid-dilated, non-reactive pupil. Intraocular pressure was significantly elevated at 50 mmHg in the affected eye, compared to 18 mmHg in the left eye. The cornea appeared hazy. Based on the acute presentation and clinical findings, the patient was diagnosed with Acute angle-closure glaucoma.*

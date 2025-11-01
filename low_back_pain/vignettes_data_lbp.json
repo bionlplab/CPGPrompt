@@ -1,0 +1,1289 @@
+[
+    {
+        "positive_features": [
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Refer for immediate evaluation and treatment - emergency room, relevant specialist",
+        "text": "A 52-year-old female presented with acute lower back pain and sudden onset of urinary incontinence over the past 24 hours. She reports numbness in the perineal region and difficulty sensing the need for bowel evacuation. On physical examination, saddle anaesthesia is noted with reduced sensation to light touch in the perianal area. Bilateral lower extremity reflexes are diminished but strength is preserved. The presentation is consistent with features of Cauda Equina Syndrome, including bladder dysfunction and saddle anaesthesia.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Severe worsening pain, especially at night or when lying down"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "A 52-year-old female presents with a 3-month history of progressive lower back pain, described as severe and deep, with significant worsening at night and when lying down. She denies any history of trauma or positional relief. Pain is unresponsive to over-the-counter analgesics and disrupts sleep nightly. No associated radiation, numbness, weakness, or systemic symptoms reported. The severe nocturnal exacerbation raises concern for possible underlying structural or neoplastic etiology requiring further evaluation.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Significant trauma"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "A 32-year-old male presented with acute lower back pain following a fall from a height of approximately 12 feet while working on a construction site. He reports immediate onset of pain localized to the lumbar region, which worsens with movement. No radiation of pain or numbness noted. On examination, there is localized tenderness over the L3-L5 vertebrae without obvious deformity. Significant trauma due to the fall is the primary contributing factor for the presentation.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Weight loss, history of cancer, fever"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "A 62-year-old female with a history of breast cancer in remission presented with insidious onset lower back pain over the past month. She reports unintentional weight loss of 8 kg in 6 weeks and intermittent low-grade fevers. No history of recent trauma. Physical exam reveals tenderness in the lumbar region without neurological deficits. Her unexplained weight loss, recurrent fevers, and prior history of malignancy raise concern for possible metastatic disease or other systemic pathology affecting the spine.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Use of steroids or intravenous drugs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "A 38-year-old female with a history of intravenous drug use presented with acute lower back pain that began 3 days ago. She denies recent trauma but reports fever and chills. On examination, she has localized tenderness over the lumbar spine without neurological deficits. Her history is significant for recent intravenous drug use. The presentation raises concern for a spinal infectious process, considering the high risk associated with intravenous drug use.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Patient with first episode over 50 years old"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "A 52-year-old female presented with the first episode of lower back pain, which began insidiously three weeks ago without any precipitating trauma. She describes the pain as dull and localized to the lumbar region, without radiation to the legs or associated neurological symptoms. There is no prior history of similar symptoms or chronic back issues. The patient denies constitutional symptoms, and physical examination reveals mild paraspinal tenderness without abnormalities in strength, reflexes, or sensation.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Widespread neurological signs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "A 52-year-old female presents with insidious onset lower back pain accompanied by numbness and tingling affecting both arms and legs. She reports intermittent muscle weakness in all four extremities, with symptoms progressively worsening over several weeks. On examination, there is diminished sensation to light touch and pinprick in a glove-and-stocking distribution, generalized hyperreflexia, and a positive Babinski sign bilaterally. Gait is unsteady, with evidence of spasticity in the lower limbs. Findings are consistent with widespread neurological signs.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - first episode"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Standard acute care management",
+        "text": "A 32-year-old female presents with a 6-week history of localized lower back pain following an extended period of yard work. She denies prior episodes of similar pain and has no history of trauma. Pain is described as dull and worsened by prolonged sitting or bending. No radiation, numbness, or weakness reported. Straight leg raise test is negative bilaterally. This is the patient's first occurrence of lower back pain, and symptoms developed within the past 12 weeks.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - not improving after 1-6 weeks"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider referral to specialist",
+        "text": "A 35-year-old female presents with lower back pain that began 8 weeks ago after mild housework. The pain is dull, localized to the lumbar region, and radiates slightly to the left buttock. She reports no history of trauma or systemic symptoms. Despite over-the-counter analgesics and rest, her symptoms have not improved over the past 6 weeks. On examination, lumbar tenderness is noted without radiculopathy or neurological deficits. Pain onset occurred within 12 weeks but has remained unrelieved.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - mild to moderate"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Chronic pain management approach",
+        "text": "A 38-year-old female reports mild to moderate lower back pain persisting for the past 14 weeks. She describes a dull, achy sensation localized to the lumbar region, with no radiation to the legs. Pain is intermittent, worse after prolonged sitting, and improves with light activity. There is no history of trauma, fever, or neurological deficits. She denies numbness, tingling, or bowel/bladder dysfunction. Examination reveals mild paraspinal tenderness without spinal deformities or restricted range of motion.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - moderate to severe"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Enhanced chronic pain management",
+        "text": "A 52-year-old female presents with persistent, moderate to severe lower back pain lasting over 12 weeks. The pain is described as deep and aching, localized to the lumbar region without radiation. She reports no recent trauma and denies associated numbness, tingling, or weakness in the lower extremities. The pain is aggravated by prolonged standing or sitting and partially relieved by lying down. No constitutional symptoms are noted. Her history is negative for prior similar episodes.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Refer for immediate evaluation and treatment - emergency room, relevant specialist",
+        "text": "A 38-year-old female presented with acute onset of severe lower back pain, urinary incontinence, and difficulty initiating bowel movements over the past 24 hours. She reports numbness in the saddle distribution, including the perianal and inner thigh regions. Neurological examination revealed reduced perineal sensation and absent anal wink reflex. She denies prior episodes of similar symptoms. The presentation aligns with features of Cauda Equina Syndrome, including sudden loss of bladder/bowel control and saddle anaesthesia.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Severe worsening pain, especially at night or when lying down"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "A 62-year-old female presents with a 3-month history of progressive lower back pain that significantly worsens at night and is exacerbated when lying down. She denies any history of trauma or daytime activity-related triggers. Pain disrupts sleep and is unrelieved by repositioning. No associated numbness, weakness, or bowel/bladder dysfunction. Inspection reveals no deformity or visible swelling. Palpation elicits tenderness over the thoracolumbar spine without radiation. This presentation raises concern for nocturnally worsening severe back pain.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Significant trauma"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "A 38-year-old male presented with acute lower back pain following a fall from a 10-foot ladder at work. He recalls landing directly on his lower back. The pain is localized to the lumbar region and described as severe and unrelenting. No prior history of back issues reported. Tenderness is noted on palpation of the lower lumbar spine. The mechanism of injury and severity of symptoms raise concerns for significant trauma to the spine.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Weight loss, history of cancer, fever"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "A 67-year-old female with a history of breast cancer in remission presented with persistent lower back pain over the past 3 weeks. She reports unintentional weight loss of 10 pounds in the last month and intermittent low-grade fevers. No recent trauma. On examination, she appears fatigued but afebrile. No neurological deficits were noted. The patient\u2019s symptoms of significant weight loss, a history of malignancy, and fever raise concerns for a possible malignant or infectious process affecting the spine.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Use of steroids or intravenous drugs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "A 38-year-old female with a history of intravenous drug use presented with progressive lower back pain over the past week. She reports accompanying fatigue and fever. On further questioning, she admits to recent injection drug use. Physical examination reveals localized tenderness over the L4-L5 vertebrae without neurological deficits. No history of trauma or heavy lifting is reported. Her presentation raises concern for a potential spinal infection, considering her intravenous drug use and systemic symptoms.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Patient with first episode over 50 years old"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "A 55-year-old female presents with a 3-week history of intermittent lower back pain. She denies any previous episodes of back pain before this onset. The pain is described as dull, non-radiating, and located in the lumbar region without associated neurological symptoms. She reports no recent trauma or heavy lifting. Her medical history is unremarkable for musculoskeletal or spinal conditions, and there is no prior history of chronic back pain. Examination reveals mild lumbar paraspinal tenderness without neurological deficits.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Widespread neurological signs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "A 52-year-old female presents with progressive lower back pain accompanied by bilateral leg weakness, numbness, and tingling extending to both arms. She reports difficulty with fine motor tasks such as buttoning her shirt and an unsteady gait. Examination reveals reduced deep tendon reflexes in all extremities, symmetrical sensory loss in a glove-and-stocking distribution, and mild bilateral upper and lower limb weakness. These findings suggest widespread neurological signs involving multiple dermatomes and peripheral nerve territories.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - first episode"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Standard acute care management",
+        "text": "A 32-year-old female presents with lower back pain that began 4 weeks ago after slipping while mopping. This is her first episode of back pain. She describes the pain as aching and worse with bending or prolonged standing, without radiation to the legs or neurological symptoms. There is no prior history of trauma, chronic back pain, or similar episodes. Examination reveals mild paraspinal tenderness and normal range of motion. The pain onset falls within the last 12 weeks.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - not improving after 1-6 weeks"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider referral to specialist",
+        "text": "A 37-year-old female presents with lower back pain that began 8 weeks ago after moving furniture. She describes the pain as dull and constant, primarily in the lumbar region, with no radiation to the legs. Symptoms have not improved despite rest, over-the-counter analgesics, and activity modification. She denies fevers, trauma, numbness, or weakness. On physical exam, lumbar spine tenderness is noted without significant range-of-motion limitations. Symptoms align with subacute lower back pain persisting beyond 6 weeks.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - mild to moderate"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Chronic pain management approach",
+        "text": "A 52-year-old female presents with mild to moderate lower back pain persisting for over 12 weeks. She describes a dull ache localized to the lumbar region without radiation. The pain is gradually progressive but tolerable, worsened by prolonged sitting or standing, and relieved by light stretching. She denies any history of trauma, neurological deficits, or systemic symptoms such as fever or weight loss. No red flags were reported or observed on clinical assessment.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - moderate to severe"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Enhanced chronic pain management",
+        "text": "A 52-year-old female presents with moderate to severe lower back pain persisting for over 12 weeks. She denies any history of trauma, fever, or neurological symptoms. The pain is described as a deep, aching sensation localized to the lumbar region, worse with prolonged sitting and standing, and minimally relieved by over-the-counter analgesics. No radiation to the lower extremities is reported. The patient notes difficulty performing routine activities due to the intensity and chronic nature of the pain.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Refer for immediate evaluation and treatment - emergency room, relevant specialist",
+        "text": "A 52-year-old female presented with acute onset of urinary incontinence and difficulty initiating bowel movements over the past 24 hours. She describes numbness in the saddle distribution, including the inner thighs and perianal region. There is associated severe lower back pain without radiation. On examination, decreased perianal sensation is noted, along with absent anal reflex. The presentation is consistent with features of Cauda Equina Syndrome including sudden loss of bladder/bowel control and saddle anaesthesia.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Severe worsening pain, especially at night or when lying down"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "A 62-year-old female presents with a 3-month history of dull lower back pain that has progressively worsened. She reports severe, unrelenting pain at night, particularly when lying flat, which disrupts her sleep. Pain is localized to the lumbar spine and is not alleviated by positional changes or over-the-counter analgesics. She denies recent injury, fever, weight loss, or other systemic symptoms. On examination, there is localized tenderness over the lumbar spine without radicular symptoms or neurological deficits.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Significant trauma"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "A 32-year-old male presented with acute lower back pain following a fall from a height of 12 feet while working on a construction site. He landed directly on his lower back and immediately experienced severe pain localized to the lumbar region. No numbness or weakness in the lower extremities was reported. On examination, there is significant tenderness over the lumbar spine with mild paraspinal muscle spasm. The history and presentation are consistent with trauma-associated mechanical back pain.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Weight loss, history of cancer, fever"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "A 58-year-old female with a history of breast cancer in remission presents with progressive lower back pain over the past month. She reports unintentional weight loss of 12 pounds during this period and intermittent low-grade fevers. No history of trauma or recent physical strain is noted. On examination, she appears fatigued but without focal neurological deficits. The constellation of weight loss, fever, and prior malignancy raises concern for a potential neoplastic or infectious etiology.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Use of steroids or intravenous drugs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "A 38-year-old male with a history of intravenous drug use presented with a 5-day history of worsening lower back pain. He denies trauma but reports associated low-grade fevers and night sweats. On examination, there is localized tenderness over the lumbar spine without radiculopathy. Vital signs reveal mild tachycardia. The clinical history of intravenous drug use raises suspicion for an infectious etiology such as vertebral osteomyelitis or epidural abscess contributing to the lower back pain.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Patient with first episode over 50 years old"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "A 54-year-old female presented with her first episode of lower back pain, which began insidiously two weeks ago without any identifiable precipitating event. She describes the pain as dull and located in the lumbar region, occasionally radiating to the buttocks. She denies any prior episodes of back pain in her lifetime. No associated neurological symptoms such as numbness, weakness, or bowel/bladder dysfunction are reported. Physical examination reveals mild paraspinal muscle tenderness without significant range of motion limitations.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Widespread neurological signs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "A 52-year-old female presents with progressive lower back pain accompanied by bilateral lower extremity weakness, numbness, and tingling extending from the thighs to the feet. On examination, she exhibits diminished reflexes in the patellar and Achilles tendons bilaterally, reduced proprioception in the toes, and a positive Romberg sign. Strength testing reveals 3/5 weakness in both lower extremities. The findings of symmetrical sensory deficits, distributed weakness, and reflex abnormalities are consistent with widespread neurological signs.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - first episode"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Standard acute care management",
+        "text": "A 32-year-old female presents with lower back pain that began 6 weeks ago following routine housework. She reports the pain as a dull ache, localized to the lumbar region, with no radiation to the lower extremities. This is her first episode of back pain, and she denies any prior history of similar symptoms, trauma, or systemic complaints. Pain intensity worsens with prolonged sitting and is alleviated by rest. No neurological symptoms are noted on examination.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - not improving after 1-6 weeks"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider referral to specialist",
+        "text": "A 36-year-old female presents with lower back pain that began 5 weeks ago after rearranging furniture at home. The pain is localized to the lumbar region without radiation, numbness, or weakness. She describes the pain as dull and persistent, with no significant improvement despite rest and over-the-counter analgesics. She denies recent trauma, fever, or weight loss. On examination, there is mild tenderness over the lower lumbar spine with preserved range of motion and no neurological deficits.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - mild to moderate"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Chronic pain management approach",
+        "text": "A 38-year-old female presented with lower back pain persisting for over 12 weeks. The pain is described as mild to moderate in intensity, localized to the lumbar region, and without radiation. She denies any history of trauma, weakness, numbness, leg pain, or bowel/bladder dysfunction. The pain is intermittent and worsens with prolonged sitting or standing but improves with activity. No systemic symptoms, such as fever or weight loss, were reported. Physical examination revealed no spinal tenderness or neurological deficits.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - moderate to severe"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Enhanced chronic pain management",
+        "text": "A 52-year-old female presents with moderate-to-severe lower back pain persisting for over 12 weeks. The pain is localized to the lumbar region, described as a constant aching sensation, exacerbated by prolonged standing or sitting. She denies radiation of pain, numbness, weakness, or bowel and bladder dysfunction. She has no history of acute trauma but reports the gradual onset of symptoms. No systemic symptoms such as fever or weight loss are reported. Physical exam reveals tenderness over the lumbar paraspinal muscles.",
+        "category": "single positive"
+    },
+    {
+        "positive_features": [
+            "Severe worsening pain, especially at night or when lying down"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**\n\nA 52-year-old male presents with persistent lower back pain that has progressively worsened over the past month. He reports severe, deep, aching pain localized to the lumbar region, markedly worse at night and when lying down, significantly disrupting sleep. He denies limb weakness, numbness, or tingling. The patient explicitly denies Features of Cauda Equina Syndrome, including acute onset of symptoms, loss of bladder or bowel control, and saddle anesthesia. No history of fever, weight loss, or recent trauma.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Significant trauma"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Severe worsening pain, especially at night or when lying down"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Patient Name:** [Redacted]  \n**Age/Sex:** 34-year-old male  \n\n**Clinical Note:**  \nThe patient presents with lower back pain following a fall from a ladder approximately 8 feet high while painting. Pain is localized to the lumbar region, with some stiffness and tenderness noted on palpation. No radiation to the legs is reported. The patient denies severe worsening pain, especially at night or when lying down. No loss of bladder or bowel control is noted. History and exam suggest significant trauma due to the fall.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Weight loss, history of cancer, fever"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Significant trauma"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 64-year-old female presents with 3 weeks of lower back pain, an unintentional weight loss of 10 pounds over the past month, and intermittent fevers. She has a history of breast cancer treated with surgery and chemotherapy 8 years ago. The pain is constant, non-radiating, and not associated with recent significant trauma. The patient also reports fatigue but denies bowel or bladder dysfunction. On examination, she is febrile, alert, and oriented with tenderness on palpation of the lower back.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Use of steroids or intravenous drugs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Weight loss, history of cancer, fever"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 34-year-old male presents with 2 weeks of worsening lower back pain, described as constant, throbbing, and non-radiating. He reports no weight loss, history of cancer, or fever. He endorses intermittent use of intravenous drugs and is currently on long-term corticosteroids for a prior diagnosis of severe asthma. On exam, localized tenderness is noted over the lumbar spine without neurological deficits. No signs of erythema or swelling are present. Pain is exacerbated by movement.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Patient with first episode over 50 years old"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Use of steroids or intravenous drugs"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "**Clinical Note:**  \n\nA 63-year-old male presents with a 3-week history of progressively worsening lower back pain, radiating to the right buttock. He denies trauma, fever, bowel/bladder dysfunction, or prior history of similar episodes. This is his first occurrence of back pain. The patient denies use of steroids or intravenous drugs. No recent infections reported. On examination, there is mild lumbar paraspinal tenderness without neurological deficits or signs of systemic illness. Symptoms began after prolonged gardening activity.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Widespread neurological signs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Patient with first episode over 50 years old"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "**Clinical Note:**  \nA 38-year-old male presents with progressive lower back pain and bilateral lower extremity weakness for four weeks. Neurological examination reveals diminished sensation in a \"glove and stocking\" distribution, hyperreflexia in the lower limbs, and bilateral positive Babinski signs. The patient reports urinary incontinence and difficulty with coordination. Denies any history of back pain onset over age 50. MRI reveals diffuse signal abnormalities in the thoracic and lumbar spine. Findings are consistent with widespread neurological signs.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - first episode"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Widespread neurological signs"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Standard acute care management",
+        "text": "**Clinical Note**  \nA 34-year-old male presents with a 3-week history of acute lower back pain, described as sharp and localized to the lumbar region, without radiation. Pain began after lifting heavy furniture and is exacerbated by bending or prolonged standing. No prior history of back pain episodes. The patient denies numbness, weakness, bowel or bladder dysfunction, or other widespread neurological signs. On examination, there is localized lumbar paraspinal tenderness with no focal neurological deficits.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - not improving after 1-6 weeks"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Pain onset within 12 weeks - first episode"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Consider referral to specialist",
+        "text": "**Clinical Note:**  \nA 45-year-old male presents with lower back pain persisting for 5 weeks without significant improvement. The pain began after lifting a heavy object at work and has been described as a constant aching sensation localized to the lumbar region, with no radiation. The patient denies pain onset within 12 weeks as a first-ever episode, noting prior similar episodes that resolved fully. Pain onset within 12 weeks is confirmed, with no improvement despite rest and conservative measures.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - mild to moderate"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Pain onset within 12 weeks - not improving after 1-6 weeks"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Chronic pain management approach",
+        "text": "**Clinical Note:**\n\nA 45-year-old female presents with mild to moderate lower back pain persisting for over 4 months. The pain is described as achy, non-radiating, and worsened with prolonged sitting but does not significantly limit daily activities. She denies any history of acute or subacute pain onset within the past 12 weeks or progressive worsening over the last 1\u20136 weeks. No red-flag symptoms (e.g., fever, weight loss, neurological deficits) are reported. Examination reveals mild paravertebral tenderness without spinal deformities.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - moderate to severe"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Pain onset more than 12 weeks - mild to moderate"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Enhanced chronic pain management",
+        "text": "**Clinical Note:**  \nThe patient, a 54-year-old male, reports persistent lower back pain for over 12 weeks, described as severe and sharp, rated 8/10 on the pain scale, radiating to the right posterior thigh. He denies Pain onset more than 12 weeks - mild to moderate. He endorses significant difficulty with standing or walking for prolonged periods due to the pain. No history of recent trauma, fever, or unexplained weight loss is noted. Neurological exam reveals no focal deficits.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Pain onset more than 12 weeks - moderate to severe"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Refer for immediate evaluation and treatment - emergency room, relevant specialist",
+        "text": "**Clinical Note:**  \nA 45-year-old male presents with acute onset of lower back pain radiating down both legs for the past 3 days, accompanied by sudden urinary retention and fecal incontinence. He reports numbness in the perineal and inner thigh region (saddle anaesthesia) but denies Pain onset more than 12 weeks - moderate to severe. No prior history of chronic back pain. On exam, decreased anal sphincter tone and diminished sensation in the S2-S4 dermatomes are noted.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Severe worsening pain, especially at night or when lying down"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 52-year-old male presents with 2 months of progressively worsening lower back pain, described as severe and most intense at night, particularly when lying down. Pain is not relieved by repositioning. The patient denies trauma, fever, or weight loss. No radicular symptoms are noted. The patient explicitly denies Features of Cauda Equina Syndrome, including sudden onset or loss of bladder/bowel control and saddle anaesthesia. Physical exam reveals localized tenderness over the lumbar spine without neurological deficits.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Significant trauma"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Severe worsening pain, especially at night or when lying down"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 47-year-old male presents with acute lower back pain following a fall from a 6-foot ladder while painting his house. He reports pain primarily localized to the lower lumbar region, exacerbated by movement and weight-bearing. There is no radiation of pain to the legs. The patient denies severe worsening pain, especially at night or when lying down. Significant trauma in the context of the fall is evident. No numbness, weakness, or bowel/bladder dysfunction is reported.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Weight loss, history of cancer, fever"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Significant trauma"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 72-year-old male with a history of prostate cancer (treated with radiation 5 years ago) presents with progressive lower back pain over the past 3 months. He reports unintentional weight loss of 15 pounds during this period and intermittent low-grade fevers. The patient denies any history of significant trauma. Physical examination reveals tenderness over the lumbar spine without neurological deficits. No recent infections or other systemic symptoms are noted aside from those described.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Use of steroids or intravenous drugs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Weight loss, history of cancer, fever"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 34-year-old male presents with 3 weeks of progressively worsening lower back pain, described as a constant, deep ache with occasional sharp exacerbations. He denies weight loss, history of cancer, or fever. He admits to a history of intravenous drug use and chronic corticosteroid therapy for asthma. No recent trauma or falls reported. On examination, there is mild spinal tenderness at L3-L5, but neurologic exam is unremarkable, with no radicular symptoms. Elevated risk for infectious etiologies noted due to history.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Patient with first episode over 50 years old"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Use of steroids or intravenous drugs"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "**Clinical Note:**  \nA 55-year-old male presents with a 2-week history of progressive lower back pain, localized to the lumbar region without radiation. Pain is worse with movement and alleviated slightly by rest. No history of prior back pain episodes. The patient denies fever, weight loss, trauma, and neurological symptoms. There is no history of steroid use or intravenous drug use. Physical exam reveals mild paraspinal tenderness without deformity or neurological deficits. First onset of back pain occurred after age 50.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Widespread neurological signs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Patient with first episode over 50 years old"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "**Clinical Note:**  \nA 32-year-old male presents with progressive lower back pain radiating bilaterally to the legs, accompanied by numbness, tingling, and weakness in both lower extremities. He reports difficulty with gait and reduced coordination in his hands. Reflexes are diminished in upper and lower extremities. The patient denies first episode of symptoms after age 50. Neurological exam reveals decreased proprioception, bilateral Babinski sign, and patchy sensory loss below T10. No recent trauma or systemic illness reported.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - first episode"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Widespread neurological signs"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Standard acute care management",
+        "text": "**Clinical Note:**  \nA 35-year-old male presents with acute lower back pain that began 2 weeks ago after lifting a heavy object. This is his first episode of back pain. He describes the pain as moderate, localized to the lumbar region, and exacerbated by bending or standing for prolonged periods. He denies any numbness, tingling, or weakness in the lower extremities and reports no bladder or bowel dysfunction. The patient denies widespread neurological signs. No recent trauma or systemic symptoms reported.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - not improving after 1-6 weeks"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Pain onset within 12 weeks - first episode"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Consider referral to specialist",
+        "text": "**Clinical Note:**\n\nA 35-year-old male presents with persistent lower back pain for the past 5 weeks following a minor lifting injury. The patient denies **Pain onset within 12 weeks - first episode**, reporting a similar prior episode 2 years ago that resolved spontaneously. He describes the current pain as dull and non-radiating, rated 5/10, with no significant improvement despite rest and over-the-counter NSAIDs. There are no red flag symptoms such as numbness, weakness, or bowel/bladder dysfunction.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - mild to moderate"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Pain onset within 12 weeks - not improving after 1-6 weeks"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Chronic pain management approach",
+        "text": "**Clinical Note:**\n\nA 56-year-old male presents with mild to moderate lower back pain persisting for over 12 weeks, described as a dull ache localized to the lumbar region without radiation. The patient denies any history of acute pain onset within the last 12 weeks or worsening symptoms after 1-6 weeks. He reports the discomfort started gradually over three months ago, worsened with prolonged sitting, and improved with walking. No associated neurological deficits, fever, or recent trauma reported.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - moderate to severe"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Pain onset more than 12 weeks - mild to moderate"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Enhanced chronic pain management",
+        "text": "**Clinical Note:**\n\nThe patient is a 52-year-old male presenting with persistent lower back pain for over 12 weeks, rated as 8/10 in severity, significantly impairing daily activities. He denies Pain onset more than 12 weeks - mild to moderate. The pain is described as deep, constant, and exacerbated by prolonged standing or bending. No radiation to lower extremities or constitutional symptoms reported. On examination, marked lumbar paraspinal tenderness and decreased flexion range of motion are noted.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Pain onset more than 12 weeks - moderate to severe"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Refer for immediate evaluation and treatment - emergency room, relevant specialist",
+        "text": "**Clinical Note:**\n\nA 45-year-old male presents with acute onset lower back pain radiating to both legs, and numbness in the perineal region consistent with saddle anaesthesia. He reports difficulty initiating urination and a recent episode of urinary incontinence. Symptoms began 2 days ago following heavy lifting. The patient denies any history of chronic back pain or pain lasting more than 12 weeks and denies prior episodes of bowel or bladder dysfunction. No fever or systemic symptoms reported.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Severe worsening pain, especially at night or when lying down"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 48-year-old male presents with progressively worsening lower back pain over the past two months. The pain is severe at night and intensifies when lying down, interfering with sleep. There is no history of trauma, fever, or significant weight loss. The patient denies Features of Cauda Equina Syndrome, including sudden onset or loss of bladder/bowel control and saddle anesthesia. No radiation of pain to the lower extremities or paresthesias is reported.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Significant trauma"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Severe worsening pain, especially at night or when lying down"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 38-year-old male presents with lower back pain after a fall from a ladder approximately 8 feet high. The patient reports localized pain in the lumbar region since the incident but denies radiation, numbness, or weakness. He states the pain does not worsen at night or while lying down. Examination reveals tenderness over the L3-L5 spinous processes without ecchymosis or swelling. No evidence of spinal deformity or neurological deficits. Significant trauma confirmed by the mechanism of injury.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Weight loss, history of cancer, fever"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Significant trauma"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 67-year-old female with a history of breast cancer (in remission for 5 years) presents with 3 months of unintentional weight loss (approximately 15 lbs) and persistent low-grade fevers. She denies Significant trauma, recent infections, or localized injury. She endorses mild night sweats but denies chills. Pain is localized to the lower back and described as dull and progressive over the past 2 months. No focal neurological deficits reported.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Use of steroids or intravenous drugs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Weight loss, history of cancer, fever"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**\n\nA 34-year-old male presents with 2-week history of lower back pain localized to the lumbar region, described as dull and constant, without radiation. The patient denies weight loss, history of cancer, or fever. History is notable for chronic corticosteroid use for severe asthma and intermittent intravenous drug use. On examination, lumbar tenderness is noted without visible deformities or neurologic deficits. No signs of systemic infection are present. Pain worsens with movement but improves with rest.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Patient with first episode over 50 years old"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Use of steroids or intravenous drugs"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "**Clinical Note:**  \nA 62-year-old male presents with a first episode of lower back pain, which began insidiously two weeks ago and is localized to the lumbar region without radiation. The pain worsens with activity and improves with rest. He denies recent trauma, constitutional symptoms, or neurological deficits. The patient denies use of steroids or intravenous drugs. Medical history is significant only for hypertension. Physical exam reveals mild paraspinal tenderness without bony percussion tenderness or muscle weakness.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Widespread neurological signs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Patient with first episode over 50 years old"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "**Clinical Note:**  \nA 36-year-old male presents with progressive lower back pain radiating bilaterally to the legs, accompanied by paresthesia in all extremities and difficulty with fine motor coordination. The patient reports no history of trauma and denies experiencing a first episode of back pain over age 50. Neurological examination reveals diminished strength in upper and lower limbs (3/5), hyperreflexia, bilateral Babinski sign, and decreased sensation to light touch and proprioception. Symptoms suggest widespread neurological involvement.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - first episode"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Widespread neurological signs"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Standard acute care management",
+        "text": "**Clinical Note:**  \nA 34-year-old male presents with acute lower back pain that began 8 weeks ago after lifting a heavy box. This is his first episode of back pain. He describes the pain as aching, localized to the lumbar region, and without radiation to the legs. He denies numbness, tingling, or weakness in the extremities and reports no bowel or bladder dysfunction. On exam, no widespread neurological signs are noted. Straight-leg raise is negative bilaterally.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - not improving after 1-6 weeks"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Pain onset within 12 weeks - first episode"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Consider referral to specialist",
+        "text": "**Subjective:** The patient, a 36-year-old male, presents with lower back pain persisting for six weeks. He reports an acute onset of pain following heavy lifting. The pain initially improved minimally but has remained constant for the past four weeks, rated 6/10 in intensity. The patient denies prior history of back pain or similar episodes (\u201cnot first episode\u201d).\n\n**Objective:** No neurological deficits. Mild paraspinal muscle tenderness is noted. Normal gait; straight leg raise test negative. \n\n**Assessment:** Pain onset within 12 weeks, not improving after 1-6 weeks.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - mild to moderate"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Pain onset within 12 weeks - not improving after 1-6 weeks"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Chronic pain management approach",
+        "text": "**Patient Note:**  \nA 46-year-old female presents with mild to moderate lower back pain persisting for over 12 weeks, described as a dull ache localized to the lumbar region without radiation. The patient reports no history of acute injury. She denies experiencing recent (within the past 12 weeks) onset of pain that has failed to improve after 1-6 weeks. No significant neurological deficits (e.g., leg weakness, numbness) are reported. Mild stiffness is noted in the mornings, improving with activity.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - moderate to severe"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Pain onset more than 12 weeks - mild to moderate"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Enhanced chronic pain management",
+        "text": "**Clinical Note:**  \nA 54-year-old female presents with persistent lower back pain that has been ongoing for over 12 weeks. She describes the pain as severe, constant, and debilitating, rated 8/10 in intensity, and worsens with prolonged standing or walking. The patient denies Pain onset more than 12 weeks - mild to moderate. No significant trauma reported. Physical exam reveals paraspinal tenderness and reduced lumbar range of motion. Neurological exam shows no focal deficits.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia"
+        ],
+        "n_positive_features": 1,
+        "negative_features": [
+            "Pain onset more than 12 weeks - moderate to severe"
+        ],
+        "n_negative_features": 1,
+        "criteria": null,
+        "action": "Refer for immediate evaluation and treatment - emergency room, relevant specialist",
+        "text": "**Clinical Note:**  \nA 46-year-old male presents with acute onset of lower back pain radiating to both legs for 2 days, accompanied by urinary retention and fecal incontinence. He reports numbness in the perineal region (saddle anesthesia) and bilateral leg weakness. The patient explicitly denies pain lasting more than 12 weeks or pain of moderate to severe intensity. No prior history of similar symptoms is noted. Neurological examination reveals reduced anal tone and decreased sensation in the S2-S4 dermatomes.",
+        "category": "negative positive"
+    },
+    {
+        "positive_features": [
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia",
+            "Severe worsening pain, especially at night or when lying down"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Refer for immediate evaluation and treatment - emergency room, relevant specialist",
+        "text": "**Patient Note:**  \nA 48-year-old male presents with a 2-day history of progressive severe lower back pain, significantly worse at night and when lying flat. He reports sudden-onset urinary incontinence and constipation over the past 24 hours. He describes numbness in the perineal region (\"saddle anaesthesia\") and bilateral lower extremity weakness. On examination, decreased anal sphincter tone is noted, with absent perineal sensation and significant tenderness over the lumbar spine. No prior history of similar symptoms.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Significant trauma",
+            "Weight loss, history of cancer, fever"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \n56-year-old male presents with acute lower back pain following a fall from a ladder, resulting in significant trauma. He reports a 12-pound unintentional weight loss over 2 months, intermittent low-grade fever, and has a history of prostate cancer treated 4 years ago. Examination reveals tenderness at the lumbar spine, limited range of motion, and palpable paravertebral spasm. No neurological deficits noted. Concern raised for possible pathological fracture or malignancy-related sequelae given history and symptoms.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Use of steroids or intravenous drugs",
+            "Patient with first episode over 50 years old"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 62-year-old male presents with new-onset lower back pain radiating to the left leg. Pain began 2 weeks ago following heavy lifting. History includes prolonged corticosteroid use for polymyalgia rheumatica and a remote history of IV drug use in his 30s. He reports no prior episodes of back pain. Examination reveals lumbar spine tenderness, reduced left-sided ankle reflex, and difficulty with straight-leg raise. There is no fever, weight loss, or recent trauma.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Widespread neurological signs",
+            "Pain onset within 12 weeks - first episode"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "**Clinical Note:**  \nA 34-year-old male presents with acute lower back pain radiating bilaterally to the legs, with onset 6 weeks ago after lifting heavy objects. He reports numbness and tingling in both lower extremities, extending to the feet, and difficulty walking. Neurological examination reveals reduced strength in ankle dorsiflexion (4/5 bilaterally), hyperreflexia at the knees, and impaired proprioception in both legs. No prior history of back pain or neurological symptoms is reported.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - not improving after 1-6 weeks",
+            "Pain onset more than 12 weeks - mild to moderate"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider referral to specialist",
+        "text": "**Clinical Note:**  \n45-year-old female presents with persistent lower back pain. Initial onset 9 weeks ago following lifting heavy boxes. Pain remains unresolved and continues to limit mobility, rated 7/10 in intensity. She also reports a history of mild, dull lower back pain for approximately 4 months prior to this episode, rated 4/10, which she had previously tolerated. No associated lower limb weakness, numbness, or bowel/bladder dysfunction. Physical exam reveals lower lumbar paraspinal tenderness with no red flag signs.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - moderate to severe",
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Refer for immediate evaluation and treatment - emergency room, relevant specialist",
+        "text": "**Clinical Note:**  \n52-year-old male presents with progressive lower back pain persisting for over 12 weeks, rated as 8/10 in intensity, radiating to both legs. He reports acute onset of bladder incontinence and saddle anaesthesia over the past 12 hours. Examination reveals diminished anal tone, bilateral lower extremity weakness, and absent ankle reflexes. Denies recent trauma. Symptoms and neurological findings are concerning for Cauda Equina Syndrome superimposed on chronic severe low back pain. Urgent evaluation suggested.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Severe worsening pain, especially at night or when lying down",
+            "Significant trauma"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 48-year-old male presents with severe worsening lower back pain, particularly at night and when lying down, associated with significant difficulty sleeping. He reports a history of falling from a ladder approximately one week ago, landing directly on his lower back. Physical exam reveals marked tenderness over the lumbar spine with limited range of motion. No neurological deficits noted. Imaging is pending to rule out fracture or other pathology. Pain intensity has progressively worsened since the injury.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Weight loss, history of cancer, fever",
+            "Use of steroids or intravenous drugs"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 56-year-old male presents with progressive lower back pain, unintentional weight loss of 12 lbs over two months, intermittent low-grade fevers, and night sweats. He has a history of metastatic prostate cancer diagnosed three years ago and is currently on corticosteroids for adrenal insufficiency. He also reports IV drug use in the past year. On exam, there is localized tenderness over the lumbar spine. History and presentation are concerning for spinal infection or malignancy-related complications.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Patient with first episode over 50 years old",
+            "Widespread neurological signs"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "**Clinical Note:**  \nA 62-year-old male presents with his first episode of severe lower back pain, radiating down both legs. He reports progressive bilateral leg weakness, numbness extending to the perineal region, and urinary retention over the past week. On examination, there is decreased motor strength (3/5) in both lower extremities, diminished deep tendon reflexes, and loss of sensation in a saddle distribution. Patient denies prior history of back pain or trauma.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - first episode",
+            "Pain onset within 12 weeks - not improving after 1-6 weeks"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Standard acute care management",
+        "text": "**Clinical Note:**\n\nA 34-year-old male presents with lower back pain that began 5 weeks ago following heavy lifting at work. This is the first episode of such pain. The pain has persisted without significant improvement despite rest and over-the-counter analgesics. He denies radiation of pain, numbness, or weakness. Pain is localized to the lumbar region, worsens with prolonged sitting, and improves slightly with movement. No history of trauma or prior back pain episodes is reported.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - mild to moderate",
+            "Pain onset more than 12 weeks - moderate to severe"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Chronic pain management approach",
+        "text": "**Clinical Note:**  \nThe patient is a 48-year-old male presenting with chronic lower back pain persisting for over 12 weeks. Initially, the pain was mild to moderate, localized to the lower lumbar region, with intermittent stiffness. Over the past two months, the pain has progressed to moderate to severe intensity, radiating to the left gluteal region, and is worse with prolonged standing or bending. No history of trauma. Neurological exam reveals normal reflexes, and no focal deficits are noted.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia",
+            "Severe worsening pain, especially at night or when lying down"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Refer for immediate evaluation and treatment - emergency room, relevant specialist",
+        "text": "**Clinical Note:**  \nA 49-year-old male presents with a 2-day history of sudden-onset urinary retention and fecal incontinence, accompanied by saddle anesthesia. He reports severe, progressively worsening lower back pain, particularly intense at night and when lying down. Pain radiates bilaterally to his posterior thighs. No prior injuries reported. Neurological exam reveals decreased sensation in the perianal region and diminished anal sphincter tone. Reflexes in the lower extremities are normal. Symptoms are acutely debilitating and concerning for cauda equina syndrome.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Significant trauma",
+            "Weight loss, history of cancer, fever"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Subjective:** 56-year-old male presents with severe lower back pain following a fall from a ladder two weeks ago, resulting in significant trauma. He reports an unintentional 15-lb weight loss over the past month, recurrent fevers, and sweating at night. He has a history of prostate cancer treated five years ago.  \n\n**Objective:** Physical exam reveals localized tenderness over L3-L4, reduced lumbar range of motion, and no neurological deficits. Temperature is 101.3\u00b0F. Visible cachexia noted.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Use of steroids or intravenous drugs",
+            "Patient with first episode over 50 years old"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**\n\nA 56-year-old male presents with acute onset lower back pain radiating to the left leg, associated with numbness and weakness. No prior similar episodes. History notable for long-term corticosteroid use for polymyalgia rheumatica and remote intravenous drug use. No recent trauma. Exam reveals midline lumbar tenderness and positive straight-leg raise test on the left. Concern for underlying spinal pathology given first episode occurring after age 50 and history of immunosuppression due to steroid use.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Widespread neurological signs",
+            "Pain onset within 12 weeks - first episode"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "**Clinical Note:**  \nA 38-year-old male presents with an 8-week history of acute-onset lower back pain, his first episode. He reports bilateral leg weakness, numbness extending into both feet, and occasional tingling in the hands. On examination, decreased strength in ankle dorsiflexion bilaterally, hyperactive reflexes, and a positive Babinski sign are noted. Sensory deficits follow a non-dermatomal pattern across both lower extremities. There is no history of prior back pain or trauma. Symptoms have progressively worsened over the past two months.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - not improving after 1-6 weeks",
+            "Pain onset more than 12 weeks - mild to moderate"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider referral to specialist",
+        "text": "**Clinical Note:**\n\nA 45-year-old male presents with persistent lower back pain. He reports an initial acute onset 10 weeks ago after lifting heavy objects, with no improvement despite rest and NSAIDs. Additionally, he describes a separate episode of mild to moderate lower back pain persisting over 4 months, characterized by stiffness in the mornings and worsening with prolonged sitting. No radicular symptoms, bowel/bladder dysfunction, or recent trauma. Examination reveals localized tenderness at L4-L5 with normal neurological findings.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - moderate to severe",
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Refer for immediate evaluation and treatment - emergency room, relevant specialist",
+        "text": "**Clinical Note:**  \nA 52-year-old male presents with lower back pain persisting for over 14 weeks, described as moderate to severe and radiating to both legs. Over the past 24 hours, he reports acute urinary retention, fecal incontinence, and numbness in the perineal region (saddle anesthesia). He denies prior episodes of bowel or bladder dysfunction. Neurological exam reveals decreased perianal sensation and diminished ankle reflexes bilaterally. Symptoms are concerning for Cauda Equina Syndrome superimposed on chronic back pain.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Severe worsening pain, especially at night or when lying down",
+            "Significant trauma"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \n35-year-old male presents with progressively worsening lower back pain, described as severe and particularly exacerbated at night or when lying supine. History significant for a fall from a ladder 2 weeks ago, resulting in direct trauma to the lumbar region. He reports difficulty sleeping due to the pain, which radiates to the left hip but improves minimally with over-the-counter medication. No signs of infection, but localized tenderness and paravertebral muscle spasm are noted on examination.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Weight loss, history of cancer, fever",
+            "Use of steroids or intravenous drugs"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 57-year-old male with a history of metastatic prostate cancer presents with unintentional weight loss of 10 kg over 6 months, intermittent low-grade fevers, and persistent lower back pain. He has a history of chronic corticosteroid use for an autoimmune condition and reports occasional intravenous drug use. On examination, he appears pale, with tenderness over the lumbar spine. Denies recent trauma. No focal neurological deficits observed. Symptoms raise concern for possible spinal infection or malignancy-related complications.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Patient with first episode over 50 years old",
+            "Widespread neurological signs"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "**Clinical Note:**  \nA 62-year-old male presents with his first episode of severe lower back pain, insidious in onset, radiating bilaterally into the legs. He reports numbness and tingling in both hands and feet, along with weakness in his grip strength and difficulty walking due to reduced coordination. On examination, hyperreflexia was noted in both upper and lower extremities, along with a positive Babinski sign bilaterally. There is no prior history of back pain or neurological symptoms.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - first episode",
+            "Pain onset within 12 weeks - not improving after 1-6 weeks"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Standard acute care management",
+        "text": "**Clinical Note:**  \nA 34-year-old male presents with lower back pain, onset 6 weeks ago after lifting a heavy object. This is his first episode of back pain. The pain has persisted without improvement despite activity modification and over-the-counter analgesics. He describes the pain as dull, 4/10 in severity, radiating slightly to the left buttock without numbness or weakness. He denies fever, weight loss, or recent trauma. Physical exam reveals tenderness over the paraspinal muscles, no neurologic deficits.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - mild to moderate",
+            "Pain onset more than 12 weeks - moderate to severe"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Chronic pain management approach",
+        "text": "**Clinical Note:**  \nThe patient is a 43-year-old male presenting with chronic lower back pain persisting for over 12 weeks. He reports mild to moderate dull aching pain localized to the lumbar region with intermittent episodes of moderate to severe sharp pain radiating to the right gluteal area. The severe episodes typically occur during prolonged standing or bending. Pain intensity varies but significantly impacts daily activities. No radicular symptoms, weakness, or bowel/bladder dysfunction are reported. Symptoms are progressively worsening over time.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia",
+            "Severe worsening pain, especially at night or when lying down"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Refer for immediate evaluation and treatment - emergency room, relevant specialist",
+        "text": "**Clinical Note:**  \nA 48-year-old male presents with acute onset lower back pain radiating to both legs, progressively worsening at night and when supine. He reports urinary incontinence over the past 24 hours and has experienced constipation. On examination, saddle anaesthesia is noted, along with diminished perianal sensation. Severe tenderness over the lumbar spine is elicited, and straight leg raising is limited bilaterally. The patient denies recent trauma but describes the pain as constant, deep, and intolerable at night.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Significant trauma",
+            "Weight loss, history of cancer, fever"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 67-year-old male presents with acute worsening of lower back pain following a fall down stairs, resulting in significant trauma to the lumbar region. He reports a 10-lb unintentional weight loss over the past month, intermittent low-grade fever, and night sweats. He has a history of prostate cancer diagnosed 5 years ago, currently in remission. Physical exam reveals tenderness over L3-L5, reduced lumbar mobility, and mild paraspinal swelling. No neurological deficits noted.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Use of steroids or intravenous drugs",
+            "Patient with first episode over 50 years old"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Medical Note:**\n\nA 62-year-old male presents with a 3-week history of progressive lower back pain, radiating to the left thigh, worsened with activity. He denies trauma but reports a 2-year history of chronic steroid use for polymyalgia rheumatica. No prior episodes of back pain. The patient admits to brief intravenous drug use in his 30s. Physical exam reveals mild lumbar paraspinal tenderness without neurological deficits. Concern for structural pathology given age and steroid use warrants further evaluation.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Widespread neurological signs",
+            "Pain onset within 12 weeks - first episode"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "**Clinical Note:**  \n34-year-old male presents with acute onset lower back pain, first episode, beginning 8 weeks ago after lifting a heavy object. Pain radiates bilaterally to lower extremities with associated numbness and tingling involving both feet. Reports intermittent leg weakness and difficulty with coordination. Examination reveals reduced Achilles and patellar reflexes bilaterally, diminished sensation to light touch in a stocking distribution, and positive bilateral straight leg raise test. Symptoms are progressively worsening over the past month.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - not improving after 1-6 weeks",
+            "Pain onset more than 12 weeks - mild to moderate"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider referral to specialist",
+        "text": "**Clinical Note:**  \n36-year-old male presents with persistent lower back pain. Initial onset 8 weeks ago following heavy lifting, described as sharp and severe, with minimal improvement despite rest. He also reports a second episode of milder, aching back pain persisting for the past 4 months, which he attributes to prolonged sitting at work. Pain radiates neither to the legs nor is associated with neurological symptoms. The back is tender to palpation, with reduced lumbar flexibility.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - moderate to severe",
+            "Features of Cauda Equina Syndrome including sudden onset or loss of bladder/bowel control, saddle anaesthesia"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Refer for immediate evaluation and treatment - emergency room, relevant specialist",
+        "text": "**Clinical Note:**  \n45-year-old male presents with 14-week history of persistent moderate-to-severe lower back pain radiating to both legs. Over the past 24 hours, he reports acute urinary retention, fecal incontinence, and numbness in the perineal region consistent with saddle anaesthesia. Denies recent trauma. Pain intensity has progressively worsened over weeks, now interfering with ambulation. Onset of bladder and bowel dysfunction was abrupt. Physical exam confirms decreased sensation in saddle distribution and reduced anal sphincter tone.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Severe worsening pain, especially at night or when lying down",
+            "Significant trauma"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \n\n35-year-old male presents with progressively worsening lower back pain, described as most severe at night and when lying supine. Patient reports a recent fall from a ladder (approximately 10 feet), landing directly on his lower back two weeks ago. Pain is sharp, constant, and radiates to the left hip. He denies fever or numbness but notes difficulty sleeping due to severe discomfort. Examination reveals localized lumbar tenderness and decreased range of motion. No neurological deficits observed.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Weight loss, history of cancer, fever",
+            "Use of steroids or intravenous drugs"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent referral within 24-48 hours",
+        "text": "**Clinical Note:**  \nA 58-year-old male presents with a 3-month history of progressive weight loss, low-grade fever, and night sweats. He has a history of metastatic colorectal cancer treated 2 years ago. The patient reports chronic lower back pain, worsened in recent weeks. He has a history of IV drug use and is currently on long-term corticosteroids for autoimmune disease. Physical exam reveals tenderness over the lumbar spine and no neurological deficits. Labs show mild leukocytosis with elevated inflammatory markers.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Patient with first episode over 50 years old",
+            "Widespread neurological signs"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Soon referral within weeks",
+        "text": "**Clinical Note:**  \nA 58-year-old male presents with a first episode of acute lower back pain, progressively worsening over 3 weeks. He reports bilateral lower extremity weakness, numbness, and tingling, along with difficulty walking. Examination reveals diminished strength (3/5) in both proximal and distal lower limbs, hyperreflexia in the patellar and Achilles reflexes, and a positive Babinski sign bilaterally. No history of prior back pain or trauma. Symptoms are accompanied by urinary urgency and saddle anesthesia.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset within 12 weeks - first episode",
+            "Pain onset within 12 weeks - not improving after 1-6 weeks"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Standard acute care management",
+        "text": "**Clinical Note:**  \nA 35-year-old male presents with lower back pain that began 5 weeks ago after lifting a heavy object. This is his first episode of lower back pain. Despite rest and over-the-counter analgesics, the pain has not improved and remains localized to the lumbar region, described as dull and constant, without radiation. He denies any history of similar episodes, radicular symptoms, trauma, or systemic concerns. Pain onset was within 12 weeks and remains persistent without improvement.",
+        "category": "multi positive"
+    },
+    {
+        "positive_features": [
+            "Pain onset more than 12 weeks - mild to moderate",
+            "Pain onset more than 12 weeks - moderate to severe"
+        ],
+        "n_positive_features": 2,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Chronic pain management approach",
+        "text": "**Clinical Note:**  \n42-year-old male presents with persistent lower back pain for over 12 weeks. He reports mild to moderate deep aching pain during daily activities, such as walking or prolonged standing, and intermittent episodes of moderate to severe sharp, localized pain radiating to the right hip, especially with bending or lifting. Pain worsens in the evening but improves minimally with rest. No significant trauma reported. Denies bowel/bladder dysfunction. Examination reveals tenderness over the lumbar paraspinal region and mild restricted flexion.",
+        "category": "multi positive"
+    }
+]

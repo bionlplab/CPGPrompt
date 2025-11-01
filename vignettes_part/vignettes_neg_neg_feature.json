@@ -1,0 +1,242 @@
+[
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Elderly patient with new headache and subacute cognitive change",
+            "Check for Persistent Headache Attributed to Head Trauma"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Clinical Note:**\n\nA 78-year-old female presented to the neurology clinic for an annual evaluation due to her long-standing history of well-controlled hypertension. During the consultation, the patient explicitly denied any recent onset or progression of headaches. She emphatically reported that she has not experienced any cognitive changes such as memory loss, confusion, or difficulty concentrating, which could suggest subacute cognitive changes. Furthermore, she denied any recent head trauma and stated that she has not had persistent headaches or any symptoms typically associated with post-traumatic headache.\n\nOn examination, the patient was alert and oriented, with intact memory and cognitive function appropriate for her age. Neurological examination, including cranial nerve assessment, motor strength, and sensory function, was unremarkable. Given the explicit denial of both new headache symptoms and any cognitive alterations, alongside the patient\u2019s assurance of having no history of head injury, no further diagnostic investigations were warranted for headache assessment. The visit concluded with routine health maintenance advice and a reassuring follow-up plan."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check for Unexplained Focal Signs",
+            "Check for Late Onset Headache"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**\n\nA 55-year-old female presented for an annual routine examination with no specific complaints reported. During the review of systems, she explicitly denied experiencing any unexplained focal neurological signs, such as unilateral weakness, sensory disturbances, or coordination issues. Furthermore, the patient also expressly denied the occurrence of any newly onset headaches or changes in headache patterns typically associated with later life, such as increased frequency or intensity. \n\nOn clinical examination, the patient's neurological assessment revealed intact cranial nerve function, equal and reactive pupils, symmetrical deep tendon reflexes, and a steady gait. No focal deficits were observed, and overall, the neurological status was unremarkable. Her vital signs were within normal limits, and there was no indication of any acute or chronic headache-related conditions. Considering the patient's clear denial of symptoms and normal findings, no further neurological investigations were initiated."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check for Post Traumatic Headache",
+            "Check for Cluster Headache and Other Uncommon Syndromes"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**  \n\"A 35-year-old female presented for a routine neurological examination with no active complaints of headache or related symptoms. She explicitly denied having experienced any incidents of head trauma or whiplash that could lead to a Post Traumatic Headache. Additionally, she denied any periodic severe headaches, unilateral pain, autonomic symptoms such as tearing or nasal congestion, or attack pattern typical of Cluster Headache or Other Uncommon Syndromes. Neurological examination was unremarkable, with no evidence of cranial nerve dysfunction, visual disturbances, or sensory abnormalities. Patient\u2019s overall neurological status was found to be within normal limits, and no further investigatory procedures were indicated based on the described symptomatology.\""
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Signs of systemic illness with new-onset headache",
+            "Check for Late Onset Headache"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**  \n*A 53-year-old female presented to the neurology clinic for a routine evaluation. During the consultation, she reported being in her usual state of health without any notable changes. She explicitly denied any recent or past experiences of headaches. The patient specifically denied symptoms associated with systemic illness that could accompany new-onset headaches, such as fever, weight loss, or fatigue. Furthermore, she confirmed the absence of any symptoms indicative of late-onset headache phenomena, like persistent headache episodes, sudden changes in headache patterns, or neurological impairments typically evaluated in older age.\n\nNeurological examination was unremarkable, showing intact cranial nerves, motor function, and sensory perception, with no signs of neurocognitive decline. Her vital signs were stable, and there was no evidence of any systemic illness. Given the clear denial of symptoms concerning systemic illness with new-onset headaches and late-onset headache conditions, along with normal examination findings, no additional neurological testing or intervention was warranted.*"
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "New headache in patients over 50 with symptoms of temporal arteritis",
+            "Check for Temporomandibular Disorder"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**\n\nA 55-year-old female arrived at the neurology clinic for an assessment following a routine health screening. She is asymptomatic and denies any new onset headaches. Specifically, she explicitly denies any symptoms suggestive of temporal arteritis, such as scalp tenderness, jaw claudication, or visual disturbances, ruling out concerns for New headache in patients over 50 with symptoms of temporal arteritis. Furthermore, she denies any jaw pain, clicking, or discomfort when chewing, effectively dismissing considerations for Temporomandibular Disorder.\n\nDuring the neurological evaluation, the patient exhibited normal cognitive function and maintained normal cranial nerve integrity. There were no signs of tenderness upon palpation of the temporal arteries, nor any audible or palpable joint clicking in the temporomandibular area during examination. Vital signs remained within normal limits throughout the assessment.\n\nConsidering the patient's explicit denials and the absence of relevant symptoms, no additional investigations or treatments related to headaches are warranted at this time. Continued monitoring for any future developments was suggested as a precautionary measure."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "New headache in patients over 50 with symptoms of temporal arteritis",
+            "Check for Persistent Headache Attributed to Head Trauma"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**  \n*\"A 55-year-old female presented to the neurology clinic for routine follow-up of her ongoing health maintenance. During the assessment, the patient specifically denied experiencing any new headaches or pain localized to the temples. She also reported no jaw claudication, scalp tenderness, or visual disturbances, which are indicative of temporal arteritis. Furthermore, the patient explicitly denied any history of head trauma or persistent headaches following any injuries. Cranial nerve examination was normal, and no tenderness or abnormalities were found upon temporal artery palpation. The patient's cognitive function and reflexes were intact, and no neurological deficits were observed. As the patient denied symptoms associated with both new-onset headaches typical of temporal arteritis and persistent headaches related to head trauma, further headache-specific diagnostic investigations were not pursued.\"*"
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "New headache in patients over 50 with symptoms of temporal arteritis",
+            "Check for Unusual Headache Precipitants"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Clinical Note:**\n\nA 55-year-old female presented to the neurology clinic for a routine follow-up regarding previously diagnosed hypertension. During the interview, she explicitly denied experiencing any new headaches or any headaches in association with jaw claudication, scalp tenderness, or visual disturbances, thus ruling out concerns typically associated with temporal arteritis. Additionally, she stated she had not encountered any unusual triggers or precipitants that could lead to headaches, such as specific nutritional habits, environmental factors, or atypical stressors. On examination, the patient exhibited normal range of motion in the neck, no signs of tenderness or swelling upon scalp palpation, and her cranial nerves were intact. Her vital signs remained within normal limits and revealed no abnormalities. In light of the patient\u2019s asserted absence of headache-related symptoms, particularly those negating temporal arteritis and any unusual precipitants, no further headache-focused investigation was indicated at this time."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Thunderclap headache",
+            "Check for Unusual Headache Precipitants"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Clinical Note:**\n\nA 35-year-old female presented for a routine neurological assessment as part of her annual check-up. The patient had no specific complaints related to headaches or neurological symptoms. During the evaluation, she explicitly denied experiencing symptoms characteristic of Thunderclap headaches, such as sudden and severe pain or reaching peak intensity within seconds. Additionally, she denied any unusual headache precipitants, stating that she has not encountered any distinct triggers, such as coughing, exertion, or changes in posture, that would precipitate a headache. Her medical and family history were unremarkable for neurological disorders.\n\nThe neurological examination was unremarkable, with intact cranial nerves, normal sensory and motor function, and no evidence of any focal deficits. Her vital signs were within normal limits, and she demonstrated normal coordination and reflexes. In light of her explicit denials and the normal examination findings, no further investigative procedures or interventions were pursued regarding headache-related concerns. This vignette remains focused on ruling out specific headache symptoms without diagnosing any conditions."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check for Cervicogenic Headache",
+            "Check for Unusual Headache Precipitants"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**  \n\"A 35-year-old female patient attended a routine neurology clinic visit for evaluation of general wellness. During the interview, the patient explicitly denied experiencing neck pain, restricted neck movement, or occipital tenderness, which are often associated with cervicogenic headache. Additionally, she denied any unusual headache precipitants, including bizarre or atypical stimuli that may trigger headache episodes, such as exposure to particular smells, fluctuation in environmental temperatures, or sudden physical exertion.\n\nThe patient reported a stable health status with no current or past history of headaches. Neurological examination was unremarkable, revealing intact cranial nerve function, normal motor strength, and preserved sensory perception. There were no signs of musculoskeletal abnormalities, and her cervical spine range of motion was unrestricted. Given the lack of any indicative symptoms, no further diagnostic workup for headache-related disorders was pursued, and the patient was reassured about her neurological health.\""
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Papilledema in alert patient without focal neurological signs",
+            "Check New Daily Persistent Headache"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**  \n\"A 35-year-old female presented for a routine neurological evaluation. The patient reported good overall health and specifically denied experiencing any visual changes, such as blurred vision or double vision, which could be indicative of Papilledema. Furthermore, she denied having any daily headaches or new onset persistent headaches that would suggest New Daily Persistent Headache. The neurological examination was unremarkable, with the patient demonstrating intact cranial nerve function, a steady gait, and no focal neurological signs. Vital signs were within normal limits, and there was no report of any recent changes in her health status. In the absence of any concerning symptoms or headache-related issues, no additional workup was concluded necessary at this time.\""
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check for Unusual Headache Precipitants",
+            "Check for Late Onset Headache"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**  \n*A 55-year-old female attended the neurology clinic for routine assessment due to a recent increase in her workload resulting in generalized fatigue. She denied any prior or recent history of headaches. Specifically, she explicitly denied any symptoms associated with unusual headache precipitants, such as changes in physical activity, exposure to bright lights, or caffeine intake variations. Additionally, she denied any new-onset headaches, particularly those occurring suddenly after the age of 50. The neurological examination was unremarkable, with intact cranial nerve testing, normal coordination, and no sensory deficits. Vital signs were within normal limits, and a review of systems showed no red flags for secondary headache disorders. Given these findings, no headache disorder assessment was warranted, and the patient was advised on general lifestyle modifications to address her fatigue.*"
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Signs of systemic illness with new-onset headache",
+            "Check for Unusual Headache Precipitants"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**  \n*\"A 36-year-old female presented to the outpatient clinic for a routine health evaluation. During the consultation, the patient was specifically questioned about recent headaches and associated symptoms. She explicitly denied any occurrence of fever, weight loss, neck stiffness, or new neurological deficits, which are indicative of systemic illness accompanying a new-onset headache. Furthermore, she denied experiencing any unusual headache triggers such as exertion-induced headaches, headaches associated with sexual activity, or positional headaches. The patient's physical examination, including a thorough neurological assessment, was unremarkable, with intact cranial nerve function and no signs of intracranial processes. Given her explicit denials and the results of the physical examination, no additional investigations were warranted.\"*"
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check for Temporomandibular Disorder",
+            "Check for Unusual Aura Symptoms"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**\n\n\"A 29-year-old female presented for a routine follow-up visit. During the history-taking session, she explicitly denied experiencing any symptoms pertinent to Temporomandibular Disorder, including jaw pain, clicking, or difficulty with mouth opening. Additionally, she reported no unusual aura symptoms, such as visual disturbances, tingling sensations, or speech difficulties that could be indicative of neurological involvement. The neurological examination was unremarkable, with normal cranial nerve integrity and coordination assessment. The patient reported no episodes of headaches or other neurological concerns. Based on her history and examination findings, no additional tests or referrals related to headache disorders were indicated at this time.\""
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check for Temporomandibular Disorder",
+            "Check for Atypical Headaches or Changes in Pattern"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Clinical Note:**  \nA 35-year-old female presented to the neurology clinic for a routine examination. She reported no current health issues or concerns. Upon evaluation, the patient explicitly denied experiencing any symptoms suggestive of Temporomandibular Disorder, such as jaw pain, jaw clicking, or difficulty in mouth opening or chewing. Additionally, she denied any occurrence of atypical headaches or changes in the pattern of her usual headaches, stating that she has not experienced unusual headache severity, frequency changes, or any new headache types. Her neurological examination demonstrated intact cranial nerve function, normal reflexes, and no evident neurological deficits. Given the patient's explicit denial of symptoms related to the specified headache disorders and a comprehensive, unremarkable physical examination, no further diagnostic investigations were pursued."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check for Cervicogenic Headache",
+            "Check for Persistent Headache Attributed to Head Trauma"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Clinical Note:**  \nA 35-year-old female presented to the neurology clinic for evaluation as part of an annual check-up. She reported her overall health to be satisfactory and denied any recent history of headaches. Specifically, she explicitly denied experiencing symptoms associated with cervicogenic headache, such as neck pain or stiffness, or any provocation of headaches by neck movement. Additionally, the patient explicitly denied any history of head trauma or symptoms that could suggest a persistent headache attributed to head injury, such as headaches following a recent fall or accident. Neurological examination was unremarkable, with intact cranial nerve function, normal motor strength, and sensation. Vital signs were within normal limits. Given the lack of symptoms indicative of headache-related disorders, no further investigation was required."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Thunderclap headache",
+            "Check for Late Onset Headache"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Clinical Note:**\n\nA 55-year-old female was evaluated in the neurology clinic for routine assessment following her annual physical. The patient did not report any neurological complaints and specifically denied episodes of sudden-onset, severe headaches that could be indicative of a Thunderclap headache. Additionally, she denied experiencing any new or unusual headaches starting at an older age, ruling out symptoms consistent with Check for Late Onset Headache. During the assessment, no focal neurological deficits were observed, and her cranial nerve examination was entirely normal. The patient's vital signs were stable, and she exhibited no signs of distress. Given the explicit denial of symptoms related to Thunderclap headaches and late onset headaches, no further headache-related diagnostics or interventions were pursued at this time."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Signs of systemic illness with new-onset headache",
+            "Check for Atypical Headaches or Changes in Pattern"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**  \nA 35-year-old female presented for a routine neurological evaluation. She reports maintaining overall good health and has had no recent complaints or significant changes in her physical condition. Upon inquiry, the patient explicitly denied experiencing any fever, chills, weight loss, or other signs indicative of systemic illness with new-onset headache. Furthermore, she reported no unusual headache patterns, no increase in frequency, and no experiences of headaches that interrupt her daily activities, thereby explicitly denying symptoms associated with atypical headaches or any changes in her usual headache pattern. The neurological examination indicated intact cranial nerve function and no focal deficits. Vital signs were within normal limits, and there were no signs of distress. In light of the lack of headache-related or systemic symptoms, no additional diagnostic tests were warranted."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Acute angle-closure glaucoma",
+            "Elderly patient with new headache and subacute cognitive change"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**  \n*A 67-year-old female presented for a routine neurological assessment. She reported overall good health and denied any history of headaches or changes in her cognitive function. She specifically denied experiencing symptoms associated with Acute angle-closure glaucoma, such as eye pain, blurred vision, or halos around lights. Additionally, she denied any recent onset of headaches or cognitive change, a concern typically observed in elderly patients with new headaches linked to cognitive decline. Neurological examination revealed normal findings, with intact cranial nerve function, proper cognitive assessments, and no focal deficits. As the patient reported no symptoms suggestive of the aforementioned conditions, no further investigations were required.*"
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Elderly patient with new headache and subacute cognitive change",
+            "Check for Cervicogenic Headache"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**\n\nA 67-year-old female presented to the neurology clinic for an evaluation unrelated to headache concerns. During the assessment, she explicitly denied experiencing any new-onset headaches or changes in cognitive function, which could suggest conditions like Elderly patient with new headache and subacute cognitive change. Furthermore, she reported no neck pain or muscular tightness typically indicative of Cervicogenic Headache. \n\nOn examination, she demonstrated normal range of motion in her neck, no tenderness in occipital or cervical regions, and no focal neurological deficits were observed. Her mental status and memory were intact, with cognitive testing demonstrating normal results for age. Vital signs were stable. \n\nIn light of the patient's specific denials of the aforementioned symptoms and an unremarkable clinical evaluation, no further investigation into headache-related conditions was warranted at this time. The patient was counseled on maintaining general neurological health and was advised to return for routine follow-up without additional concerns."
+    },
+    {
+        "positive_features": null,
+        "n_positive_features": 0,
+        "negative_features": [
+            "Check for Late Onset Headache",
+            "Check for Persistent Headache Attributed to Head Trauma"
+        ],
+        "n_negative_features": 2,
+        "criteria": null,
+        "action": "End of Decision Tree",
+        "text": "**Generated Clinical Note:**  \n\"A 56-year-old female presented for a routine follow-up appointment. She reports feeling well overall and denies any new or worsening health issues. During the evaluation, she explicitly denied experiencing any late-onset headaches, stating that she has never noticed a change in her headache patterns or frequency as she ages. Furthermore, the patient denied any history of head trauma and confirmed that she does not have persistent headaches that could be attributed to such an event. Neurological examination reveals intact cranial nerves, normal cognitive function, and no focal deficits. Given the explicit absence of headache-related symptoms, no additional investigations related to headaches were warranted.\""
+    }
+]

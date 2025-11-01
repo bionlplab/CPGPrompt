@@ -1,0 +1,211 @@
+[
+    {
+        "positive_features": [
+            "Thunderclap headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Send to emergency department for immediate CT to exclude subarachnoid hemorrhage",
+        "text": "**Clinical Note:**  \nA 36-year-old female presented to the emergency department with a sudden, excruciating headache that she described as the \"most intense pain ever experienced,\" reaching peak intensity within seconds. She was reading when the headache began suddenly, with no warning signs or aura. She described the pain as diffuse and accompanied by transient dizziness, but denied any weakness, sensory disturbances, or fever. Neurological examination was unremarkable, showing no signs of focal neurological deficits. A CT scan of the brain was conducted and was negative for any intracranial hemorrhage. A cerebrospinal fluid analysis following a lumbar puncture revealed the presence of xanthochromia. Based on the acute presentation and supporting diagnostic findings, the patient was diagnosed with a Thunderclap headache, with considerations of potential underlying etiology such as cerebral vasospasm or unruptured aneurysm."
+    },
+    {
+        "positive_features": [
+            "Headache with fever and neck stiffness"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Send immediately to emergency department for CT and lumbar puncture",
+        "text": "**Clinical Note:**  \n*A 27-year-old female presented to the clinic with a three-day history of progressively worsening headache, accompanied by fever and neck stiffness. The headache was described as a constant, diffuse, and intense pain, notably different from any previous headaches she had experienced. She noted the onset of fever the day before presentation, which reached a maximum temperature of 39\u00b0C (102.2\u00b0F). Neck stiffness became apparent at the same time as the fever, with the patient reporting difficulty in performing flexion of the neck. Vital signs on examination confirmed febrile status, and physical examination revealed nuchal rigidity. No focal neurological deficits were found. The combination of headache, fever, and neck stiffness led to a presumptive diagnosis of meningitis.*"
+    },
+    {
+        "positive_features": [
+            "Papilledema with altered consciousness and/or focal signs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Send immediately to emergency department with neuroimaging for investigation",
+        "text": "**Generated Clinical Note:**  \n\"A 62-year-old female presents to the neurology clinic with progressive headaches over the past month, accompanied by intermittent episodes of confusion and difficulty with speech. Family members noticed a decrease in her level of alertness and occasional right-hand weakness, which prompted the visit. Neurological examination reveals disorientation to time and place, dysarthria, and right-sided hemiparesis. Ophthalmoscopic examination reveals bilateral papilledema. There is no history of recent trauma or infection. MRI of the brain shows signs consistent with increased intracranial pressure but no evident mass lesions. The clinical presentation, including papilledema and accompanying altered consciousness with focal neurological signs, leads to the diagnosis of increased intracranial pressure with papilledema and associated focal neurological deficits.\""
+    },
+    {
+        "positive_features": [
+            "Acute angle-closure glaucoma"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Send immediately for ophthalmological assessment or emergency department",
+        "text": "**Generated Clinical Note:**  \n*A 63-year-old female presented to the ophthalmology clinic with a sudden onset of severe headache accompanied by eye pain, particularly in the right eye. She reported diffuse but worsening headache intensity that developed over the course of the day. The patient noted blurred vision and haloes around lights, along with nausea and intermittent vomiting. She has a history of farsightedness and was wearing her prescription glasses. Upon examination, the right eye appeared erythematous with a mid-dilated, non-reactive pupil. The left eye was unremarkable. Palpation revealed a firm globe on the right side. Intraocular pressure was significantly elevated in the right eye at 48 mmHg, with normal pressure in the left eye. Gonioscopy confirmed the diagnosis of Acute angle-closure glaucoma in the right eye.*"
+    },
+    {
+        "positive_features": [
+            "Signs of systemic illness with new-onset headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Require urgent specialist consultation and/or investigation",
+        "text": "**Generated Clinical Note:**  \n\"A 35-year-old female presented to the clinic with complaints of a new-onset, throbbing headache that began three days ago, accompanied by a low-grade fever and generalized malaise. The headache intensity progressively worsened and was described as bilateral and constant, without visual disturbances or aura. She reported associated myalgia and a recent episode of night sweats. On examination, the patient appeared flushed, and there was mild cervical lymphadenopathy noted. Vital signs revealed a temperature of 100.4\u00b0F, with other vitals within normal limits. Neurological examination showed no significant abnormalities. Laboratory tests highlighted elevated inflammatory markers, including an increased C-reactive protein level. The clinical presentation and laboratory findings were consistent with signs of systemic illness with new-onset headache, suggestive of a possible viral or inflammatory etiology.\""
+    },
+    {
+        "positive_features": [
+            "New headache in patients over 50 with symptoms of temporal arteritis"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent investigation and possible temporal artery biopsy required",
+        "text": "**Clinical Note:**  \nA 72-year-old female presented to the clinic with a new onset headache persisting for three weeks. The headache was described as a continuous, dull pain located predominantly in the temporal region, with intermittent sharp exacerbations. She reported associated scalp tenderness and noted pain on chewing, suggestive of jaw claudication. The patient denied any recent history of trauma, visual disturbances, or previous headaches of similar nature. On examination, the left temporal artery was palpably tender and thickened. Laboratory tests revealed an elevated erythrocyte sedimentation rate (ESR) and C-reactive protein (CRP), indicative of systemic inflammation. Based on the clinical presentation and laboratory findings, the patient was diagnosed with a new headache indicative of temporal arteritis."
+    },
+    {
+        "positive_features": [
+            "Papilledema in alert patient without focal neurological signs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent specialist referral and neuroimaging required",
+        "text": "**Generated Clinical Note:**\n\nA 34-year-old female presented with persistent headaches over the last two months, characterized as bilateral and dull, without any associated aura or photophobia. She noted transient episodes of blurred vision occurring several times a week. The patient denied any history of seizures, head trauma, or preceding visual disturbances. On examination, she was alert and oriented, with normal cognitive function. Neurological examination revealed no focal deficits. Fundoscopic evaluation identified bilateral papilledema. Visual acuity was mildly reduced, but there were no additional sensory or motor deficits. Given the presence of papilledema in an otherwise neurologically intact and alert patient, a diagnosis of increased intracranial pressure with papilledema in an alert patient without focal neurological signs was made. The patient underwent further evaluation to determine the underlying cause of increased intracranial pressure."
+    },
+    {
+        "positive_features": [
+            "Elderly patient with new headache and subacute cognitive change"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Urgent specialist referral and/or neuroimaging required",
+        "text": "**Clinical Note:**\n\nA 78-year-old female presented to the neurology clinic with complaints of a persistent, new-onset headache accompanied by recent changes in her cognitive function over the past month. She described the headache as a dull, constant pain located primarily in the frontotemporal region, with mild to moderate intensity, and occurring daily. The patient reported noticeable difficulty with memory and concentration, affecting her ability to complete routine tasks, such as managing her medications and following conversations. She denied any history of headaches prior to this episode and had not experienced associated symptoms such as nausea, vomiting, or visual disturbances. On neurological examination, she was fully oriented, but there were subtle deficits in immediate recall and attention. Cranial nerves were intact, and there were no motor or sensory abnormalities detected. Given the presentation of a new headache in conjunction with subacute cognitive changes in an elderly individual, the diagnosis of an Elderly patient with a new headache and subacute cognitive change was established. Further diagnostic evaluation was planned to elucidate the underlying cause."
+    },
+    {
+        "positive_features": [
+            "Check for Cervicogenic Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider Cervicogenic Headache",
+        "text": "**Generated Clinical Note:**  \n*\"A 37-year-old female presents to the clinic with a primary complaint of a persistent unilateral headache over the right occipital region, radiating towards the frontal area. The patient notes that the headache has been present for several weeks, with an intensity that fluctuates but often worsens with neck movement. She denies any photophobia, nausea, or visual disturbances. Upon examination, there is noted tenderness upon palpation of the cervical spine muscles, particularly at C2-C3, as well as a restricted range of motion in the neck. These findings do not change with Valsalva maneuvers. The headache begins in the neck region and spreads anteriorly, confirming suspicions of cervicogenic origin. The diagnosis of Cervicogenic Headache is established based on the characteristic neck-related symptomatology and the physical exam findings indicative of cervical involvement.\"*"
+    },
+    {
+        "positive_features": [
+            "Check for Post Traumatic Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Diagnose Post Traumatic Headache",
+        "text": "**Generated Clinical Note:**  \n\"A 32-year-old female presented to the clinic reporting persistent headaches that began following a minor car accident three weeks ago, in which she sustained a mild concussion. The headaches are described as a constant dull ache localized to the frontal region, occasionally accompanied by light sensitivity. She reports that the headaches worsened after physical exertion and are not alleviated by over-the-counter pain medications. The patient denies any accompanying nausea, aura, or visual disturbances. Neurological examination revealed no focal deficits, and cognitive function appears preserved. A detailed history revealed no previous history of headaches prior to the accident. Based on the temporal association with head trauma and the nature of her symptoms, she was diagnosed with a post-traumatic headache.\""
+    },
+    {
+        "positive_features": [
+            "Check for Temporomandibular Disorder"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider Temporomandibular Disorder",
+        "text": "**Generated Clinical Note:**  \n\"A 34-year-old female presented to the outpatient clinic with complaints of a bilateral dull aching headache that had been persistent for the past two months. The headache was described as moderate in severity and was often associated with noticeable discomfort in her jaw area. The patient mentioned increased discomfort while chewing or yawning, accompanied by occasional clicking sounds from the jaw joints. She denied any associated nausea, vision changes, or photophobia. On examination, there was tenderness over the temporomandibular joints bilaterally, with restricted mandibular movement eliciting pain. Crepitus was noted during jaw opening. The clinical assessment and history were consistent with a diagnosis of Temporomandibular Disorder.\""
+    },
+    {
+        "positive_features": [
+            "Check for Atypical Headaches or Changes in Pattern"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider Specialist Consultation and/or Neuroimaging",
+        "text": "**Generated Clinical Note:**  \n\"A 35-year-old female presented to the outpatient clinic with a complaint of a change in the pattern of her longstanding migraine headaches. Historically, her migraines occurred once a month, lasting approximately 24 hours, and were unilateral with a throbbing quality accompanied by photophobia and nausea. Over the last two months, the patient reported an increase in frequency to two to three episodes per week with a new bilateral pressure-like sensation, notably lacking her usual photophobia and nausea. The headaches now persist for several days at a time, and their intensity has exacerbated. Neurological examination was unremarkable. Due to these atypical characteristics and the significant change in her headache pattern, she was diagnosed with atypical headaches warranting further evaluation.\""
+    },
+    {
+        "positive_features": [
+            "Check for Unexplained Focal Signs"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Require Specialist Referral and/or Neuroimaging",
+        "text": "**Generated Clinical Note:**  \n*\"A 36-year-old female presented to the neurology clinic with a primary complaint of persistent dull headache localized to the left side of the head for the past two weeks. She described the pain as moderate in intensity, but noted a worrying development of new neurological symptoms in the past two days, including weakness in the right hand and difficulty recalling words during conversation. Her medical history was unremarkable except for occasional migraines triggered by stress, which differed from her current symptoms. Upon physical examination, the patient exhibited right-sided pronator drift and mild expressive aphasia. A full neurological examination confirmed the presence of these unexplained focal signs. No associated symptoms such as fever, visual disturbances, or nausea were reported. Thus, the focal neurological deficits were determined to be unexplained focal signs associated with her headache presentation, requiring further investigation to elucidate the underlying cause.\"*"
+    },
+    {
+        "positive_features": [
+            "Check for Unusual Headache Precipitants"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider Specialist Referral and/or Brain MRI Scan",
+        "text": "**Clinical Note:**  \n\"A 37-year-old female presented to the clinic with complaints of recurrent frontal headaches over the past three months. She noted that these headaches were consistently precipitated by the odor of her new air freshener. The headaches were pulsatile, occurring 10-15 minutes after exposure, and were accompanied by mild photophobia. The patient denied any associated nausea, vomiting, or aura. She reported that the headaches gradually resolved with removal from the environment and cessation of the trigger. Detailed headache history and environmental assessment confirmed that these headaches were triggered by an unusual precipitant\u2014specifically, a chemical sensitivity to synthetic fragrances. The clinical presentation and detailed environmental exposure history support the diagnosis of headaches due to unusual precipitants, specifically chemical sensitivity to fragrances.\""
+    },
+    {
+        "positive_features": [
+            "Check for Unusual Aura Symptoms"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Refer to Neurologist",
+        "text": "**Clinical Note:**  \n\"An 18-year-old female presented to the neurology clinic with complaints of recurring headaches accompanied by unusual visual phenomena. The patient described the onset of her headaches as being preceded by a 10-minute episode of visual aura, characterized by flickering geometric shapes and a sensation of visual field narrowing. These symptoms were atypical compared to her previous aura experiences, which primarily involved only scintillating scotomas. Examination did not reveal any neurological deficits, and a thorough review of her headache history identified the presence of these unusual visual aura symptoms as a new development. She denied any sensory or motor aura or other prodromal features. Based on her detailed aura description and clinical history, she was diagnosed with unusual aura symptoms associated with her migraines.\""
+    },
+    {
+        "positive_features": [
+            "Check for Cluster Headache and Other Uncommon Syndromes"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider Specialist Referral for Investigation and Treatment",
+        "text": "**Generated Clinical Note:**  \n*A 34-year-old male presented to the neurology clinic with a complaint of recurrent severe unilateral headaches occurring over the past month. The headaches originated in the right periorbital region and were associated with ipsilateral conjunctival injection and lacrimation. Each episode lasted approximately 45 minutes and occurred up to twice daily, often at night. The patient described a burning, penetrating sensation, denied photophobia or phonophobia, but reported restlessness during attacks. The timing and characteristic features of the headaches led to the diagnosis of cluster headache. Further evaluation for other uncommon headache syndromes, given the presentation, was conducted but showed no alternative diagnoses.*"
+    },
+    {
+        "positive_features": [
+            "Check for Late Onset Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider Neuroimaging and/or Blood Tests",
+        "text": "**Generated Clinical Note:**  \n*\"A 67-year-old female presented to her primary care physician with complaints of a newly developed headache over the past three months. The headache was characterized as a dull, bilateral pressure that she rated as moderate in intensity. The patient noted the headaches occur predominantly in the evenings and are often accompanied by mild fatigue but no nausea, vomiting, or visual disturbances. Her medical history includes well-controlled hypertension and hyperlipidemia, and she has no prior history of recurrent headaches. Neurological examination was unremarkable. Given the patient's age and the emergence of this new headache, the clinical assessment was conducted to check for a late-onset headache. The characteristics and context of the symptoms led to the diagnosis of Late Onset Headache, warranting further evaluation to exclude secondary causes.\"*"
+    },
+    {
+        "positive_features": [
+            "Check for Persistent Headache Attributed to Head Trauma"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider Specialist Referral on Case by Case Basis",
+        "text": "**Clinical Note:**\n\nA 34-year-old female presented to the clinic with complaints of a persistent headache that developed following a motor vehicle accident two months prior. The patient reports that the headache has been continuous since the incident, described as a persistent, dull ache localized to the frontal region, with occasional exacerbations of moderate intensity. The patient denied any previous history of headaches or migraine. There were no episodes of loss of consciousness during the accident, but she recalls a direct impact of her head against the steering wheel. Neurological examination revealed no focal deficits. A head CT performed immediately after the accident was negative for acute injury. The headache is attributed to the reported head trauma, consistent with a diagnosis of a Persistent Headache Attributed to Head Trauma, as per the patient's clinical presentation and history."
+    },
+    {
+        "positive_features": [
+            "Check New Daily Persistent Headache"
+        ],
+        "n_positive_features": 1,
+        "negative_features": null,
+        "n_negative_features": 0,
+        "criteria": null,
+        "action": "Consider secondary headaches; Neurologist referral recommended",
+        "text": "**Generated Clinical Note:**  \n*\"A 38-year-old female presents to the clinic with a complaint of a relentless headache that began two months ago. The patient reports that the headache commenced abruptly on an otherwise normal day and has persisted daily without remission. She describes the headache as a constant, bilateral pressure, with no associated nausea, vomiting, photophobia, or phonophobia. The patient denies any history of prior recurrent headaches, traumatic events, or recent changes in medication use. Neurological examination is unremarkable, and routine blood work shows no abnormalities. Based on the sudden onset and continuous daily nature of the headache since its inception, she is diagnosed with New Daily Persistent Headache (NDPH).\"*"
+    }
+]
